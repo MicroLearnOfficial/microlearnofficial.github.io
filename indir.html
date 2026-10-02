@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MicroLearn - Google Play</title>
+<meta name="robots" content="noindex">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+font-family:system-ui,sans-serif;background:#f2f4ff;color:#181830;text-align:center;padding:16px}
+a{margin-top:20px;background:#4338ca;color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:600}</style>
+</head><body>
+<h2>MicroLearn</h2><p>Google Play açılıyor…</p>
+<a id="btn" href="https://play.google.com/store/apps/details?id=com.app.microlearn&referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dlansman">Google Play'de aç</a>
+<script>
+var web = "https://play.google.com/store/apps/details?id=com.app.microlearn&referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dlansman";
+var intent = "intent://details?id=com.app.microlearn&referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton%26utm_campaign%3Dlansman#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.app.microlearn%26referrer%3Dutm_source%253Dwebsite%2526utm_medium%253Dbutton%2526utm_campaign%253Dlansman;end";
+if (/android/i.test(navigator.userAgent)) {
+  location.href = intent;  // Play Store uygulamasını doğrudan açar (Instagram/TikTok tarayıcısında da)
+  document.getElementById("btn").href = intent;
+} else {
+  location.replace(web);
+}
+</script>
+</body></html>
