@@ -1,1081 +1,849 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
-<!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://microlearnofficial.github.io/">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-04LV48G2HG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-04LV48G2HG');
-</script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MicroLearn — Her Gün 5 Dakikada Kendini Geliştir</title>
-    <meta name="description" content="MicroLearn ile her gün sadece 5 dakikada yeni bir şey öğren — kısa bilgi kartları, eğlenceli quizler, seri takibi ve arkadaşlarınla yarışabileceğin liglerle. Ücretsiz indir, hemen başla.">
-    <link rel="canonical" href="https://microlearnofficial.github.io/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="MicroLearn — Her Gün 5 Dakikada Kendini Geliştir">
-    <meta property="og:description" content="Kısa bilgi kartları, eğlenceli quizler, seri takibi ve liglerle her gün 5 dakikada kendini geliştir.">
-    <meta property="og:image" content="https://microlearnofficial.github.io/MicroLearnNameTransparent1024.png">
-    <meta property="og:url" content="https://microlearnofficial.github.io/">
-    <meta property="og:locale" content="tr_TR">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="MicroLearn — Her Gün 5 Dakikada Kendini Geliştir">
-    <meta name="twitter:description" content="Kısa bilgi kartları, eğlenceli quizler, seri takibi ve liglerle her gün 5 dakikada kendini geliştir.">
-    <meta name="twitter:image" content="https://microlearnofficial.github.io/MicroLearnNameTransparent1024.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
-    <link rel="shortcut icon" href="favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #7C3AED;
-            --primary-2: #A855F7;
-            --accent: #06B6D4;
-            --accent-2: #F59E0B;
-            --bg-dark: #05050F;
-            --bg-card: rgba(255,255,255,0.04);
-            --border: rgba(255,255,255,0.08);
-            --text: #F1F5F9;
-            --muted: #94A3B8;
-            --glow: rgba(124,58,237,0.4);
-        }
-        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-        html { scroll-behavior: smooth; overflow-x: hidden; }
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg-dark);
-            color: var(--text);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-        /* ── NOISE OVERLAY ── */
-        body::before {
-            content: '';
-            position: fixed; inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-            pointer-events: none; z-index: 1000; opacity: 0.35;
-        }
-        /* ── MESH GRADIENT BACKGROUND ── */
-        .bg-mesh {
-            position: fixed; inset: 0; z-index: 0;
-            background:
-                radial-gradient(ellipse 80% 60% at 10% 10%, rgba(124,58,237,0.22) 0%, transparent 60%),
-                radial-gradient(ellipse 60% 50% at 90% 20%, rgba(6,182,212,0.15) 0%, transparent 55%),
-                radial-gradient(ellipse 70% 60% at 50% 90%, rgba(168,85,247,0.18) 0%, transparent 60%),
-                radial-gradient(ellipse 40% 40% at 80% 80%, rgba(245,158,11,0.10) 0%, transparent 50%),
-                #05050F;
-            animation: meshShift 12s ease-in-out infinite alternate;
-        }
-        @keyframes meshShift {
-            0%   { filter: hue-rotate(0deg); }
-            100% { filter: hue-rotate(20deg); }
-        }
-        /* ── CANVAS PARTICLES ── */
-        #particle-canvas { position:fixed; inset:0; z-index:1; pointer-events:none; }
-        /* ── NAVBAR ── */
-        nav {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 999;
-            padding: 18px 6%;
-            display: flex; justify-content: space-between; align-items: center;
-            transition: background 0.4s, backdrop-filter 0.4s, box-shadow 0.4s;
-        }
-        nav.scrolled {
-            background: transparent;
-            backdrop-filter: blur(24px) saturate(180%);
-            box-shadow: 0 1px 0 var(--border);
-        }
-        .nav-logo img { height: 150px; width: auto; }
-        .nav-links { display: flex; gap: 32px; align-items: center; }
-        .nav-links a {
-            color: var(--muted); text-decoration: none;
-            font-size: 14px; font-weight: 500;
-            transition: color 0.2s;
-        }
-        .nav-links a:hover { color: var(--text); }
-        .nav-cta {
-            background: linear-gradient(135deg, var(--primary), var(--primary-2));
-            color: #fff !important;
-            padding: 10px 22px; border-radius: 50px;
-            box-shadow: 0 0 20px rgba(124,58,237,0.35);
-            transition: box-shadow 0.3s, transform 0.2s !important;
-        }
-        .nav-cta:hover { box-shadow: 0 0 35px rgba(124,58,237,0.6) !important; transform: translateY(-1px); }
-        /* ── HERO ── */
-        .hero {
-            position: relative; z-index: 2;
-            min-height: 100vh;
-            display: flex; flex-direction: column;
-            justify-content: center; align-items: center;
-            text-align: center;
-            padding: 120px 20px 80px;
-        }
-        .hero-badge {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: rgba(124,58,237,0.15);
-            border: 1px solid rgba(124,58,237,0.35);
-            border-radius: 50px;
-            padding: 8px 18px;
-            font-size: 13px; font-weight: 600; color: var(--primary-2);
-            margin-bottom: 28px;
-            animation: fadeSlideDown 0.8s ease both;
-        }
-        .hero-badge span { width:7px; height:7px; border-radius:50%; background:var(--accent); animation: pulse 1.5s infinite; }
-        @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
-        .hero h1 {
-            font-size: clamp(40px, 7vw, 80px);
-            font-weight: 900;
-            line-height: 1.07;
-            letter-spacing: -0.03em;
-            margin-bottom: 24px;
-            animation: fadeSlideDown 0.9s 0.1s ease both;
-        }
-        .hero h1 .gradient-text {
-            background: linear-gradient(135deg, #A855F7 0%, #06B6D4 50%, #7C3AED 100%);
-            background-size: 200% auto;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: gradientShift 4s linear infinite;
-        }
-        @keyframes gradientShift { to { background-position: 200% center; } }
-        .hero p {
-            font-size: clamp(16px,2.2vw,20px);
-            color: var(--muted); max-width: 640px;
-            margin: 0 auto 44px;
-            animation: fadeSlideDown 1s 0.2s ease both;
-        }
-        /* ── HERO BUTTONS ── */
-        .hero-btns {
-            display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
-            animation: fadeSlideDown 1.1s 0.3s ease both;
-        }
-        .btn-primary {
-            display: inline-flex; align-items: center; gap: 10px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
-            color: #fff; padding: 16px 36px; border-radius: 50px;
-            text-decoration: none; font-weight: 700; font-size: 16px;
-            box-shadow: 0 0 40px rgba(124,58,237,0.45), 0 8px 32px rgba(0,0,0,0.3);
-            transition: transform 0.25s, box-shadow 0.25s;
-            position: relative; overflow: hidden;
-        }
-        .btn-primary::before {
-            content:''; position:absolute; inset:0;
-            background: linear-gradient(135deg,rgba(255,255,255,0.15),transparent);
-            opacity:0; transition:opacity 0.25s;
-        }
-        .btn-primary:hover { transform:translateY(-3px) scale(1.02); box-shadow: 0 0 60px rgba(124,58,237,0.65), 0 16px 40px rgba(0,0,0,0.4); }
-        .btn-primary:hover::before { opacity:1; }
-        .btn-secondary {
-            display: inline-flex; align-items: center; gap: 10px;
-            background: rgba(255,255,255,0.06);
-            border: 1px solid var(--border);
-            color: var(--text); padding: 16px 32px; border-radius: 50px;
-            text-decoration: none; font-weight: 600; font-size: 15px;
-            backdrop-filter: blur(12px);
-            transition: background 0.25s, border-color 0.25s, transform 0.25s;
-        }
-        .btn-secondary:hover { background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.2); transform:translateY(-2px); }
-        /* ── HERO STATS ── */
-        .hero-stats {
-            display: flex; gap: 48px; margin-top: 72px; flex-wrap: wrap; justify-content: center;
-            animation: fadeSlideDown 1.2s 0.5s ease both;
-        }
-        .stat { text-align:center; }
-        .stat-num { font-size: 32px; font-weight: 800; background: linear-gradient(135deg,#A855F7,#06B6D4); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
-        .stat-label { font-size: 13px; color: var(--muted); margin-top: 4px; font-weight: 500; }
-        /* ── SCROLL INDICATOR ── */
-        /* ── FLOATING ORBS ── */
-        .orb {
-            position:absolute; border-radius:50%;
-            filter: blur(80px); pointer-events:none; z-index:0;
-        }
-        .orb-1 { width:500px; height:500px; background:rgba(124,58,237,0.18); top:-100px; left:-150px; animation:orbFloat 8s ease-in-out infinite alternate; }
-        .orb-2 { width:400px; height:400px; background:rgba(6,182,212,0.12); top:200px; right:-100px; animation:orbFloat 10s 2s ease-in-out infinite alternate; }
-        .orb-3 { width:300px; height:300px; background:rgba(245,158,11,0.10); bottom:0; left:30%; animation:orbFloat 7s 1s ease-in-out infinite alternate; }
-        @keyframes orbFloat { 0%{transform:translate(0,0) scale(1)} 100%{transform:translate(40px,-40px) scale(1.1)} }
-        /* ── SECTION WRAPPER ── */
-        .section { position:relative; z-index:2; padding:100px 6%; max-width:1200px; margin:0 auto; }
-        .section-label { font-size:12px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary-2); margin-bottom:14px; }
-        .section-title { font-size:clamp(28px,4vw,48px); font-weight:800; letter-spacing:-0.02em; line-height:1.1; margin-bottom:16px; }
-        .section-sub { font-size:17px; color:var(--muted); max-width:560px; line-height:1.7; }
-        /* ── FEATURE CARDS ── */
-        .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; margin-top:56px; }
-        .feature-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 24px;
-            padding: 36px 32px;
-            position: relative; overflow: hidden;
-            backdrop-filter: blur(12px);
-            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
-            cursor: default;
-        }
-        .feature-card::before {
-            content:''; position:absolute; inset:0;
-            background: radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(124,58,237,0.12), transparent 60%);
-            opacity:0; transition:opacity 0.3s;
-        }
-        .feature-card:hover { transform:translateY(-6px); border-color:rgba(124,58,237,0.4); box-shadow:0 20px 60px rgba(0,0,0,0.4), 0 0 0 1px rgba(124,58,237,0.2); }
-        .feature-card:hover::before { opacity:1; }
-        .feature-icon {
-            width:52px; height:52px; border-radius:16px;
-            display:flex; align-items:center; justify-content:center;
-            font-size:24px; margin-bottom:20px;
-            position:relative;
-        }
-        .feature-icon.purple { background:rgba(124,58,237,0.2); box-shadow:0 0 20px rgba(124,58,237,0.3); }
-        .feature-icon.cyan   { background:rgba(6,182,212,0.2);  box-shadow:0 0 20px rgba(6,182,212,0.3);  }
-        .feature-icon.amber  { background:rgba(245,158,11,0.2); box-shadow:0 0 20px rgba(245,158,11,0.3); }
-        .feature-card h3 { font-size:19px; font-weight:700; margin-bottom:10px; }
-        .feature-card p  { font-size:14px; color:var(--muted); line-height:1.75; }
-        .feature-tag { display:inline-block; margin-top:20px; font-size:12px; font-weight:600; color:var(--primary-2); background:rgba(124,58,237,0.12); border:1px solid rgba(124,58,237,0.25); padding:4px 12px; border-radius:20px; }
-        /* ── HOW IT WORKS ── */
-        .how-wrapper { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; margin-top:56px; }
-        .steps { display:flex; flex-direction:column; gap:32px; }
-        .step { display:flex; gap:20px; align-items:flex-start; }
-        .step-num {
-            min-width:44px; height:44px; border-radius:50%;
-            background:linear-gradient(135deg,var(--primary),var(--primary-2));
-            display:flex; align-items:center; justify-content:center;
-            font-size:15px; font-weight:800; flex-shrink:0;
-            box-shadow:0 0 24px rgba(124,58,237,0.4);
-        }
-        .step h4 { font-size:17px; font-weight:700; margin-bottom:6px; }
-        .step p  { font-size:14px; color:var(--muted); line-height:1.7; }
-        /* ── PHONE MOCKUP ── */
-        .phone-mockup {
-            position:relative; display:flex; justify-content:center;
-        }
-        .phone-frame {
-            width:260px; height:534px; border-radius:40px;
-            border:2px solid rgba(255,255,255,0.12);
-            background:linear-gradient(145deg,rgba(255,255,255,0.07),rgba(255,255,255,0.02));
-            backdrop-filter:blur(20px);
-            box-shadow:0 40px 80px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.1), 0 0 80px rgba(124,58,237,0.2);
-            display:flex; align-items:center; justify-content:center;
-            padding:8px;
-            animation:phoneSway 6s ease-in-out infinite;
-            overflow:hidden;
-        }
-        .phone-frame-img { width:100%; height:100%; object-fit:cover; border-radius:34px; }
-        /* ── EKRAN GÖRÜNTÜLERİ GALERİSİ ── */
-        .screenshots-strip {
-            display:flex; gap:24px; margin-top:56px;
-            overflow-x:auto; padding:20px 4px 30px;
-            scroll-snap-type:x mandatory;
-            -webkit-overflow-scrolling:touch;
-        }
-        .screenshots-strip::-webkit-scrollbar { height:6px; }
-        .screenshots-strip::-webkit-scrollbar-thumb { background:rgba(124,58,237,0.4); border-radius:3px; }
-        .screenshot-frame {
-            flex:0 0 auto; scroll-snap-align:center;
-            width:200px; height:410px; border-radius:32px;
-            border:2px solid rgba(255,255,255,0.12);
-            background:linear-gradient(145deg,rgba(255,255,255,0.07),rgba(255,255,255,0.02));
-            backdrop-filter:blur(20px);
-            box-shadow:0 24px 50px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1);
-            padding:7px; overflow:hidden;
-            transition:transform 0.3s, box-shadow 0.3s;
-        }
-        .screenshot-frame:hover { transform:translateY(-8px); box-shadow:0 30px 60px rgba(0,0,0,0.6), 0 0 60px rgba(124,58,237,0.25); }
-        .screenshot-frame img { width:100%; height:100%; object-fit:cover; border-radius:26px; }
-        @keyframes phoneSway { 0%,100%{transform:translateY(0) rotate(-1deg)} 50%{transform:translateY(-12px) rotate(1deg)} }
-        .phone-notch { width:80px; height:24px; background:rgba(0,0,0,0.8); border-radius:12px; position:absolute; top:18px; }
-        .phone-card {
-            width:100%; background:rgba(124,58,237,0.2); border:1px solid rgba(124,58,237,0.3);
-            border-radius:18px; padding:16px; font-size:12px;
-        }
-        .phone-card-label { color:var(--muted); font-size:11px; margin-bottom:6px; }
-        .phone-card-title { font-weight:700; font-size:14px; margin-bottom:8px; }
-        .phone-progress { height:4px; background:rgba(255,255,255,0.1); border-radius:2px; overflow:hidden; }
-        .phone-progress-bar { height:100%; width:65%; background:linear-gradient(90deg,var(--primary),var(--accent)); border-radius:2px; animation:progressPulse 2s ease-in-out infinite alternate; }
-        @keyframes progressPulse { 0%{width:55%} 100%{width:75%} }
-        .phone-streak { display:flex; align-items:center; gap:8px; color:var(--accent-2); font-weight:700; font-size:13px; }
-        /* ── TESTIMONIALS ── */
-        .testimonials-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:56px; }
-        .testimonial {
-            background:var(--bg-card); border:1px solid var(--border);
-            border-radius:20px; padding:28px;
-            backdrop-filter:blur(12px);
-            transition:transform 0.3s, border-color 0.3s;
-        }
-        .testimonial:hover { transform:translateY(-4px); border-color:rgba(124,58,237,0.35); }
-        .testimonial-stars { color:#F59E0B; font-size:14px; margin-bottom:14px; letter-spacing:2px; }
-        .testimonial p { font-size:14px; color:var(--muted); line-height:1.75; margin-bottom:18px; font-style:italic; }
-        .testimonial-author { display:flex; align-items:center; gap:12px; }
-        .avatar { width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; }
-        .avatar.purple { background:linear-gradient(135deg,var(--primary),var(--primary-2)); }
-        .avatar.cyan   { background:linear-gradient(135deg,#0891B2,var(--accent)); }
-        .avatar.amber  { background:linear-gradient(135deg,#D97706,var(--accent-2)); }
-        .author-name  { font-size:14px; font-weight:600; }
-        .author-label { font-size:12px; color:var(--muted); }
-        /* ── FAQ ── */
-        .faq-list { display:flex; flex-direction:column; gap:16px; margin-top:56px; max-width:760px; }
-        .faq-item {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            backdrop-filter: blur(12px);
-            transition: border-color 0.3s, background 0.3s;
-            overflow: hidden;
-        }
-        .faq-item:hover { border-color: rgba(124,58,237,0.35); }
-        .faq-item[open] { border-color: rgba(124,58,237,0.45); background: rgba(124,58,237,0.06); }
-        .faq-item summary {
-            list-style: none; cursor: pointer;
-            display: flex; align-items: center; justify-content: space-between; gap:20px;
-            padding: 22px 26px;
-            font-size: 15px; font-weight: 700; color: var(--text);
-        }
-        .faq-item summary::-webkit-details-marker { display:none; }
-        .faq-icon {
-            flex-shrink:0; width:26px; height:26px; border-radius:50%;
-            background: linear-gradient(135deg, var(--primary), var(--primary-2));
-            display:flex; align-items:center; justify-content:center;
-            font-size:16px; font-weight:800; color:#fff;
-            transition: transform 0.3s;
-        }
-        .faq-item[open] .faq-icon { transform: rotate(45deg); }
-        .faq-answer { padding: 0 26px 24px; font-size:14px; color:var(--muted); line-height:1.75; }
-        /* ── CTA SECTION ── */
-        .cta-section {
-            position:relative; z-index:2;
-            margin:0 6% 100px;
-            background:linear-gradient(135deg,rgba(124,58,237,0.25) 0%,rgba(6,182,212,0.15) 100%);
-            border:1px solid rgba(124,58,237,0.3);
-            border-radius:32px; padding:80px 60px;
-            text-align:center; overflow:hidden;
-            backdrop-filter:blur(20px);
-        }
-        .cta-section::before {
-            content:''; position:absolute; inset:0;
-            background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(124,58,237,0.2),transparent);
-        }
-        .cta-section h2 { font-size:clamp(26px,4vw,44px); font-weight:800; margin-bottom:16px; position:relative; }
-        .cta-section p  { color:var(--muted); font-size:17px; margin-bottom:36px; position:relative; }
-        .cta-section .hero-btns { position:relative; }
-        /* ── FOOTER ── */
-        footer {
-            position:relative; z-index:2;
-            border-top:1px solid var(--border);
-            padding:48px 6%; display:flex;
-            justify-content:space-between; align-items:center;
-            flex-wrap:wrap; gap:20px;
-        }
-        .footer-logo img { height:40px; }
-        .footer-links { display:flex; gap:24px; flex-wrap:wrap; }
-        .footer-links a { color:var(--muted); text-decoration:none; font-size:13px; transition:color 0.2s; }
-        .footer-links a:hover { color:var(--text); }
-        .footer-copy { font-size:13px; color:var(--muted); text-align:center; width:100%; margin-top:8px; }
-        /* ── SOSYAL MEDYA İKONLARI ── */
-        .footer-socials { display:flex; gap:14px; }
-        .footer-socials a {
-            width:40px; height:40px; border-radius:50%;
-            display:flex; align-items:center; justify-content:center;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            color: var(--muted);
-            transition: color 0.25s, border-color 0.25s, transform 0.25s, background 0.25s;
-        }
-        .footer-socials a:hover {
-            color: #fff;
-            border-color: rgba(124,58,237,0.5);
-            background: linear-gradient(135deg, var(--primary), var(--primary-2));
-            transform: translateY(-3px);
-        }
-        .footer-socials svg { width:19px; height:19px; }
-        /* ── ANIMATIONS ── */
-        @keyframes fadeSlideDown { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
-        @keyframes fadeIn { from{opacity:0} to{opacity:1} }
-        /* ── REVEAL ON SCROLL ── */
-        .reveal { opacity:0; transform:translateY(30px); transition:opacity 0.7s ease, transform 0.7s ease; }
-        .reveal.visible { opacity:1; transform:translateY(0); }
-        /* ── RESPONSIVE ── */
-        @media(max-width:768px) {
-            .how-wrapper { grid-template-columns:1fr; gap:48px; }
-            .phone-mockup { display:none; }
-            .cta-section { padding:48px 28px; margin:0 4% 60px; }
-            nav { padding:16px 4%; }
-            .section { padding:80px 4%; }
-        }
-        /* ── CURSOR GLOW ── */
-        .cursor-glow {
-            position:fixed; pointer-events:none; z-index:9999;
-            width:400px; height:400px; border-radius:50%;
-            background:radial-gradient(circle, rgba(124,58,237,0.08), transparent 70%);
-            top:0; left:0;
-            will-change:transform;
-        }
-        /* ÖNEMLİ (kullanıcı isteği — bulunan bug, düzeltme: "sağ üstte
-           seçenekler yeri yüzünden site sağa sola oynayabiliyor"): Bu
-           400px'lik parıltı, mousemove ile hareket ediyor — dokunmatik
-           cihazlarda zaten tetiklenmiyor ama gereksiz yere DOM'da durup
-           olası bir taşma kaynağı olmasın diye mobilde tamamen kapatılıyor. */
-        @media (max-width: 768px) {
-            .cursor-glow { display: none; }
-        }
-    </style>
-</head>
-<body>
-<div class="cursor-glow" id="cursorGlow"></div>
-<div class="bg-mesh"></div>
-<canvas id="particle-canvas"></canvas>
-
-<!-- NAVBAR -->
-<nav id="navbar">
-    <a href="index.html" class="nav-logo"><img src="MicroLearnNameTransparent1024.png" alt="MicroLearn"></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-    </button>
-    <div class="nav-links" id="navLinks">
-        <a href="#features">Özellikler</a>
-        <a href="#screenshots">Görüntüler</a>
-        <a href="#how">Nasıl Çalışır</a>
-        <a href="#faq">SSS</a>
-        <a href="privacy.html">Gizlilik</a>
-        <a href="#cta" class="nav-cta">Uygulamayı İndir</a>
-    </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-
-    <div class="hero-badge"><span></span> Google Play'de</div>
-
-    <h1>
-        Her Gün 5 Dakikada<br>
-        <span class="gradient-text">Kendini Geliştir</span>
-    </h1>
-
-    <p>MicroLearn ile mikro içeriklerle, kişiselleştirilmiş öğrenme akışıyla ve günlük serilerle kendinizi geliştirmenin en akıllı yolunu keşfedin.</p>
-
-    <div class="hero-btns">
-        <a href="https://play.google.com/store/apps/details?id=com.app.microlearn" class="btn-primary" target="_blank" rel="noopener">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Google Play'den İndir
-        </a>
-        <a href="#features" class="btn-secondary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
-            Daha Fazlası
-        </a>
-    </div>
-
-    <div class="hero-stats">
-        <div class="stat"><div class="stat-num" data-target="1000">0</div><div class="stat-label">Beklenen Kullanıcı</div></div>
-        <div class="stat"><div class="stat-num" data-target="8">0</div><div class="stat-label">Bilgi Kategorisi</div></div>
-        <div class="stat"><div class="stat-num" data-target="5">0</div><div class="stat-label">Dakika / Gün</div></div>
-    </div>
-
-</section>
-
-<!-- FEATURES -->
-<section id="features" style="position:relative;z-index:2;">
-<div class="section">
-    <p class="reveal section-label">✦ Özellikler</p>
-    <h2 class="reveal section-title">Öğrenmeyi bir alışkanlığa<br>dönüştür</h2>
-    <p class="reveal section-sub">Oyunlaştırmanın bağımlılık yapan gücünü mikro öğrenmenin verimliliğiyle birleştiriyoruz.</p>
-
-    <div class="features-grid">
-        <div class="feature-card reveal">
-            <div class="feature-icon purple">⚡</div>
-            <h3>Hızlı Öğrenme</h3>
-            <p>Günün yoğunluğunda sadece 5 dakikanı ayırarak yeni konuları keşfet. Bilimsel olarak tasarlanmış mikro içerikler beyine daha hızlı işlenir.</p>
-            <span class="feature-tag">Mikro İçerik</span>
-        </div>
-        <div class="feature-card reveal" style="transition-delay:0.1s">
-            <div class="feature-icon cyan">🎯</div>
-            <h3>Kişiselleştirilmiş Akış</h3>
-            <p>İlgi alanlarına göre şekillenen interaktif kartlar ve özel testlerle öğrenme sürecini tamamen senin için optimize ediyoruz.</p>
-            <span class="feature-tag" style="color:var(--accent);background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.25)">AI Destekli</span>
-        </div>
-        <div class="feature-card reveal" style="transition-delay:0.2s">
-            <div class="feature-icon amber">🔥</div>
-            <h3>Günlük Seriler</h3>
-            <p>Streak sistemimizle motivasyonunu zirveye taşı. Her gün öğren, gelişimini anlık istatistiklerle takip et, rekorlarını kır.</p>
-            <span class="feature-tag" style="color:var(--accent-2);background:rgba(245,158,11,0.12);border-color:rgba(245,158,11,0.25)">Gamification</span>
-        </div>
-        <div class="feature-card reveal" style="transition-delay:0.3s">
-            <div class="feature-icon purple">🧠</div>
-            <h3>Spaced Repetition</h3>
-            <p>Bilimsel tekrar algoritması sayesinde öğrendiğin bilgileri uzun süreli hafızana işle. Unutma eğrisini tersine çevir.</p>
-            <span class="feature-tag">Bilimsel Yöntem</span>
-        </div>
-        <div class="feature-card reveal" style="transition-delay:0.4s">
-            <div class="feature-icon cyan">🏆</div>
-            <h3>Liderlik Tablosu</h3>
-            <p>Arkadaşlarınla yarış, küresel sıralamada yüksel. Rekabetçi öğrenme ortamı seni her gün geri getirir.</p>
-            <span class="feature-tag" style="color:var(--accent);background:rgba(6,182,212,0.12);border-color:rgba(6,182,212,0.25)">Sosyal</span>
-        </div>
-        <div class="feature-card reveal" style="transition-delay:0.5s">
-            <div class="feature-icon amber">📊</div>
-            <h3>Detaylı Analitik</h3>
-            <p>Hangi konularda güçlü, hangilerinde zayıf olduğunu gör. Kişisel performans grafiklerinle gelişimini somutlaştır.</p>
-            <span class="feature-tag" style="color:var(--accent-2);background:rgba(245,158,11,0.12);border-color:rgba(245,158,11,0.25)">İstatistik</span>
-        </div>
-    </div>
-</div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how" style="position:relative;z-index:2;">
-<div class="section">
-    <div class="how-wrapper">
-        <div>
-            <p class="reveal section-label">✦ Nasıl Çalışır</p>
-            <h2 class="reveal section-title">3 adımda öğrenmeye başla</h2>
-            <p class="reveal section-sub" style="margin-bottom:0">Karmaşık değil. İndir, seç, öğren. O kadar.</p>
-            <div class="steps" style="margin-top:40px">
-                <div class="step reveal">
-                    <div class="step-num">1</div>
-                    <div>
-                        <h4>Uygulamayı İndir</h4>
-                        <p>Google Play'den MicroLearn'ü indir. Hesap oluştur, 30 saniyede başla.</p>
-                    </div>
-                </div>
-                <div class="step reveal" style="transition-delay:0.15s">
-                    <div class="step-num">2</div>
-                    <div>
-                        <h4>İlgi Alanlarını Seç</h4>
-                        <p>Teknoloji, bilim, tarih, psikoloji ve daha fazlası. Sana özel akış oluşturulsun.</p>
-                    </div>
-                </div>
-                <div class="step reveal" style="transition-delay:0.3s">
-                    <div class="step-num">3</div>
-                    <div>
-                        <h4>Günlük 5 Dakika Öğren</h4>
-                        <p>Her gün küçük adımlar, büyük değişimler yaratır. Streakini koru, zirvede kal.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="phone-mockup reveal">
-            <div class="phone-frame">
-                <img src="screenshots/screenshot-home.jpg" alt="MicroLearn uygulaması Ana Sayfa ekranı" class="phone-frame-img" loading="eager">
-            </div>
-        </div>
-    </div>
-</div>
-</section>
-
-<!-- MARQUEE TOPICS -->
-
-<div style="position:relative;z-index:2;overflow:hidden;padding:32px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:0">
-    <div style="display:flex;gap:0;animation:marquee 25s linear infinite;width:max-content">
-        <div style="display:flex;gap:24px;padding-right:24px;white-space:nowrap">
-            <span style="color:var(--muted);font-size:14px;font-weight:500">💻 Kodlama</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🔬 Bilim</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🌍 Coğrafya</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🗣️ Dil</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">⚽ Spor</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🏛️ Tarih</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🔭 Astronomi</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🌱 Doğa</span>
-            <span style="color:var(--accent)">✦</span>
-        </div>
-        <div style="display:flex;gap:24px;padding-right:24px;white-space:nowrap">
-            <span style="color:var(--muted);font-size:14px;font-weight:500">💻 Kodlama</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🔬 Bilim</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🌍 Coğrafya</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🗣️ Dil</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">⚽ Spor</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🏛️ Tarih</span>
-            <span style="color:var(--accent)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🔭 Astronomi</span>
-            <span style="color:var(--primary-2)">✦</span>
-            <span style="color:var(--muted);font-size:14px;font-weight:500">🌱 Doğa</span>
-            <span style="color:var(--accent)">✦</span>
-        </div>
-    </div>
-</div>
-<style>@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }</style>
-
-<!-- EKRAN GÖRÜNTÜLERİ -->
-<section id="screenshots" class="section">
-    <div class="section-label reveal">✦ Uygulamadan Görüntüler</div>
-    <h2 class="reveal section-title">Yakından bir bak</h2>
-    <p class="reveal section-sub">Ana Sayfa, kart okuma, quiz ve profil ekranların gerçek görünümü.</p>
-
-    <div class="screenshots-strip reveal">
-        <div class="screenshot-frame">
-            <img src="screenshots/screenshot-home.jpg" alt="MicroLearn Ana Sayfa ekranı — güncel seri, lig ve görevler" loading="lazy">
-        </div>
-        <div class="screenshot-frame">
-            <img src="screenshots/screenshot-card.jpg" alt="MicroLearn kart okuma ekranı — Kaos Teorisi bilgi kartı" loading="lazy">
-        </div>
-        <div class="screenshot-frame">
-            <img src="screenshots/screenshot-quiz.jpg" alt="MicroLearn günlük quiz ekranı — doğru/yanlış soru" loading="lazy">
-        </div>
-        <div class="screenshot-frame">
-            <img src="screenshots/screenshot-profile.jpg" alt="MicroLearn profil ekranı — unvan, lig ve istatistikler" loading="lazy">
-        </div>
-    </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" class="section">
-    <div class="section-label reveal">✦ Merak Edilenler</div>
-    <h2 class="reveal section-title">Sıkça Sorulan<br>Sorular</h2>
-    <p class="reveal section-sub">Aklına takılan bir şey varsa, muhtemelen cevabı burada.</p>
-
-    <div class="faq-list reveal">
-        <details class="faq-item">
-            <summary>MicroLearn ücretsiz mi?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">Evet, uygulamanın tamamı ücretsiz indirilip kullanılabilir. İçinde isteğe bağlı coin satın alma seçenekleri var ama hiçbir özellik için ödeme yapmak zorunda değilsin.</div>
-        </details>
-        <details class="faq-item">
-            <summary>Kullanmak için hesap oluşturmam gerekiyor mu?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">Hayır, uygulamayı açar açmaz hiçbir kayıt olmadan kullanmaya başlayabilirsin. İstersen ilerlemeni yedeklemek ve liglere katılmak için Google ile bağlanabilirsin, ama bu tamamen isteğe bağlı.</div>
-        </details>
-        <details class="faq-item">
-            <summary>İnternet bağlantısı olmadan kullanabilir miyim?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">Kartları okumak ve quiz çözmek için internete ihtiyacın yok. Lig sıralaması ve bulut yedekleme gibi bazı özellikler internet bağlantısı gerektiriyor.</div>
-        </details>
-        <details class="faq-item">
-            <summary>Bir gün kart okumayı unutursam serim biter mi?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">Seri Dondurma özelliği sayesinde arada bir günü kaçırsan bile serin otomatik olarak korunabiliyor — her gün mükemmel olmak zorunda değilsin.</div>
-        </details>
-        <details class="faq-item">
-            <summary>Verilerim güvende mi?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">Evet. Verilerini nasıl topladığımızı, kullandığımızı ve koruduğumuzu <a href="privacy.html" style="color:var(--primary-2)">Gizlilik Politikamızda</a> ayrıntılı olarak anlattık.</div>
-        </details>
-        <details class="faq-item">
-            <summary>Hangi yaş grubuna uygun?<span class="faq-icon">+</span></summary>
-            <div class="faq-answer">MicroLearn, genel bilgi kartları ve quizlerle her yaştan meraklı kullanıcıya hitap edecek şekilde tasarlandı.</div>
-        </details>
-    </div>
-</section>
-
-<!-- CTA SECTION -->
-<div id="cta" style="position:relative;z-index:2;">
-<div class="cta-section">
-    <h2>Öğrenme yolculuğuna<br><span class="gradient-text">bugün başla</span></h2>
-    <p>MicroLearn ile öğrenmeyi günlük bir alışkanlığa dönüştür. İlk deneyimleyenlerden ol.</p>
-    <div class="hero-btns">
-        <a href="https://play.google.com/store/apps/details?id=com.app.microlearn" class="btn-primary" target="_blank" rel="noopener">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Google Play'den İndir
-        </a>
-        <a href="mailto:microlearn.official@gmail.com" class="btn-secondary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            İletişime Geç
-        </a>
-    </div>
-</div>
-</div>
-
-<!-- FOOTER -->
-<footer>
-    <div class="footer-logo"><img src="MicroLearnNameTransparent1024.png" alt="MicroLearn"></div>
-    <div class="footer-links">
-        <a href="#features">Özellikler</a>
-        <a href="#how">Nasıl Çalışır</a>
-        <a href="privacy.html">Gizlilik Politikası</a>
-        <a href="terms.html">Kullanım Şartları</a>
-        <a href="delete-account.html">Hesabımı Sil</a>
-        <a href="mailto:microlearn.official@gmail.com">İletişim</a>
-    </div>
-    <div class="footer-socials">
-        <a href="https://www.instagram.com/microlearn.app" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href="https://www.tiktok.com/@microlearnapp" target="_blank" rel="noopener" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82c-.9-.94-1.4-2.19-1.4-3.48h-3.1v13.44c0 1.63-1.33 2.96-2.96 2.96a2.96 2.96 0 0 1 0-5.92c.28 0 .55.04.8.11V9.87a6.1 6.1 0 0 0-.8-.05A6.11 6.11 0 0 0 3 15.93a6.11 6.11 0 0 0 11.5 2.85 6.06 6.06 0 0 0 .6-2.65v-6.7a7.6 7.6 0 0 0 4.5 1.46V7.75c-1.03 0-2-.34-2.8-.93a4.2 4.2 0 0 1-.2-1z"/></svg>
-        </a>
-        <a href="https://www.youtube.com/@MicroLearnApp" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2s-.2-1.5-.8-2.1c-.8-.8-1.7-.8-2.1-.9C15.9 4 12 4 12 4h0s-3.9 0-6.7.2c-.4 0-1.3.1-2.1.9-.6.6-.8 2.1-.8 2.1S2.2 9 2.2 10.7v1.6c0 1.7.2 3.5.2 3.5s.2 1.5.8 2.1c.8.8 1.9.8 2.3.9 1.7.2 7.5.2 7.5.2s3.9 0 6.7-.2c.4-.1 1.3-.1 2.1-.9.6-.6.8-2.1.8-2.1s.2-1.7.2-3.5v-1.6C21.8 9 21.6 7.2 21.6 7.2zM9.9 14.6V8.8l5.4 2.9-5.4 2.9z"/></svg>
-        </a>
-    </div>
-    <div class="footer-copy">&copy; 2026 MicroLearn Official. Tüm hakları saklıdır.</div>
-</footer>
-
-<script>
-/* ══════════════════════════════════════════
-   1. PARTICLE CANVAS
-══════════════════════════════════════════ */
-(function(){
-    const canvas = document.getElementById('particle-canvas');
-    const ctx = canvas.getContext('2d');
-    let W, H, particles = [];
-
-    function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
-    window.addEventListener('resize', resize); resize();
-
-    function rand(min,max){ return Math.random()*(max-min)+min; }
-
-    function createParticle(){
-        return {
-            x: rand(0,W), y: rand(0,H),
-            vx: rand(-0.3,0.3), vy: rand(-0.6,-0.1),
-            size: rand(1,2.5),
-            alpha: rand(0.2,0.7),
-            color: Math.random() > 0.5 ? '124,58,237' : '6,182,212'
-        };
-    }
-
-    for(let i=0;i<90;i++) particles.push(createParticle());
-
-    // Mouse attraction
-    let mx = W/2, my = H/2;
-    document.addEventListener('mousemove', e=>{ mx=e.clientX; my=e.clientY; });
-
-    function draw(){
-        ctx.clearRect(0,0,W,H);
-        particles.forEach(p=>{
-            // faint attraction toward mouse
-            const dx = mx-p.x, dy = my-p.y;
-            const dist = Math.sqrt(dx*dx+dy*dy);
-            if(dist<200){ p.vx+=dx/dist*0.01; p.vy+=dy/dist*0.01; }
-
-            p.x+=p.vx; p.y+=p.vy;
-            p.vy*=0.999; p.vx*=0.999;
-
-            if(p.y<-10||p.x<-10||p.x>W+10){ p.x=rand(0,W); p.y=H+10; p.vx=rand(-0.3,0.3); p.vy=rand(-0.6,-0.1); }
-
-            ctx.beginPath();
-            ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
-            ctx.fillStyle=`rgba(${p.color},${p.alpha})`;
-            ctx.fill();
-        });
-
-        // Connect nearby particles
-        for(let i=0;i<particles.length;i++){
-            for(let j=i+1;j<particles.length;j++){
-                const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y;
-                const d=Math.sqrt(dx*dx+dy*dy);
-                if(d<100){
-                    ctx.beginPath();
-                    ctx.moveTo(particles[i].x,particles[i].y);
-                    ctx.lineTo(particles[j].x,particles[j].y);
-                    ctx.strokeStyle=`rgba(124,58,237,${0.12*(1-d/100)})`;
-                    ctx.lineWidth=0.5;
-                    ctx.stroke();
-                }
-            }
-        }
-        requestAnimationFrame(draw);
-    }
-    draw();
-})();
-</script>
-
-<script>
-/* ══════════════════════════════════════════
-   2. CURSOR GLOW
-══════════════════════════════════════════ */
-(function(){
-    const glow = document.getElementById('cursorGlow');
-    document.addEventListener('mousemove', e=>{
-        glow.style.transform = `translate(${e.clientX - 200}px, ${e.clientY - 200}px)`;
-    }, { passive: true });
-})();
-
-/* ══════════════════════════════════════════
-   3. NAVBAR SCROLL
-══════════════════════════════════════════ */
-(function(){
-    const nav = document.getElementById('navbar');
-    window.addEventListener('scroll', ()=>{
-        // Mobilde navbar'ın kendi arka planı var, inline stil onu ezmesin
-        if (window.matchMedia('(max-width: 768px)').matches) return;
-        nav.style.background = 'transparent';
-        nav.style.backdropFilter = 'none';
-        nav.style.boxShadow = 'none';
-    }, { passive: true });
-})();
-
-/* ══════════════════════════════════════════
-   3b. MOBİL MENÜ (hamburger)
-══════════════════════════════════════════ */
-(function(){
-    const toggle = document.getElementById('navToggle');
-    const links  = document.getElementById('navLinks');
-    if (!toggle || !links) return;
-
-    const setOpen = (open) => {
-        links.classList.toggle('open', open);
-        toggle.classList.toggle('open', open);
-        toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
-    };
-
-    toggle.addEventListener('click', () => setOpen(!links.classList.contains('open')));
-
-    // Bir bağlantıya tıklanınca menü kapansın
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
-
-    // Menü dışına tıklayınca kapansın
-    document.addEventListener('click', (e) => {
-        if (!links.classList.contains('open')) return;
-        if (!links.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
-    });
-
-    // Masaüstüne geçilirse açık kalmasın
-    window.matchMedia('(min-width: 769px)').addEventListener('change', (e) => {
-        if (e.matches) setOpen(false);
-    });
-})();
-
-/* ══════════════════════════════════════════
-   4. SCROLL REVEAL
-══════════════════════════════════════════ */
-(function(){
-    const els = document.querySelectorAll('.reveal');
-    const io = new IntersectionObserver((entries)=>{
-        entries.forEach(e=>{
-            if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); }
-        });
-    },{ threshold:0.15 });
-    els.forEach(el=>io.observe(el));
-})();
-
-/* ══════════════════════════════════════════
-   5. COUNTER ANIMATION
-══════════════════════════════════════════ */
-(function(){
-    const counters = document.querySelectorAll('.stat-num[data-target]');
-    const io = new IntersectionObserver(entries=>{
-        entries.forEach(e=>{
-            if(!e.isIntersecting) return;
-            const el = e.target;
-            const target = +el.dataset.target;
-            const duration = 1800;
-            const step = 16;
-            const increment = target / (duration/step);
-            let current = 0;
-            const timer = setInterval(()=>{
-                current += increment;
-                if(current >= target){ current = target; clearInterval(timer); }
-                el.textContent = target >= 1000
-                    ? Math.floor(current).toLocaleString('tr-TR') + '+'
-                    : Math.floor(current) + (target === 5 ? ' dk' : '');
-            }, step);
-            io.unobserve(el);
-        });
-    },{ threshold:0.5 });
-    counters.forEach(c=>io.observe(c));
-})();
-</script>
-
-<script>
-/* ══════════════════════════════════════════
-   6. CARD MAGNETIC HOVER EFFECT
-══════════════════════════════════════════ */
-(function(){
-    document.querySelectorAll('.feature-card').forEach(card=>{
-        card.addEventListener('mousemove', e=>{
-            const rect = card.getBoundingClientRect();
-            const x = ((e.clientX - rect.left) / rect.width  * 100).toFixed(1);
-            const y = ((e.clientY - rect.top)  / rect.height * 100).toFixed(1);
-            card.style.setProperty('--mx', x + '%');
-            card.style.setProperty('--my', y + '%');
-
-            // subtle tilt
-            const tX = ((e.clientX - rect.left) / rect.width  - 0.5) * 8;
-            const tY = ((e.clientY - rect.top)  / rect.height - 0.5) * 8;
-            card.style.transform = `translateY(-6px) rotateX(${-tY}deg) rotateY(${tX}deg)`;
-        });
-        card.addEventListener('mouseleave', ()=>{
-            card.style.transform = '';
-        });
-    });
-})();
-
-/* ══════════════════════════════════════════
-   7. BUTTON RIPPLE EFFECT
-══════════════════════════════════════════ */
-(function(){
-    document.querySelectorAll('.btn-primary').forEach(btn=>{
-        btn.addEventListener('click', function(e){
-            const rect = this.getBoundingClientRect();
-            const ripple = document.createElement('span');
-            const size = Math.max(rect.width, rect.height) * 2;
-            ripple.style.cssText = `
-                position:absolute;
-                width:${size}px;height:${size}px;
-                border-radius:50%;
-                background:rgba(255,255,255,0.25);
-                transform:translate(-50%,-50%) scale(0);
-                animation:rippleAnim 0.6s ease-out forwards;
-                left:${e.clientX - rect.left}px;
-                top:${e.clientY - rect.top}px;
-                pointer-events:none;
-            `;
-            this.appendChild(ripple);
-            setTimeout(()=>ripple.remove(), 700);
-        });
-    });
-})();
-
-/* ══════════════════════════════════════════
-   8. SMOOTH SCROLL FOR NAV LINKS
-══════════════════════════════════════════ */
-(function(){
-    document.querySelectorAll('a[href^="#"]').forEach(a=>{
-        a.addEventListener('click', e=>{
-            const target = document.querySelector(a.getAttribute('href'));
-            if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
-        });
-    });
-})();
-</script>
-
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-04LV48G2HG");</script>
+<title>MicroLearn</title>
+<meta name="description" content="Günde beş dakikada herkesten çok bil: bilim, tarih, uzay, kodlama ve daha fazlasından kısa bilgi kartları, quizler, seri ve haftalık ligler. Ücretsiz, kayıt gerektirmez.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MicroLearn · Kaydırmayı bırak. Bir şey öğren.">
+<meta property="og:description" content="Kısa bilgi kartları, quizler, seri ve ligler. Ücretsiz, kayıtsız, internetsiz de çalışır.">
+<meta property="og:image" content="https://microlearnofficial.github.io/og-image.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EEF2FE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
-/* ══════════════════════════════════════════
-   EXTRA CSS — ripple + tilt + fine polish
-══════════════════════════════════════════ */
-@keyframes rippleAnim {
-    to { transform: translate(-50%,-50%) scale(1); opacity: 0; }
+/* Layout: tek 3D telefon sabit sahnede. Açılışta vaadi verir, sonra ortada bize bakıp temaları gezer,
+   özellikleri anlatır ve lig bölümünde Bronz'dan Elmas'a tırmanır. */
+:root{
+  --bg:#EEF2FE;          /* logonun lavanta zemini */
+  --ink:#14123A;         /* gece çivit */
+  --soft:#5F5D88;
+  --indigo:#433CCA;      /* logo moru */
+  --hair:rgba(20,18,58,.12);
+  --card:#FFFFFF;
+  --ok:#1E9A62; --bad:#CF3F3F;
+  --f-sans:"Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-serif:"Instrument Serif", "Times New Roman", Georgia, serif;
+  --f-mono:"Geist Mono", ui-monospace, Menlo, monospace;
+  --gut:clamp(20px,5vw,72px);
+  color-scheme:light;
 }
-.feature-card { transform-style: preserve-3d; perspective: 1000px; }
+html.dark{--ink:#F1F0FF;--soft:rgba(241,240,255,.72);--hair:rgba(241,240,255,.18);--indigo:#B9B4FF}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:17px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body,h1,h2,p,.label,.btn,em,.brand,.tname,.bars i{transition:color 1.2s ease, background-color 1.2s ease, box-shadow 1.2s ease}
+a{color:inherit}
+h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
+em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--indigo)}
+.label{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:4px;border-radius:8px}
 
-/* Glowing border sweep on hover */
-.feature-card::after {
-    content:''; position:absolute; inset:-1px; border-radius:24px;
-    background: linear-gradient(135deg, rgba(124,58,237,0.6), rgba(6,182,212,0.4), transparent, transparent);
-    opacity:0; transition:opacity 0.4s;
-    pointer-events:none;
-    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    mask-composite: exclude;
-    padding:1px;
-}
-.feature-card:hover::after { opacity:1; }
+/* ---------- arka plan katmanları (yumuşak geçiş) ---------- */
+.bgs{position:fixed;inset:0;z-index:0;pointer-events:none}
+.bgl{position:absolute;inset:0;opacity:0;transition:opacity 1.8s cubic-bezier(.4,0,.2,1)}
+.bgl.on{opacity:1}
+.bgl.under{z-index:0;transition:none}
+.bgl.top{z-index:1}
+.bgl[data-t="lavanta"]{background:linear-gradient(125deg,#EEF2FE 0%,#ECE6FC 35%,#E4ECFD 65%,#F1EEFE 100%);background-size:220% 220%;animation:drift 26s ease-in-out infinite alternate}
+.bgl[data-t="kiraz"]{background:linear-gradient(160deg,#FFF4F6 0%,#FCE6EE 55%,#F7E6F6 100%)}
+.bgl[data-t="doga"]{background:linear-gradient(160deg,#F4F8EE 0%,#E6F1DD 60%,#EDF5E6 100%)}
+.bgl[data-t="gokyuzu"]{background:radial-gradient(60% 50% at 85% 8%,rgba(255,236,150,.55),transparent 70%),linear-gradient(170deg,#EEF6FD 0%,#DDEBFA 100%)}
+.bgl[data-t="okyanus"]{background:radial-gradient(80% 60% at 50% 0%,#17405A,transparent 70%),linear-gradient(180deg,#0F2A3B 0%,#0A1A27 100%)}
+.bgl[data-t="gece"]{background:radial-gradient(70% 50% at 30% 20%,#2A1856,transparent 70%),linear-gradient(180deg,#170E2E 0%,#0C0719 100%)}
+.bgl[data-t="aurora"]{background:#06070F;overflow:hidden}
+.bgl[data-t="aurora"]::before,.bgl[data-t="aurora"]::after{content:"";position:absolute;inset:-30%;filter:blur(60px);opacity:.75;
+  background:linear-gradient(115deg,transparent 30%,#0F7A4C 42%,transparent 52%,#5B1FA8 62%,transparent 74%);animation:aur 18s ease-in-out infinite alternate}
+.bgl[data-t="aurora"]::after{background:linear-gradient(70deg,transparent 35%,#1B4FC2 45%,transparent 55%,#139E6B 66%,transparent 78%);animation-duration:24s;animation-direction:alternate-reverse;opacity:.55}
+/* lig kademeleri: hafif tonlar */
+.bgl[data-t="bronz"]{background:radial-gradient(70% 60% at 75% 30%,#F8E3D1,transparent 70%),linear-gradient(160deg,#FBF3EC 0%,#F2E2D4 100%)}
+.bgl[data-t="gumus"]{background:radial-gradient(70% 60% at 75% 30%,#FFFFFF,transparent 70%),linear-gradient(160deg,#F4F6F9 0%,#E3E7EE 100%)}
+.bgl[data-t="altin"]{background:radial-gradient(70% 60% at 75% 30%,#FFF1BF,transparent 70%),linear-gradient(160deg,#FEFAEC 0%,#F6EAC6 100%)}
+.bgl[data-t="yakut"]{background:radial-gradient(70% 60% at 75% 30%,#FAD3DB,transparent 70%),linear-gradient(160deg,#FEF3F5 0%,#F5DCE2 100%)}
+.bgl[data-t="elmas"]{background:radial-gradient(70% 60% at 75% 30%,#D2F1FB,transparent 70%),linear-gradient(160deg,#F1FAFE 0%,#DDEFF8 100%)}
+@keyframes drift{from{background-position:0% 30%}to{background-position:100% 70%}}
+@keyframes aur{from{transform:translate(-6%,-4%) rotate(-4deg)}to{transform:translate(6%,5%) rotate(5deg)}}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;display:block}
+main,footer{position:relative;z-index:3}
 
-/* Testimonial glow */
-.testimonial:hover { box-shadow: 0 0 40px rgba(124,58,237,0.15); }
+/* ---------- üst çubuk ---------- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;align-items:center;justify-content:space-between;
+  padding:calc(env(safe-area-inset-top,0px) + 16px) var(--gut) 14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:500;font-size:17px;letter-spacing:-.02em}
+.brand img{width:26px;height:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:500 15px/1 var(--f-sans);letter-spacing:-.01em;
+  padding:15px 24px;border-radius:999px;background:var(--ink);color:var(--bg);border:0;cursor:pointer}
+html.dark .btn{color:#14123A}
+.btn:hover{background:var(--indigo);color:#fff}
+.btn svg{width:16px;height:16px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--hair)}
+.btn.sm{padding:10px 16px;font-size:14px}
 
-/* Stat divider */
-.hero-stats .stat + .stat {
-    border-left: 1px solid var(--border);
-    padding-left: 48px;
-}
+/* ---------- 0. açılış: vaat ---------- */
+.hero{min-height:100svh;height:100svh;display:flex;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 90px) var(--gut) 40px}
+.hero .copy{max-width:560px;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,5vw,80px);font-weight:300;letter-spacing:-.045em}
+.hero h1 em{display:block}
+.hero .sub{margin:0;color:var(--soft);font-size:clamp(16px,1.35vw,19px);max-width:34ch}
+.hero .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hero .note{font-size:13.5px;color:var(--soft)}
+.store{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font:500 12px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);opacity:.8}
+.store svg{width:10px;height:10px;color:var(--indigo)}
+.hero .copy > *{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero .copy > :nth-child(2){animation-delay:.1s}.hero .copy > :nth-child(3){animation-delay:.2s}.hero .copy > :nth-child(4){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
-/* Subtle text shimmer on h1 load */
-.hero h1 { animation: fadeSlideDown 0.9s 0.1s ease both; }
+/* ---------- 1. tema turu: telefon ortada ---------- */
+.tour{position:relative}
+.tour .stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;
+  padding:calc(env(safe-area-inset-top,0px) + 86px) var(--gut) calc(env(safe-area-inset-bottom,0px) + 30px)}
+.tour h2{font-size:clamp(30px,3.4vw,50px);font-weight:300;letter-spacing:-.04em}
+.dock{display:flex;flex-direction:column;align-items:center;gap:14px}
+.tname{font-family:var(--f-serif);font-style:italic;font-size:30px;line-height:1;min-height:30px;transition:opacity .6s ease, transform .6s ease}
+.tname.out{opacity:0;transform:translateY(6px)}
+.bars{display:flex;gap:6px}
+.bars i{width:22px;height:3px;border-radius:2px;background:var(--hair)}
+.bars i.on{background:var(--ink)}
 
-/* Phone glow */
-.phone-frame::before {
-    content:''; position:absolute; inset:-2px; border-radius:42px;
-    background: linear-gradient(135deg, rgba(124,58,237,0.5), rgba(6,182,212,0.3));
-    z-index:-1; filter:blur(16px); opacity:0.6;
-}
+/* ---------- 2. özellikler ---------- */
+.sec{min-height:100svh;display:flex;align-items:center;padding-inline:var(--gut);padding-block:120px}
+.copy{max-width:440px;display:flex;flex-direction:column;gap:18px}
+.sec.left .copy{margin-right:auto}
+.sec.right .copy{margin-left:auto}
+.sec h2{font-size:clamp(40px,5vw,72px)}
+.sec p{margin:0;color:var(--soft);font-size:18px;max-width:36ch}
 
-/* Section divider line */
-.section-divider {
-    height:1px;
-    background: linear-gradient(90deg, transparent, rgba(124,58,237,0.4), rgba(6,182,212,0.3), transparent);
-    margin:0 6%;
-    position:relative; z-index:2;
-}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
 
-/* Scrollbar */
-::-webkit-scrollbar { width:6px; }
-::-webkit-scrollbar-track { background:var(--bg-dark); }
-::-webkit-scrollbar-thumb { background:rgba(124,58,237,0.4); border-radius:3px; }
-::-webkit-scrollbar-thumb:hover { background:rgba(124,58,237,0.7); }
-
-/* Selection */
-::selection { background:rgba(124,58,237,0.4); color:#fff; }
-
-/* ══════════════════════════════════════════
-   MOBİL NAVBAR
-   Logo masaüstünde 150px — telefonda ekranın
-   yarısını kaplıyordu; linkler de tek satıra
-   sığmayıp taşıyordu. Burada logo küçültülüp
-   linkler hamburger menüye alınıyor.
-══════════════════════════════════════════ */
-.nav-toggle {
-    display: none;
-    background: rgba(255,255,255,0.04);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    width: 42px; height: 42px;
-    padding: 0;
-    cursor: pointer;
-    flex-direction: column; align-items: center; justify-content: center; gap: 5px;
-}
-.nav-toggle span {
-    display: block;
-    width: 18px; height: 2px;
-    background: var(--text);
-    border-radius: 2px;
-    transition: transform 0.3s, opacity 0.2s;
-}
-.nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-.nav-toggle.open span:nth-child(2) { opacity: 0; }
-.nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-@media (max-width: 768px) {
-    nav {
-        padding: 8px 5%;
-        background: rgba(10,10,15,0.72);
-        backdrop-filter: blur(20px) saturate(160%);
-        border-bottom: 1px solid var(--border);
-    }
-    .nav-logo img { height: 52px; }
-    .nav-toggle { display: flex; }
-
-    .nav-links {
-        position: absolute;
-        top: 100%; left: 0; right: 0;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 0 5%;
-        background: rgba(10,10,15,0.96);
-        backdrop-filter: blur(20px);
-        border-bottom: 1px solid var(--border);
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.35s ease, padding 0.35s ease;
-    }
-    .nav-links.open {
-        max-height: 340px;
-        padding: 8px 5% 20px;
-    }
-    .nav-links a {
-        padding: 15px 2px;
-        font-size: 16px;
-        border-bottom: 1px solid var(--border);
-    }
-    .nav-links a:last-child { border-bottom: none; }
-    .nav-cta {
-        text-align: center;
-        margin-top: 14px;
-        padding: 14px 22px !important;
-    }
-
-    /* Hero, artık daha alçak olan navbar'a göre yukarı çekiliyor */
-    .hero { padding: 96px 20px 64px; }
-
-    /* Dikey ayraç mobilde alt alta dizilince yanlış yerde duruyordu */
-    .hero-stats { gap: 28px 36px; margin-top: 48px; }
-    .hero-stats .stat + .stat { border-left: none; padding-left: 0; }
+/* ---------- 2b. kategoriler: kartlar telefonun arkasından açılır ---------- */
+.cats{position:relative}
+.cats .stick{position:sticky;top:0;height:100svh;overflow:hidden}
+.cats .copy{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 86px);margin:0 auto;max-width:640px;padding-inline:var(--gut);align-items:center;text-align:center;gap:10px}
+.cats h2{font-size:clamp(30px,3.4vw,50px);font-weight:300;letter-spacing:-.04em}
+.cats p{margin:0;color:var(--soft);font-size:17px}
+.deck{position:absolute;inset:0;pointer-events:none}
+.ccard{position:absolute;left:0;top:0;width:var(--cw);height:var(--ch);opacity:0;will-change:transform,opacity;
+  background:rgba(255,255,255,.86);border-radius:18px;padding:10px;display:flex;flex-direction:column;gap:8px;color:#14123A;
+  box-shadow:0 1px 0 rgba(20,18,58,.05), 0 24px 44px -26px rgba(20,18,58,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ccard .lt{flex:1;min-height:0;border-radius:12px;background:var(--bgc);display:grid;place-items:center;overflow:hidden}
+.ccard .lt>div{width:84%;height:84%}
+.ccard b{font-weight:500;font-size:15px;letter-spacing:-.015em;line-height:1.1;padding-inline:2px}
+.ccard small{font-size:11.5px;line-height:1.3;color:#5F5D88;padding-inline:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:820px){
+  .cats h2{font-size:clamp(28px,8vw,36px)}
+  .cats p{font-size:15.5px}
+  .ccard{padding:7px;gap:6px;border-radius:14px}
+  .ccard .lt{border-radius:9px}
+  .ccard b{font-size:13px}
+  .ccard small{display:none}
 }
 
+/* ---------- 3. lig: Bronz'dan Elmas'a ---------- */
+.lig{position:relative}
+.lig .stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:100px var(--gut) 60px}
+.lig .copy{margin-left:auto;max-width:520px;gap:16px}
+.tiers{position:relative;height:1.12em;font-family:var(--f-serif);font-style:italic;font-size:clamp(88px,11vw,170px);line-height:1;letter-spacing:-.02em}
+.tw{position:absolute;left:-.04em;bottom:.06em;padding:0 .08em;white-space:nowrap;
+  background:linear-gradient(100deg,var(--a) 0%,var(--b) 40%,color-mix(in srgb,var(--b),#fff 50%) 50%,var(--b) 60%,var(--a) 100%);background-size:260% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  clip-path:inset(100% -5% -15% -5%);transform:translateY(22%);filter:blur(8px);opacity:0;
+  transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1), filter 1.1s ease, opacity .7s ease;
+  animation:shine 5s linear infinite}
+.tw.on{clip-path:inset(-15% -5% -15% -5%);transform:none;filter:blur(0);opacity:1}
+.tw.past{clip-path:inset(-15% -5% -15% -5%);transform:translateY(-28%) scale(.97);filter:blur(12px);opacity:0}
+@keyframes shine{from{background-position:130% 0}to{background-position:-130% 0}}
+.ligh{font-size:clamp(30px,3vw,44px);font-weight:300;letter-spacing:-.035em;margin-bottom:6px}
+.lig p{margin:0;color:var(--soft);font-size:18px;max-width:34ch}
+.ladder{display:flex;gap:6px;list-style:none;margin:6px 0 0;padding:0}
+.ladder li{display:flex;flex-direction:column;gap:8px;font:500 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);opacity:.55;transition:opacity .8s}
+.ladder li::before{content:"";width:52px;height:3px;border-radius:2px;background:var(--hair);transition:background .8s}
+.ladder li.on{opacity:1;color:var(--ink)}
+.ladder li.on::before{background:linear-gradient(90deg,var(--a),var(--b))}
 
-/* Focus outline */
-a:focus-visible { outline:2px solid var(--primary-2); outline-offset:4px; border-radius:4px; }
+/* ---------- 4. quiz ---------- */
+.try{min-height:100svh;padding-inline:var(--gut);padding-block:120px;display:flex;align-items:center}
+.try .wrap{margin-left:auto;width:min(410px,44%);display:flex;flex-direction:column;gap:20px}
+.try h2{font-size:clamp(36px,4vw,58px)}
+.qwrap{perspective:1600px}
+.qcard{position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.2,1);min-height:360px}
+.qcard.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:rgba(255,255,255,.88);color:#14123A;
+  border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px;
+  box-shadow:0 1px 0 rgba(20,18,58,.06), 0 30px 60px -36px rgba(20,18,58,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.face.back{transform:rotateY(180deg)}
+.face .label{color:#5F5D88;font-size:11px}
+.qtop{display:flex;justify-content:space-between;align-items:center}
+.dots{display:flex;gap:5px}
+.dots i{width:18px;height:3px;border-radius:2px;background:rgba(20,18,58,.12);transition:background .4s}
+.dots i.ok{background:var(--ok)}.dots i.bad{background:var(--bad)}
+.face h3{margin:0;font-weight:400;font-size:clamp(20px,1.8vw,23px);line-height:1.25;letter-spacing:-.02em}
+.opts{display:flex;flex-direction:column;margin-top:auto;border-top:1px solid rgba(20,18,58,.1)}
+.opts button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:12px 2px;border-bottom:1px solid rgba(20,18,58,.1);font-size:15.5px;transition:padding .25s, color .25s}
+.opts button::after{content:"→";color:#8B89AE;transition:transform .25s}
+.opts button:hover{padding-left:10px;color:#433CCA}
+.opts button:focus-visible{outline:2px solid #433CCA;outline-offset:2px}
+.v{font-family:var(--f-serif);font-style:italic;font-size:48px;line-height:1;margin-top:4px}
+.v.ok{color:var(--ok)}.v.bad{color:var(--bad)}
+.face p{margin:0;color:#5F5D88;font-size:15px;line-height:1.55}
+.face .ans{color:#14123A;font-weight:500}
+.coins{font-family:var(--f-mono);font-size:12px;color:#5F5D88}
+.face .btn{background:#14123A;color:#fff}
+.face .btn.ghost{background:transparent;color:#14123A;box-shadow:inset 0 0 0 1px rgba(20,18,58,.15)}
+.face .foot{margin-top:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+
+/* ---------- 5. kapanış ---------- */
+.end{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-inline:var(--gut);padding-block:120px 40px;gap:24px}
+.end h2{font-size:clamp(48px,7vw,104px);font-weight:300}
+.end .small{color:var(--soft);font-size:15px}
+footer{display:flex;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding:28px var(--gut) calc(env(safe-area-inset-bottom,0px) + 28px);border-top:1px solid var(--hair);font-size:14px;color:var(--soft)}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+footer .soc{display:inline-flex;align-items:center;gap:7px}
+footer .soc svg{width:16px;height:16px}
+
+.fallback{display:none}
+.no-gl .fallback{display:block;position:fixed;z-index:2;right:8vw;top:50%;transform:translateY(-50%);height:min(64svh,620px);width:auto;border-radius:34px;border:7px solid #14123A}
+@media (max-width:820px){.no-gl .fallback{right:auto;left:50%;top:auto;bottom:24px;transform:translateX(-50%);height:42svh}}
+
+@media (max-width:820px){
+  .hero{align-items:flex-start;text-align:center;padding-top:calc(env(safe-area-inset-top,0px) + 92px)}
+  .hero .copy{margin:0 auto;align-items:center;gap:16px}
+  .store{align-self:center}
+  .hero h1{font-size:clamp(40px,11.4vw,54px)}
+  .hero .sub{font-size:16px}
+  .hero .row{flex-direction:column;gap:12px}
+  .sec{align-items:flex-end;padding-block:56svh 56px}
+  .sec.right .copy,.sec.left .copy{margin:0 auto}
+  .try .wrap{margin:0 auto;width:100%}
+  .sec h2{font-size:clamp(36px,10vw,52px)}
+  .sec p{font-size:16.5px}
+  .try{padding-block:30svh 48px;align-items:flex-start}
+  .qcard{min-height:340px}
+  .face{padding:20px}
+  .end{padding-top:50svh}
+  .tour .stick{padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+  .tour h2{font-size:clamp(28px,8vw,38px)}
+  .tname{font-size:24px;min-height:24px}
+  .lig .stick{align-items:flex-end;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 48px)}
+  .lig .copy{margin:0;width:100%;gap:12px}
+  .tiers{font-size:clamp(72px,22vw,104px)}
+  .lig p{font-size:16.5px}
+  .ladder li::before{width:min(52px,calc((100vw - 64px) / 5))}
+  .no-gl .sec{padding-top:120px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .bgl,.tw,.hero .copy > *{animation:none!important}
+}
 </style>
 
+</head>
+<body>
+<div class="bgs" aria-hidden="true">
+  <div class="bgl on top" data-t="lavanta"></div><div class="bgl" data-t="kiraz"></div><div class="bgl" data-t="doga"></div>
+  <div class="bgl" data-t="gokyuzu"></div><div class="bgl" data-t="okyanus"></div><div class="bgl" data-t="gece"></div><div class="bgl" data-t="aurora"></div>
+  <div class="bgl" data-t="bronz"></div><div class="bgl" data-t="gumus"></div><div class="bgl" data-t="altin"></div><div class="bgl" data-t="yakut"></div><div class="bgl" data-t="elmas"></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<canvas id="gl" aria-hidden="true"></canvas>
+<img class="fallback" src="img/t-lavanta.jpg" alt="MicroLearn kart ekranı">
+
+<header class="bar">
+  <a class="brand" href="#top"><img src="favicon.png" alt="">MicroLearn</a>
+  <a class="btn sm" data-loc="nav" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.app.microlearn&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav%26utm_campaign%3Dyeni_site">İndir</a>
+</header>
+
+<main id="top">
+  <!-- 0. AÇILIŞ: VAAT -->
+  <section class="hero" id="hero" data-step="0" aria-labelledby="h1">
+    <div class="copy">
+      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.4-9.4a.7.7 0 0 0 0-1.2L4.9 2a.6.6 0 0 0-.9.6z"/></svg>Google Play'de</span>
+      <h1 id="h1">Kaydırmayı bırak. <em>Bir şey öğren.</em></h1>
+      <p class="sub">Günde beş dakika, bir bilgi kartı.</p>
+      <div class="row">
+        <a class="btn" data-loc="hero" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.app.microlearn&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero%26utm_campaign%3Dyeni_site">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6l16.4-9.4a.7.7 0 0 0 0-1.2L4.9 2a.6.6 0 0 0-.9.6z"/></svg>Ücretsiz indir</a>
+        <span class="note">Kayıt yok · İnternetsiz çalışır</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. TEMA TURU -->
+  <section class="tour" id="tour" data-step="1" aria-labelledby="tour-h">
+    <div class="stick">
+      <h2 id="tour-h">Yedi tema. <em>Biri tam sana göre.</em></h2>
+      <div class="dock" aria-live="polite">
+        <div class="tname" id="tname">Lavanta</div>
+        <div class="bars" id="bars" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ÖZELLİKLER -->
+  <section class="cats" id="cats" data-step="2" aria-labelledby="cats-h">
+    <div class="stick">
+      <div class="copy">
+        <span class="label">Oku</span>
+        <h2 id="cats-h">Tek bilgi. <em>Doksan saniye.</em></h2>
+        <p>Bilimden tarihe, uzaydan spora sekiz kategori.</p>
+      </div>
+      <div class="deck" id="deck"></div>
+    </div>
+  </section>
+  <section class="sec right" data-step="3">
+    <div class="copy">
+      <span class="label rv">Pekiştir</span>
+      <h2 class="rv">Okudun mu?<br><em>Bir soru.</em></h2>
+      <p class="rv">Doğru cevap coin kazandırır. Yanlışların sonra yeniden sorulur.</p>
+    </div>
+  </section>
+  <section class="sec left" data-step="4">
+    <div class="copy">
+      <span class="label rv">Seri</span>
+      <h2 class="rv">Her gün biraz.<br><em>Seri büyür.</em></h2>
+      <p class="rv">Bir günü kaçırırsan Seri Dondurma serini korur.</p>
+    </div>
+  </section>
+
+  <!-- 3. LİG -->
+  <section class="lig" id="lig" data-step="5" aria-labelledby="lig-h">
+    <div class="stick">
+      <div class="copy">
+        <h2 class="ligh" id="lig-h">Herkesle yarış. <em>Zirveyi hedefle.</em></h2>
+        <div class="tiers" id="tiers" aria-live="polite"></div>
+        <p>Her hafta ilk beşe gir, bir üst lige çık.</p>
+        <ol class="ladder" id="ladder" aria-hidden="true"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. QUIZ -->
+  <section class="try" id="dene" data-step="6" aria-labelledby="try-h">
+    <div class="wrap">
+      <span class="label rv">Uygulamadan üç gerçek soru</span>
+      <h2 id="try-h" class="rv">Şimdi <em>sen dene.</em></h2>
+      <div class="qwrap rv"><div class="qcard" id="qcard"><div class="face front" id="qfront" aria-live="polite"></div><div class="face back" id="qback" aria-live="polite"></div></div></div>
+    </div>
+  </section>
+
+  <!-- 5. KAPANIŞ -->
+  <section class="end" data-step="7" aria-labelledby="end-h">
+    <h2 id="end-h" class="rv">Beş dakikan<br><em>var mı?</em></h2>
+    <a class="btn rv" data-loc="cta" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.app.microlearn&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcta%26utm_campaign%3Dyeni_site">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.6l16.4-9.4a.7.7 0 0 0 0-1.2L4.9 2a.6.6 0 0 0-.9.6z"/></svg>Google Play'den ücretsiz indir</a>
+    <span class="small rv">Kayıt gerektirmez · İnternetsiz de çalışır</span>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 MicroLearn · microlearn.official@gmail.com</span>
+  <nav aria-label="Bağlantılar">
+    <a href="privacy.html">Gizlilik</a><a href="terms.html">Kullanım Şartları</a><a href="delete-account.html">Hesabımı Sil</a>
+    <a href="https://www.instagram.com/microlearn.app" target="_blank" rel="noopener" class="soc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>Instagram</a>
+    <a href="https://www.tiktok.com/@microlearnapp" target="_blank" rel="noopener" class="soc"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.2c0 3.3-2.6 5.9-5.9 5.9S4.8 18.4 4.8 15.1c0-3.4 2.9-6 6.3-5.8v3.2c-1.6-.3-3.1.9-3.1 2.6 0 1.5 1.2 2.7 2.7 2.7 1.6 0 2.8-1.2 2.8-3V3h3.1z"/></svg>TikTok</a>
+    <a href="https://www.youtube.com/@MicroLearnApp" target="_blank" rel="noopener" class="soc"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 8.2c-.2-1.6-1-2.7-2.6-2.9C17 5 12 5 12 5s-5 0-7.4.3C3 5.5 2.2 6.6 2 8.2 1.8 9.6 1.8 12 1.8 12s0 2.4.2 3.8c.2 1.6 1 2.7 2.6 2.9C7 19 12 19 12 19s5 0 7.4-.3c1.6-.2 2.4-1.3 2.6-2.9.2-1.4.2-3.8.2-3.8s0-2.4-.2-3.8zM10 15V9l5.2 3L10 15z"/></svg>YouTube</a>
+  </nav>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie_light.min.js"></script>
+<script>
+/* ===== Uygulamadaki temalar ve lig kademeleri ===== */
+window.THEMES = [
+  {id:'lavanta', name:'Lavanta',        img:'img/t-lavanta.jpg', dark:false, fx:'dots',    body:0xC9CEF4},
+  {id:'kiraz',   name:'Kiraz Çiçeği',   img:'img/t-kiraz.jpg',   dark:false, fx:'petals',  body:0xF2CAD6},
+  {id:'doga',    name:'Doğa',           img:'img/t-doga.jpg',    dark:false, fx:'leaves',  body:0xC9DDB8},
+  {id:'gokyuzu', name:'Gökyüzü',        img:'img/t-gokyuzu.jpg', dark:false, fx:'sky',     body:0xC5DAF2},
+  {id:'okyanus', name:'Okyanus',        img:'img/t-okyanus.jpg', dark:true,  fx:'bubbles', body:0x5E8296},
+  {id:'gece',    name:'Gece',           img:'img/t-gece.jpg',    dark:true,  fx:'stars',   body:0x6B5C96},
+  {id:'aurora',  name:'Kuzey Işıkları', img:'img/t-aurora.jpg',  dark:true,  fx:'stars',   body:0x5D6A8C}
+];
+const TIERS = [
+  {id:'bronz', name:'Bronz', a:'#9C5A2E', b:'#D9925F', glint:'#D49A6A', body:0xE3C2A6},
+  {id:'gumus', name:'Gümüş', a:'#6E7789', b:'#B7C0CF', glint:'#A9B3C4', body:0xD5DAE3},
+  {id:'altin', name:'Altın', a:'#B07E10', b:'#EBC24A', glint:'#E6B940', body:0xEED9A0},
+  {id:'yakut', name:'Yakut', a:'#9E0F33', b:'#E0476A', glint:'#E05A75', body:0xEDB8C2},
+  {id:'elmas', name:'Elmas', a:'#145E96', b:'#4FB6E0', glint:'#6CC8EC', body:0xC4E6F2}
+];
+document.documentElement.classList.add('js');
+
+(function(){
+  const T = window.THEMES, tour = document.getElementById('tour'), lig = document.getElementById('lig');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // her tema ve her lig kademesi için uzun, sakin bir kaydırma payı
+  tour.style.height = 'calc(100svh + ' + T.length * 85 + 'svh)';
+  lig.style.height = 'calc(100svh + ' + TIERS.length * 75 + 'svh)';
+
+  const tname = document.getElementById('tname'), bars = document.getElementById('bars');
+  T.forEach(() => bars.appendChild(document.createElement('i')));
+  const tiersEl = document.getElementById('tiers'), ladder = document.getElementById('ladder');
+  TIERS.forEach(t => {
+    const w = document.createElement('span'); w.className = 'tw'; w.textContent = t.name;
+    w.style.setProperty('--a', t.a); w.style.setProperty('--b', t.b); tiersEl.appendChild(w);
+    const li = document.createElement('li'); li.textContent = t.name;
+    li.style.setProperty('--a', t.a); li.style.setProperty('--b', t.b); ladder.appendChild(li);
+  });
+
+  // Sahne: arka plan + koyu/açık + parçacık + telefon gövde rengi
+  window.siteTheme = 0;
+  let shownScene = '', shownTheme = -1, shownTier = -1, nameTimer, bgTimer;
+  function scene(bg, dark, fx, fxColor, body){
+    if (bg === shownScene) return; shownScene = bg;
+    const prev = document.querySelector('.bgl.top'), next = document.querySelector('.bgl[data-t="' + bg + '"]');
+    document.querySelectorAll('.bgl').forEach(l => { if (l !== prev && l !== next) l.classList.remove('on', 'top', 'under'); });
+    if (prev && prev !== next){ prev.classList.remove('top'); prev.classList.add('under'); }
+    next.classList.remove('under'); next.classList.add('top', 'on');
+    clearTimeout(bgTimer); bgTimer = setTimeout(() => { if (prev && prev !== next) prev.classList.remove('on', 'under'); }, 1900);
+    document.documentElement.classList.toggle('dark', dark);
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#0E0A1E' : '#EEF2FE';
+    window.dispatchEvent(new CustomEvent('scenechange', {detail:{bg, fx, fxColor, body}}));
+  }
+  function theme(idx){
+    const t = T[idx];
+    scene(t.id, t.dark, t.fx, null, t.body);
+    if (idx === shownTheme) return; shownTheme = idx; window.siteTheme = idx;
+    [...bars.children].forEach((b, k) => b.classList.toggle('on', k <= idx));
+    tname.classList.add('out'); clearTimeout(nameTimer);
+    nameTimer = setTimeout(() => { tname.textContent = t.name; tname.classList.remove('out'); }, reduce ? 0 : 450);
+    window.dispatchEvent(new CustomEvent('themechange', {detail: t}));
+  }
+  function tier(idx){
+    const t = TIERS[idx];
+    scene(t.id, false, 'glint', t.glint, t.body);
+    if (idx === shownTier) return; shownTier = idx;
+    [...tiersEl.children].forEach((w, k) => { w.classList.toggle('on', k === idx); w.classList.toggle('past', k < idx); });
+    [...ladder.children].forEach((l, k) => l.classList.toggle('on', k <= idx));
+  }
+  tier(0); shownScene = '';
+  const prog = el => { const r = el.getBoundingClientRect(); return {r, p: Math.min(.9999, Math.max(0, -r.top / (el.offsetHeight - innerHeight)))}; };
+  function onScroll(){
+    const mid = innerHeight * .5, a = prog(tour), b = prog(lig);
+    if (a.r.top < mid && a.r.bottom > mid) theme(Math.floor(a.p * T.length));
+    else if (b.r.top < mid && b.r.bottom > mid) tier(Math.floor(b.p * TIERS.length));
+    else theme(0);
+  }
+  addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); onScroll();
+
+  /* ===== Kategori kartları: uygulamanın kendi Lottie animasyonları ===== */
+  const CATS = [
+    ['Bilim','Atom_loading_animation','DNA\'nın çift sarmal yapısı','#E6E9FF'],
+    ['Astronomi','Black_Hole','Ay\'ın evreleri neden oluşur?','#E9E3FA'],
+    ['Tarih','History','İstanbul\'un Fethi (1453)','#F8E8D2'],
+    ['Coğrafya','Geography','Kıtalar nasıl hareket ediyor?','#DDF1EC'],
+    ['Doğa','Nature','Sonbaharda yapraklar neden dökülür?','#E3F2DA'],
+    ['Spor','Basketball','Basketbolda üçlük çizgisi neden var?','#FCE3D6'],
+    ['Dil','Speech_bubbles','Türkçenin sondan eklemeli yapısı','#FBDDE6'],
+    ['Kodlama','Programming_Code','Big O notasyonu nedir?','#E1EDF8']
+  ];
+  const cats = document.getElementById('cats'), deck = document.getElementById('deck');
+  const ccards = CATS.map(([name, file, ex, bg]) => {
+    const c = document.createElement('div'); c.className = 'ccard'; c.setAttribute('role', 'img'); c.setAttribute('aria-label', name + ': ' + ex);
+    c.innerHTML = '<div class="lt" style="--bgc:'+bg+'"><div></div></div><b>'+name+'</b><small>'+ex+'</small>';
+    c.dataset.file = file; deck.appendChild(c); return c;
+  });
+  cats.style.height = 'calc(100svh + 110svh)';
+  // telefonun kapladığı alan (3D sahnedeki poz da aynı hesabı kullanır)
+  window.catsCap = () => innerWidth <= 820 ? .36 : .6;
+  let slots = [];
+  function layout(){
+    const st = cats.querySelector('.stick'), cp = st.querySelector('.copy'), mob = innerWidth <= 820;
+    const top = cp.getBoundingClientRect().bottom - st.getBoundingClientRect().top + 22, bottom = 24;
+    const avail = Math.max(220, innerHeight - top - bottom), cy = top + avail / 2, cx = innerWidth / 2;
+    const ph = Math.min(window.catsCap() * innerHeight, avail), pw = ph * .487;
+    let cw, ch;
+    if (mob){
+      cw = Math.min(84, (innerWidth - pw) / 2 - 26); ch = Math.min(108, avail / 4 - 14);
+      slots = [];
+      for (let k = 0; k < 4; k++){
+        const y = top + (k + .5) * avail / 4 - cy, j = k % 2 ? 0 : 5;
+        slots.push({x:-(cx - 10 - cw/2) - j, y, r:-3 - j*.6});
+        slots.push({x: (cx - 10 - cw/2) + j, y, r: 3 + j*.6});
+      }
+    } else {
+      cw = Math.max(130, Math.min(168, innerWidth * .11)); ch = cw * 1.3;
+      const inner = pw / 2 + 36 + cw / 2, outer = inner + cw + 24, dy = ch / 2 + 12, sh = ch * .22;
+      slots = [
+        {x:-inner, y:-dy, r:-3}, {x:inner, y:-dy, r:3}, {x:-inner, y:dy, r:-2}, {x:inner, y:dy, r:2},
+        {x:-outer, y:-dy + sh, r:-8}, {x:outer, y:-dy + sh, r:8}, {x:-outer, y:dy + sh, r:-6}, {x:outer, y:dy + sh, r:6}
+      ];
+    }
+    deck.style.setProperty('--cw', cw + 'px'); deck.style.setProperty('--ch', ch + 'px');
+    slots.forEach(s => { s.cx = cx - cw / 2; s.cy = cy - ch / 2; });
+  }
+  addEventListener('resize', layout); layout(); document.fonts && document.fonts.ready.then(layout);
+  let catP = 0, catShown = -1;
+  const ez = t => 1 - Math.pow(1 - t, 3);
+  function cardsFrame(){
+    const r = cats.getBoundingClientRect(), target = Math.min(1, Math.max(0, -r.top / (cats.offsetHeight - innerHeight)));
+    catP = reduce ? target : catP + (target - catP) * .12;
+    if (Math.abs(catP - catShown) > .0005){
+      catShown = catP;
+      ccards.forEach((c, k) => {
+        const s = slots[k], t = ez(Math.min(1, Math.max(0, (catP - .04 - k * .045) / .3)));
+        c.style.opacity = t;
+        c.style.transform = 'translate(' + (s.cx + s.x * t) + 'px,' + (s.cy + s.y * t) + 'px) rotate(' + (s.r * t) + 'deg) scale(' + (.55 + .45 * t) + ')';
+        c.style.filter = t < 1 ? 'blur(' + ((1 - t) * 6).toFixed(2) + 'px)' : 'none';
+      });
+    }
+    requestAnimationFrame(cardsFrame);
+  }
+  requestAnimationFrame(cardsFrame);
+  // Lottie: bölüme yaklaşınca yükle, görünürken oynat
+  let lottieOn = false;
+  new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting || lottieOn || !window.lottie) return; lottieOn = true;
+    ccards.forEach(c => fetch('lottie/' + c.dataset.file + '.json').then(r => r.json()).then(data => {
+      const a = lottie.loadAnimation({container:c.querySelector('.lt>div'), renderer:'svg', loop:true, autoplay:!reduce, animationData:data, rendererSettings:{preserveAspectRatio:'xMidYMid meet'}});
+      if (reduce) a.addEventListener('DOMLoaded', () => a.goToAndStop(Math.floor(a.totalFrames / 2), true));
+      new IntersectionObserver(x => x.forEach(y => reduce ? 0 : (y.isIntersecting ? a.play() : a.pause()))).observe(cats);
+    }).catch(() => {}));
+  }), {rootMargin:'100% 0px'}).observe(cats);
+
+  /* yazıların yumuşak girişi */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.2});
+  document.querySelectorAll('.rv').forEach(el => { el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentNode.children, el) * 90) + 'ms'; io.observe(el); });
+
+  /* Play tıklamaları GA4'e */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-loc]');
+    if (a && typeof gtag === 'function') gtag('event','play_click',{button_location:a.dataset.loc, theme:T[window.siteTheme].id});
+  });
+
+  /* ===== Arka plan efektleri (2D tuval) ===== */
+  const cv = document.getElementById('fx'), cx = cv.getContext('2d');
+  let W = 0, H = 0, DPR = Math.min(devicePixelRatio || 1, 1.5);
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR; cx.setTransform(DPR,0,0,DPR,0,0); }
+  addEventListener('resize', size); size();
+  const small = () => W < 820, R = (a, b) => a + Math.random() * (b - a);
+  function mk(kind){
+    const n = {dots:40, petals:30, leaves:22, sky:7, bubbles:34, stars:110, glint:34}[kind] * (small() ? .6 : 1) | 0;
+    const ps = [];
+    for (let i = 0; i < n; i++){
+      const p = {x:R(0,W), y:R(0,H), s:R(.6,1.4), r:R(0,6.28), vr:R(-.6,.6), ph:R(0,6.28)};
+      if (kind === 'dots')   Object.assign(p, {vy:R(-9,-3), c:['#CDB8F4','#B9A6EE','#E0D2FA'][i%3], rad:R(2,5)});
+      if (kind === 'petals') Object.assign(p, {vy:R(14,28), c:['#F7B8CB','#F29AB4','#FBD0DC'][i%3]});
+      if (kind === 'leaves') Object.assign(p, {vy:R(12,24), c:['#B7D894','#A2CB7E','#CDE3B2'][i%3]});
+      if (kind === 'sky')    Object.assign(p, {vx:R(4,10), y:R(H*.05,H*.6), s:R(.8,1.6)});
+      if (kind === 'bubbles')Object.assign(p, {vy:R(-24,-8), rad:R(2,9), fill:Math.random() < .3});
+      if (kind === 'stars')  Object.assign(p, {rad:R(.4,1.6), tw:R(.6,2.2)});
+      if (kind === 'glint')  Object.assign(p, {vy:R(-6,-2), len:R(3,8), tw:R(.5,1.4)});
+      ps.push(p);
+    }
+    return {kind, ps, w:0};
+  }
+  const sys = {};
+  ['dots','petals','leaves','sky','bubbles','stars','glint'].forEach(k => sys[k] = mk(k));
+  let want = 'dots', glintColor = '#D49A6A';
+  window.addEventListener('scenechange', e => { want = e.detail.fx; if (e.detail.fxColor) glintColor = e.detail.fxColor; });
+  addEventListener('resize', () => Object.keys(sys).forEach(k => { const w = sys[k].w; sys[k] = mk(k); sys[k].w = w; }));
+
+  function leaf(p, len){
+    cx.beginPath(); cx.moveTo(-len, 0); cx.quadraticCurveTo(0, -len*.55, len, 0); cx.quadraticCurveTo(0, len*.55, -len, 0); cx.fill();
+  }
+  function spark(len){ // dört köşeli parıltı
+    cx.beginPath(); cx.moveTo(0,-len); cx.quadraticCurveTo(0,0,len,0); cx.quadraticCurveTo(0,0,0,len); cx.quadraticCurveTo(0,0,-len,0); cx.quadraticCurveTo(0,0,0,-len); cx.fill();
+  }
+  let last = performance.now();
+  function frame(now){
+    const dt = Math.min(.05, (now - last) / 1000); last = now; const t = now / 1000;
+    cx.clearRect(0, 0, W, H);
+    for (const k in sys){
+      const S = sys[k];
+      S.w += ((k === want ? 1 : 0) - S.w) * Math.min(1, dt * 1.1);
+      if (S.w < .01) continue;
+      cx.globalAlpha = S.w;
+      for (const p of S.ps){
+        if (!reduce){
+          if (k === 'dots' || k === 'glint'){ p.y += p.vy * dt; p.x += Math.sin(t*.5 + p.ph) * 6 * dt; if (p.y < -10){ p.y = H + 10; p.x = R(0,W); } }
+          if (k === 'petals' || k === 'leaves'){ p.y += p.vy * dt * p.s; p.x += Math.sin(t*.8 + p.ph) * 20 * dt; p.r += p.vr * dt; if (p.y > H + 20){ p.y = -20; p.x = R(0,W); } }
+          if (k === 'sky'){ p.x += p.vx * dt; if (p.x > W + 160) p.x = -160; }
+          if (k === 'bubbles'){ p.y += p.vy * dt; p.x += Math.sin(t + p.ph) * 8 * dt; if (p.y < -20){ p.y = H + 20; p.x = R(0,W); } }
+        }
+        cx.save(); cx.translate(p.x, p.y);
+        if (k === 'dots'){ cx.fillStyle = p.c; cx.globalAlpha = S.w * .55; cx.beginPath(); cx.arc(0,0,p.rad,0,6.28); cx.fill(); }
+        if (k === 'glint'){ cx.fillStyle = glintColor; cx.globalAlpha = S.w * (.2 + .7 * Math.pow(Math.abs(Math.sin(t*p.tw + p.ph)), 3)); spark(p.len); }
+        if (k === 'petals'){ cx.rotate(p.r); cx.scale(1, .55 + .35*Math.sin(t*2 + p.ph)); cx.fillStyle = p.c; cx.globalAlpha = S.w * .85; cx.beginPath(); cx.ellipse(0,0,8*p.s,5.5*p.s,0,0,6.28); cx.fill(); }
+        if (k === 'leaves'){ cx.rotate(p.r); cx.fillStyle = p.c; cx.globalAlpha = S.w * .85; leaf(p, 11*p.s); }
+        if (k === 'sky'){ cx.fillStyle = '#FFFFFF'; cx.globalAlpha = S.w * .55; const s = 26*p.s; cx.beginPath(); cx.arc(0,0,s,0,6.28); cx.arc(s*.9,-s*.35,s*.8,0,6.28); cx.arc(s*1.8,0,s*.7,0,6.28); cx.fill(); }
+        if (k === 'bubbles'){ cx.globalAlpha = S.w * .55; if (p.fill){ cx.fillStyle = 'rgba(140,220,235,.5)'; cx.beginPath(); cx.arc(0,0,p.rad*.5,0,6.28); cx.fill(); } else { cx.strokeStyle = 'rgba(150,225,240,.7)'; cx.lineWidth = 1.2; cx.beginPath(); cx.arc(0,0,p.rad,0,6.28); cx.stroke(); } }
+        if (k === 'stars'){ cx.fillStyle = '#FFFFFF'; cx.globalAlpha = S.w * (.35 + .65 * Math.abs(Math.sin(t*p.tw + p.ph))); cx.beginPath(); cx.arc(0,0,p.rad,0,6.28); cx.fill(); }
+        cx.restore();
+      }
+      if (k === 'sky'){ // güneşin halkaları (uygulamadaki gibi)
+        cx.globalAlpha = S.w; const sx = W*.86, sy = H*.1, pul = 1 + .04*Math.sin(t*1.2);
+        [[240,.18],[170,.22],[100,.35]].forEach(([r,a]) => { cx.fillStyle = 'rgba(255,238,140,' + a + ')'; cx.beginPath(); cx.arc(sx, sy, r*pul*(small()?.6:1), 0, 6.28); cx.fill(); });
+      }
+    }
+    cx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  /* ===== Quiz ===== */
+  const Q = [
+    {cat:'Astronomi', q:'Ay, kendi ışığını üreten bir gökcismidir.', opts:['Doğru','Yanlış'], a:'Yanlış',
+     why:'Ay kendi ışığını üretmez; gördüğümüz, Güneş\'in aydınlattığı yüzü. Evreleri bu yüzden oluşur ve döngü yaklaşık 29,5 gün sürer.'},
+    {cat:'Coğrafya', q:'Mercator projeksiyonu haritada hangi bölgeleri olduğundan çok daha büyük gösterir?', opts:['Kutuplar','Ekvator','Okyanuslar','Çöller'], a:'Kutuplar',
+     why:'Mercator yönleri doğru gösterir ama kutuplara yakın yerleri şişirir. Grönland haritada Afrika kadar görünür; gerçekte yaklaşık 14 kat küçüktür.'},
+    {cat:'Spor', q:'Tenis skorunda "sıfır" puanı hangi kelimeyle ifade edilir?', opts:['love','egg','zero','null'], a:'love',
+     why:'En yaygın teoriye göre Fransızca l\'œuf (yumurta) kelimesinden gelir; sıfır, yumurtaya benzer. Skor da 0-15-30-40 diye ilerler.'}
+  ];
+  const card = document.getElementById('qcard'), front = document.getElementById('qfront'), back = document.getElementById('qback');
+  let i = 0, score = [], coins = 0;
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const dots = () => '<div class="dots">' + Q.map((_,k) => '<i class="'+(score[k]===true?'ok':score[k]===false?'bad':'')+'"></i>').join('') + '</div>';
+  const top = lbl => '<div class="qtop"><span class="label">'+lbl+'</span>'+dots()+'</div>';
+  const play = '<a class="btn sm" data-loc="quiz" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.app.microlearn&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dquiz%26utm_campaign%3Dyeni_site">Uygulamada devam et</a>';
+  function render(){
+    const it = Q[i];
+    front.innerHTML = top(it.cat+' · '+(i+1)+'/3') + '<h3>'+esc(it.q)+'</h3>'
+      + '<div class="opts">'+it.opts.map((o,k)=>'<button type="button" id="opt-'+k+'">'+esc(o)+'</button>').join('')+'</div>';
+    front.querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => pick(b.textContent)));
+  }
+  function pick(v){
+    const it = Q[i], ok = v === it.a, last = i === Q.length - 1; score[i] = ok; if (ok) coins += 10;
+    back.innerHTML = top(ok ? '+10 coin' : 'Tekrar listesine eklendi')
+      + '<span class="v '+(ok?'ok':'bad')+'">'+(ok?'Doğru.':'Yanlış.')+'</span>'
+      + '<p>Cevap: <span class="ans">'+esc(it.a)+'</span></p><p>'+esc(it.why)+'</p>'
+      + '<div class="foot"><button type="button" class="btn sm" id="qnext">'+(last?'Sonucu gör':'Sıradaki')+'</button><span class="coins">'+coins+' coin</span></div>';
+    card.classList.add('flipped');
+    window.dispatchEvent(new Event('quizanswer'));
+    document.getElementById('qnext').addEventListener('click', () => {
+      if (last) finish(); else { i++; render(); }
+      card.classList.remove('flipped'); window.dispatchEvent(new Event('quizanswer'));
+    });
+    setTimeout(() => document.getElementById('qnext').focus({preventScroll:true}), 500);
+  }
+  function finish(){
+    const n = score.filter(Boolean).length;
+    front.innerHTML = top('Sonuç')
+      + '<span class="v" style="font-size:88px;color:#433CCA">'+n+'/3</span>'
+      + '<h3>'+(n===3?'Kusursuz. Ligde görüşürüz.':n>0?'Güzel başlangıç. Yanlışların uygulamada yeniden sorulur.':'Uygulama, yanlışlarını sana yeniden sorar.')+'</h3>'
+      + '<div class="foot">'+play+'<button type="button" class="btn ghost sm" id="qagain">Baştan</button></div>';
+    document.getElementById('qagain').addEventListener('click', () => { i=0; score=[]; coins=0; render(); });
+  }
+  render();
+  setTimeout(() => { if (!window.__glok) document.documentElement.classList.add('no-gl'); }, 8000);
+})();
+</script>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('gl');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true, powerPreference:'high-performance'});
+// ekran görüntüsü net kalsın: yüksek yoğunluklu ekranlarda 2.5x'e kadar çiz
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2.5));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(renderer), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
+camera.position.set(0, 0, 5);
+const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(2, 3, 4); scene.add(key);
+scene.add(new THREE.AmbientLight(0xdfe3ff, .6));
+
+/* ---- Telefon ---- */
+function rr(w, h, r){
+  const s = new THREE.Shape(), x = -w/2, y = -h/2;
+  s.moveTo(x+r, y); s.lineTo(x+w-r, y); s.quadraticCurveTo(x+w, y, x+w, y+r);
+  s.lineTo(x+w, y+h-r); s.quadraticCurveTo(x+w, y+h, x+w-r, y+h);
+  s.lineTo(x+r, y+h); s.quadraticCurveTo(x, y+h, x, y+h-r);
+  s.lineTo(x, y+r); s.quadraticCurveTo(x, y, x+r, y); return s;
+}
+function planeUV(geo, w, h, c){
+  const p = geo.attributes.position, uv = geo.attributes.uv;
+  for (let k = 0; k < p.count; k++){
+    const u = (p.getX(k) + w/2) / w, v = (p.getY(k) + h/2) / h;
+    uv.setXY(k, c.u0 + u * (c.u1 - c.u0), c.v0 + v * (c.v1 - c.v0));
+  }
+  uv.needsUpdate = true;
+}
+const W = .76, H = 1.56, R = .12, D = .07, BEV = .022;
+const phone = new THREE.Group(); scene.add(phone);
+const bodyGeo = new THREE.ExtrudeGeometry(rr(W - BEV*2, H - BEV*2, R - BEV*.6), {depth:D, bevelEnabled:true, bevelThickness:BEV, bevelSize:BEV, bevelSegments:8, curveSegments:28});
+bodyGeo.translate(0, 0, -D/2);
+const bodyMat = new THREE.MeshPhysicalMaterial({color:0xC9CEF4, metalness:.75, roughness:.28, clearcoat:.7, clearcoatRoughness:.15});
+phone.add(new THREE.Mesh(bodyGeo, bodyMat));
+const FZ = D/2 + BEV;
+const glass = new THREE.Mesh(new THREE.ShapeGeometry(rr(W - .02, H - .02, R - .01), 24), new THREE.MeshPhysicalMaterial({color:0x07061A, roughness:.08, metalness:.1, clearcoat:1}));
+glass.position.z = FZ + .0006; phone.add(glass);
+const SW = W - .075, SH = H - .075;
+const scrGeo = new THREE.ShapeGeometry(rr(SW, SH, R - .045), 24);
+const imgAspect = 1080/2244, cut = (1 - (SW/SH)/imgAspect) / 2;
+planeUV(scrGeo, SW, SH, {u0:cut, u1:1-cut, v0:0, v1:1});
+const matA = new THREE.MeshBasicMaterial({toneMapped:false});
+const matB = new THREE.MeshBasicMaterial({toneMapped:false, transparent:true, opacity:0});
+const scrA = new THREE.Mesh(scrGeo, matA); scrA.position.z = FZ + .0012; phone.add(scrA);
+const scrB = new THREE.Mesh(scrGeo, matB); scrB.position.z = FZ + .0018; phone.add(scrB);
+const island = new THREE.Mesh(new THREE.ShapeGeometry(rr(.17, .045, .0225), 12), new THREE.MeshBasicMaterial({color:0x000000}));
+island.position.set(0, SH/2 - .045, FZ + .0024); phone.add(island);
+const BZ = -(D/2 + BEV);
+const camIsland = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(.24, .24, .07), {depth:.012, bevelEnabled:true, bevelThickness:.006, bevelSize:.006, bevelSegments:4}),
+  new THREE.MeshPhysicalMaterial({color:0xB8BDEB, metalness:.6, roughness:.2, clearcoat:1}));
+camIsland.rotation.y = Math.PI; camIsland.position.set(W/2 - .19, H/2 - .19, BZ); phone.add(camIsland);
+for (const [dx, dy] of [[-.05,.05],[.05,-.05],[-.05,-.05]]){
+  const lens = new THREE.Mesh(new THREE.CylinderGeometry(.034, .034, .02, 32), new THREE.MeshPhysicalMaterial({color:0x0A0A1E, roughness:.05, metalness:.3, clearcoat:1}));
+  lens.rotation.x = Math.PI/2; lens.position.set(W/2 - .19 + dx, H/2 - .19 + dy, BZ - .024); phone.add(lens);
+}
+const logoMat = new THREE.MeshBasicMaterial({transparent:true, toneMapped:false});
+const logo = new THREE.Mesh(new THREE.PlaneGeometry(.3, .3), logoMat);
+logo.rotation.y = Math.PI; logo.position.set(0, -.05, BZ - .0008); phone.add(logo);
+for (const [y, h] of [[.32,.16],[.1,.12]]){
+  const b = new THREE.Mesh(new THREE.BoxGeometry(.012, h, .03), bodyMat); b.position.set(W/2 + .002, y, 0); phone.add(b);
+}
+
+/* ---- Dokular: tam çözünürlük, mipmap + anizotropik süzme ---- */
+const tl = new THREE.TextureLoader();
+const cache = {}, maxAniso = renderer.capabilities.getMaxAnisotropy();
+const tex = src => {
+  if (!cache[src]){
+    const t = tl.load(src); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso;
+    t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true;
+    cache[src] = t;
+  }
+  return cache[src];
+};
+tex(window.THEMES[0].img);
+logoMat.map = tex('favicon.png');
+const FEAT = ['img/f-oku.jpg','img/f-quiz.jpg','img/f-seri.jpg','img/f-lig.jpg','img/f-quiz.jpg','img/f-profil.jpg'];
+// geri kalanları sayfa açıldıktan sonra yükle
+setTimeout(() => { window.THEMES.forEach(t => tex(t.img)); FEAT.forEach(tex); }, 600);
+
+let bodyTarget = new THREE.Color(window.THEMES[0].body);
+
+/* ---- Pozlar ---- */
+const mob = () => innerWidth <= 820;
+const VH = 2 * 5 * Math.tan(THREE.MathUtils.degToRad(15)); // z=0'da görünen yükseklik
+// telefonu bir bölümde iki öğe arasındaki boşluğa sığdır
+function fit(stage, above, below, rot, gapB){
+  const s0 = stage.getBoundingClientRect().top;
+  const top = above.getBoundingClientRect().bottom - s0 + 22;
+  const bottom = below ? innerHeight - (below.getBoundingClientRect().top - s0) + 22 : (gapB || 28);
+  const avail = Math.max(220, innerHeight - top - bottom);
+  const {cap = 1.3, ...r} = rot;
+  const s = Math.min(cap, (avail / innerHeight) * VH / H, (innerWidth * .66 / innerHeight) * VH / W);
+  return Object.assign({x:0, y:(.5 - (top + avail / 2) / innerHeight) * VH, rx:0, ry:0, rz:0, s}, r);
+}
+function poses(){
+  const tourSt = document.querySelector('.tour .stick');
+  const tour = fit(tourSt, tourSt.querySelector('h2'), tourSt.querySelector('.dock'), {});
+  const catSt = document.querySelector('.cats .stick');
+  const oku = fit(catSt, catSt.querySelector('.copy'), null, {rx:.03, ry:-.08, cap:window.catsCap() * VH / H}, 24);
+  const back = {rx:.05, ry:Math.PI + .32, rz:-.04};
+  if (mob()){
+    const hero = document.getElementById('hero');
+    return [
+      fit(hero, hero.querySelector('.row'), null, {rx:.08, ry:-.2, rz:.025, cap:.44 * VH / H}, 0),
+      tour,
+      oku,
+      {x:0, y:.5, rx:.03, ry:.12,  rz:-.015,s:.72},
+      {x:0, y:.5, rx:.06, ry:-.12, rz:.015, s:.72},
+      {x:0, y:.52,rx:.04, ry:.14,  rz:-.01, s:.66},
+      {x:0, y:.93,rx:.22, ry:-.35, rz:.06,  s:.3},
+      Object.assign({x:0, y:.66, s:.58}, back)
+    ];
+  }
+  const side = Math.min(1, .44 * innerWidth / innerHeight);
+  return [
+    {x: side * 1.05, y:-.02, rx:.06, ry:-.3, rz:.03, s:Math.min(1, .62 * VH / H)},
+    tour,
+    oku,
+    {x:-side, y:0, rx:.03, ry:.19,  rz:-.02, s:1.1},
+    {x: side, y:0, rx:.06, ry:-.2,  rz:.02,  s:1.1},
+    {x:-side*.85, y:0, rx:.04, ry:.22,  rz:-.015,s:1.1},
+    {x:-side*1.25, y:-.02, rx:.05, ry:.3, rz:-.03, s:.9},
+    Object.assign({x:0, y:.42, s:.8}, back)
+  ];
+}
+let P = [];
+
+/* ---- Kaydırma: uzun (yapışkan) bölümlerde poz sabit kalır, sonra bir sonrakine geçer ---- */
+const secs = [...document.querySelectorAll('[data-step]')];
+let tops = [], holds = [];
+function measure(){
+  tops = secs.map(s => s.getBoundingClientRect().top + scrollY);
+  holds = secs.map((s, k) => tops[k] + Math.max(0, s.offsetHeight - innerHeight));
+}
+function stepAt(y){
+  for (let k = 0; k < tops.length; k++){
+    if (y <= holds[k]) return k;
+    if (k + 1 < tops.length && y < tops[k+1]) return k + (y - holds[k]) / (tops[k+1] - holds[k]);
+  }
+  return tops.length - 1;
+}
+const ease = t => t*t*t*(t*(t*6-15)+10), lerp = (a,b,t) => a + (b-a)*t;
+function poseAt(st){
+  const k = Math.min(P.length - 2, Math.floor(st)), f = ease(Math.min(1, Math.max(0, st - k)));
+  const a = P[k], b = P[k+1], o = {}; for (const n in a) o[n] = lerp(a[n], b[n], f); return o;
+}
+
+/* ---- Ekran: hedef dokuya zamanla yumuşak geçiş ---- */
+let want = tex(window.THEMES[0].img), fade = 1;
+matA.map = want;
+function screenFor(st){
+  const r = Math.round(st);
+  if (r <= 0) return tex(window.THEMES[0].img);
+  if (r === 1) return tex(window.THEMES[window.siteTheme].img);
+  return tex(FEAT[Math.min(FEAT.length - 1, r - 2)]);
+}
+let spin = 0, spinV = 0; // tema değişince küçük, yumuşak bir dönüş
+window.addEventListener('scenechange', e => { bodyTarget = new THREE.Color(e.detail.body); });
+window.addEventListener('quizanswer', () => { if (!reduce) spinV += 1.6; });
+window.addEventListener('themechange', () => { if (!reduce && Math.round(cur) === 1) spinV += 1.3; });
+
+let cur = 0, target = 0, t0 = performance.now(), mx = 0, my = 0;
+addEventListener('pointermove', e => { if (e.pointerType === 'mouse'){ mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; } }, {passive:true});
+addEventListener('scroll', () => { target = stepAt(scrollY); }, {passive:true});
+function resize(){
+  renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  measure(); P = poses(); target = cur = stepAt(scrollY);
+}
+addEventListener('resize', resize); resize();
+document.fonts && document.fonts.ready.then(resize);
+
+let running = true, lastT = performance.now();
+document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running){ lastT = performance.now(); requestAnimationFrame(tick); } });
+function tick(now){
+  if (!running) return;
+  const rdt = Math.min(.25, (now - lastT) / 1000), dt = Math.min(.05, rdt); lastT = now;
+  cur = reduce ? target : lerp(cur, target, 1 - Math.pow(.93, rdt * 60));
+  const p = poseAt(cur), t = (now - t0) / 1000, fl = reduce ? 0 : 1;
+  spinV += (-spin * 30 - spinV * 8) * dt; spin += spinV * dt;
+  phone.position.set(p.x, p.y + Math.sin(t * .9) * .018 * fl, 0);
+  phone.rotation.set(p.rx + Math.sin(t * .6) * .015 * fl + my * .08, p.ry + spin * .3 + mx * .18 + Math.sin(t*.4) * .03 * fl, p.rz);
+  phone.scale.setScalar(p.s);
+  bodyMat.color.lerp(bodyTarget, Math.min(1, rdt * 1.8));
+  // ekran geçişi (yavaş ve yumuşak)
+  const next = screenFor(cur);
+  if (next !== want){ if (fade < 1){ matA.map = matB.map; } matB.map = next; matB.needsUpdate = true; matA.needsUpdate = true; want = next; fade = 0; }
+  if (fade < 1){ fade = Math.min(1, fade + rdt / (reduce ? .01 : 1.1)); matB.opacity = ease(fade); if (fade >= 1){ matA.map = want; matA.needsUpdate = true; matB.opacity = 0; } }
+  renderer.render(scene, camera);
+  if (!window.__glok){ window.__glok = true; document.documentElement.classList.remove('no-gl'); }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
 </body>
 </html>
