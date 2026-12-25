@@ -1,0 +1,3725 @@
+{
+ "surum": 1,
+ "gunler": {
+  "2026-12-26": [
+   {
+    "id": "bilim_176",
+    "kategori": "Bilim",
+    "soru": "Schrödinger'in kedi düşünce deneyinde, kutu açılıp gözlem yapılana kadar kedinin hem canlı hem ölü olma olasılıklarının bir arada bulunmasını simgeleyen kuantum ilkesi nedir?",
+    "secenekler": [
+     "Biyolojik evrim",
+     "Kuantum süperpozisyonu",
+     "Kimyasal fermantasyon",
+     "Klasik mekanik"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_050",
+    "kategori": "Doğa",
+    "soru": "Yalnız yaşayan münzevi çöl çekirgelerinin birbirine temas ettiğinde beyinlerinde salgılanarak onları yıkıcı bir sürüye dönüştüren kimyasal madde nedir?",
+    "secenekler": [
+     "Adrenalin",
+     "Melatonin",
+     "Histamin",
+     "Serotonin"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_035",
+    "kategori": "Coğrafya",
+    "soru": "Çin'de bulunan, tek bir ülke sınırları içinde akan Asya'nın en uzun nehri hangisidir?",
+    "secenekler": [
+     "Mekong",
+     "Brahmaputra",
+     "Yangtze",
+     "Huang He"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_056",
+    "kategori": "Astronomi",
+    "soru": "Kara deliklerde ışığın bile kaçamadığı sınıra ne ad verilir?",
+    "secenekler": [
+     "Olay Ufku",
+     "Singülarite",
+     "Schwarzschild Yarıçapı",
+     "Kütleçekim Merkezi"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_129",
+    "kategori": "Dil",
+    "soru": "Bir işin, yapının veya nesnenin ölçülü, düzenli ve göze hoş gelecek kurallara uygun yapılması gerektiğini belirten 'nizam' (düzen) kökenli deyim hangisidir?",
+    "secenekler": [
+     "Göz var nizam var",
+     "İğneyle kuyu kazmak",
+     "Ateş püskürmek",
+     "Bir baltaya sap olmak"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2026-12-27": [
+   {
+    "id": "cografya_127",
+    "kategori": "Coğrafya",
+    "soru": "Türkiye'nin yüzölçümü bakımından en büyük gölü hangisidir?",
+    "secenekler": [
+     "Van Gölü",
+     "Beyşehir Gölü",
+     "Tuz Gölü",
+     "Eğirdir Gölü"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_049",
+    "kategori": "Spor",
+    "soru": "Teniste servis atışı yapıldığında top fileye dokunup ardından rakibin nizami servis kutusunun içine düşerse bu durum nasıl adlandırılır ve ne karar verilir?",
+    "secenekler": [
+     "Ace",
+     "Let",
+     "Out",
+     "Fault"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_120",
+    "kategori": "Tarih",
+    "soru": "1911 Trablusgarp Savaşı'nda 'Gazeteci Şerif' takma adıyla Kuzey Afrika'ya giderek Derne ve Tobruk'ta yerli halkı İtalyan işgaline karşı örgütleyen subay kimdir?",
+    "secenekler": [
+     "Nuri Conker",
+     "Fethi Okyar",
+     "Mustafa Kemal",
+     "Enver Paşa"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_025",
+    "kategori": "Bilim",
+    "soru": "Birbirine dik titreşen iki kuvvet alanının boşlukta herhangi bir maddeye ihtiyaç duymadan ışık hızıyla yayılmasına ne ad verilir?",
+    "secenekler": [
+     "Elektromanyetik dalga",
+     "Sismik deprem dalgası",
+     "Mekanik ses dalgası",
+     "Yüzey su dalgası"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_010",
+    "kategori": "Astronomi",
+    "soru": "Satürn'ün uydusu Enceladus'un yüzeyindeki çatlaklardan uzaya yüzlerce kilometre boyunca ne püskürmektedir?",
+    "secenekler": [
+     "Yoğun sülfürik asit",
+     "Radyoaktif gazlar",
+     "Kızgın lav",
+     "Buz ve su buharı"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "dil_173",
+    "kategori": "Dil",
+    "soru": "Japonca yazı sisteminde yabancı dillerden geçen alıntı kelimeleri, yabancı özel isimleri ve ses taklitlerini yazmak için kullanılan köşeli hece alfabesi hangisidir?",
+    "secenekler": [
+     "Romaji",
+     "Katakana",
+     "Kanji",
+     "Hiragana"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_005",
+    "kategori": "Coğrafya",
+    "soru": "Mozambik'ten Kızıldeniz'e kadar uzanan ve Afrika kıtasının ikiye ayrılma sürecini gösteren jeolojik çöküntü alanına ne ad verilir?",
+    "secenekler": [
+     "Atlas Dağları",
+     "Büyük Rift Vadisi",
+     "Nil Vadisi",
+     "Sahra Havzası"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_141",
+    "kategori": "Doğa",
+    "soru": "Sibirya permafrost buzulunda 40 bin yıldan uzun süre hiç bozulmadan donmuş halde kalan yünlü mamut dokularından ne elde edilmiştir?",
+    "secenekler": [
+     "Taze süt",
+     "Sıcak kan hücresi",
+     "Canlı mamut embriyosu",
+     "Mamut DNA'sı"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_198",
+    "kategori": "Spor",
+    "soru": "Kası önce izometrik olarak kasıp ardından gevşeterek daha derin bir esneme sağlayan ve kas esnekliğini hızla artıran ileri esnetme tekniği hangisidir?",
+    "secenekler": [
+     "PNF",
+     "Pilates",
+     "Crossfit",
+     "Cardio"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_085",
+    "kategori": "Tarih",
+    "soru": "Vatikan'daki Sistine Şapeli tavan fresklerini ve ünlü Davut (David) heykelini yapan Rönesans ustası kimdir?",
+    "secenekler": [
+     "Leonardo da Vinci",
+     "Donatello",
+     "Michelangelo",
+     "Bernini"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "dil_198",
+    "kategori": "Dil",
+    "soru": "Sözcüklerin kökenini, ilk ortaya çıkış biçimlerini, başka dillere geçişlerini ve zaman içinde geçirdikleri ses ve anlam değişimlerini araştıran köken bilimi hangisidir?",
+    "secenekler": [
+     "Semantik",
+     "Fonoloji",
+     "Etimoloji",
+     "Mitoloji"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_127",
+    "kategori": "Astronomi",
+    "soru": "Galaksi kümelerinin arasını dolduran sıcak plazma gazı hangi tür ışınım yayar?",
+    "secenekler": [
+     "X-ışınları yayar",
+     "Görünür yeşil ışık üretir",
+     "Karanlık enerjiyi soğurur",
+     "Radyoaktif buz yağdırır"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_087",
+    "kategori": "Bilim",
+    "soru": "Sabun köpüğünün verilen bir hacim için mümkün olan en küçük alana sahip geometrik şekil olan küre formunu almasını sağlayan kuvvet nedir?",
+    "secenekler": [
+     "Yüzey gerilimi",
+     "Statik elektrik",
+     "Viskozite",
+     "Kılcallık"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_091",
+    "kategori": "Tarih",
+    "soru": "Fransız İhtilali sonrasında imparatorluğunu ilan ederek 60'a yakın savaşa komuta eden ve Avrupa'nın büyük kısmını fetheden Fransız lider kimdir?",
+    "secenekler": [
+     "Maximilien Robespierre",
+     "Talleyrand",
+     "XVI. Louis",
+     "Napolyon Bonapart"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_170",
+    "kategori": "Coğrafya",
+    "soru": "Ülkelerin gerçek yüzölçüm oranlarını korumayı hedefleyen haritacılık yöntemine ne denir?",
+    "secenekler": [
+     "Konik",
+     "Eşit alanlı",
+     "Eşit açılı",
+     "Eşit uzaklıklı"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "id": "bilim_002",
+    "kategori": "Bilim",
+    "soru": "Bir cismin kütlesine etki eden yerçekimi kuvvetine ne ad verilir?",
+    "secenekler": [
+     "Hacim",
+     "Kütle",
+     "Ağırlık",
+     "Özkütle"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "tarih_122",
+    "kategori": "Tarih",
+    "soru": "23 Ocak 1913'te Enver Paşa ve İttihatçıların hükümet merkezini basarak Sadrazam Kamil Paşa'yı istifaya zorladığı askeri hükümet darbesi hangisidir?",
+    "secenekler": [
+     "Çırağan Baskını",
+     "Kuleli Vakası",
+     "31 Mart Vakası",
+     "Bab-ı Ali Baskını"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_116",
+    "kategori": "Spor",
+    "soru": "Formula 1 araçlarında kokpit üzerine yerleştirilen ve sürücünün kafasını fırlayan lastik veya parçalardan koruyan 12 ton dayanımlı titanyum kafes hangisidir?",
+    "secenekler": [
+     "Monokok",
+     "Halo",
+     "Spoiler",
+     "Rollbar"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_075",
+    "kategori": "Doğa",
+    "soru": "Anne kanguruların kuraklık veya kaynak yetersizliği gibi zorlu dönemlerde rahimdeki embriyonun gelişimini geçici olarak durdurması olayına ne ad verilir?",
+    "secenekler": [
+     "Diyapoz",
+     "Partenogenez",
+     "Rejenerasyon",
+     "Metamorfoz"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_101",
+    "kategori": "Astronomi",
+    "soru": "Süpernova patlaması sonucu oluşan şok dalgalarının komşu gaz bulutlarına çarpması hangi sonucu doğurur?",
+    "secenekler": [
+     "Gaz yoğunluğunu azaltır",
+     "Bulutun sıcaklığını sabit tutar",
+     "Manyetik alanı tersine çevirir",
+     "Yıldız doğumunu tetikler"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "spor_065",
+    "kategori": "Spor",
+    "soru": "Olimpik bir spor olan plaj voleybolunda her bir takım kum sahada kaçar kişilik oyuncu grubuyla mücadele eder?",
+    "secenekler": [
+     "dörder",
+     "ikişer",
+     "altışar",
+     "üçer"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_028",
+    "kategori": "Bilim",
+    "soru": "Güneş ışığının yağmur damlacıklarına girerken farklı renklerin farklı açılarla kırılarak yansıması sonucu oluşan optik olaya ne ad verilir?",
+    "secenekler": [
+     "Işık dispersiyonu",
+     "Işığın soğurulması",
+     "Fotoelektrik etki",
+     "Nükleer fisyon"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_054",
+    "kategori": "Coğrafya",
+    "soru": "Atlas Okyanusu kıyısında yer alan ve kendine has turuncu-kırmızı kum tepeleriyle tanınan Afrika çölü hangisidir?",
+    "secenekler": [
+     "Gobi",
+     "Kalahari",
+     "Namib",
+     "Atakama"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "dil_035",
+    "kategori": "Dil",
+    "soru": "İsveç kültüründe 'ne çok ne az, tam kararında ve dengeli' yaşamayı öğütleyen minimalist yaşam felsefesi hangisidir?",
+    "secenekler": [
+     "Fika",
+     "Sisu",
+     "Hygge",
+     "Lagom"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "doga_121",
+    "kategori": "Doğa",
+    "soru": "Kireçtaşı mağaralarında tavandan damlayan kalsiyum karbonatlı suların yüzyıllar içinde birikmesiyle tavandan aşağı doğru sarkan yapılara ne ad verilir?",
+    "secenekler": [
+     "Traverten",
+     "Sütun",
+     "Dikit",
+     "Sarkıt"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-01": [
+   {
+    "id": "cografya_040",
+    "kategori": "Coğrafya",
+    "soru": "Kuzey Amerika'da, Erie ve Ontario gölleri arasında bulunan ABD-Kanada sınırındaki şelale hangisidir?",
+    "secenekler": [
+     "Yosemite",
+     "Niagara",
+     "Angel",
+     "Victoria"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_119",
+    "kategori": "Spor",
+    "soru": "Ralli yarışlarında sürücünün yanında oturarak yol notlarını okuyan ve kör virajların açısını sesli bildiren ekip arkadaşına ne ad verilir?",
+    "secenekler": [
+     "hakem",
+     "mekaniker",
+     "gözlemci",
+     "kopilot"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_166",
+    "kategori": "Tarih",
+    "soru": "Yüzbaşı Şerafettin Bey'in Hükümet Konağı'na Türk bayrağını çekerek İzmir'i düşman işgalinden kurtardığı ve Batı Anadolu'yu özgürlüğe kavuşturan tarihi gün hangisidir?",
+    "secenekler": [
+     "29 Ekim 1923",
+     "9 Eylül 1922",
+     "30 Ağustos 1922",
+     "26 Ağustos 1922"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_090",
+    "kategori": "Bilim",
+    "soru": "Mide iç duvarını kaplayarak kuvvetli hidroklorik asit ve pepsin enziminin mideyi sindirmesini engelleyen koruyucu jel örtüye ne ad verilir?",
+    "secenekler": [
+     "Deri epidermisi",
+     "Safra salgısı",
+     "Mukus tabakası",
+     "Kemik zarı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_009",
+    "kategori": "Astronomi",
+    "soru": "Satürn'ün uydusu Titan'ın yüzeyindeki kararlı göl ve nehirlerde su yerine hangi maddeler akmaktadır?",
+    "secenekler": [
+     "Sıvı metan ve etan",
+     "Saf tuzlu deniz suyu",
+     "Yoğun sıvı oksijen",
+     "Erimiş sıvı demir"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "tarih_154",
+    "kategori": "Tarih",
+    "soru": "İtilaf Devletleri'nin Meclis-i Mebusan'ı basıp milletvekillerini Malta'ya sürgüne göndererek İstanbul'u resmen işgal ettiği tarihi gün hangisidir?",
+    "secenekler": [
+     "30 Ekim 1918",
+     "16 Mart 1920",
+     "15 Mayıs 1919",
+     "23 Nisan 1920"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_182",
+    "kategori": "Dil",
+    "soru": "Dünya genelinde yok olma tehlikesi altındaki yerel ve azınlık dillerini tespit ederek 'Tehlike Altındaki Diller Atlası'nı yayınlayan Birleşmiş Milletler kurumu hangisidir?",
+    "secenekler": [
+     "UNICEF",
+     "FAO",
+     "WHO",
+     "UNESCO"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_045",
+    "kategori": "Coğrafya",
+    "soru": "Asya ile Kuzey Amerika kıtalarını birbirinden ayıran boğaz hangisidir?",
+    "secenekler": [
+     "Hürmüz Boğazı",
+     "Bering Boğazı",
+     "Macellan Boğazı",
+     "Dover Boğazı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_032",
+    "kategori": "Spor",
+    "soru": "Basketbolda top sürmeyi bırakan bir oyuncunun sabit durduğu pivot ayağını kural dışı şekilde kaydırması veya topla adım atması hangi ihlale yol açar?",
+    "secenekler": [
+     "hatalı yürüme",
+     "blok",
+     "teknik faul",
+     "hücum faul"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_063",
+    "kategori": "Doğa",
+    "soru": "Yalıçapkını kuşunun suya dalarken ses çıkarmayan aerodinamik gaga yapısı hangi teknolojinin tasarımına ilham olmuştur?",
+    "secenekler": [
+     "Uzay mekiği",
+     "Boeing uçağı",
+     "Shinkansen treni",
+     "Nükleer denizaltı"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-03": [
+   {
+    "id": "dil_127",
+    "kategori": "Dil",
+    "soru": "Dokumacıların defolu, çürük ve kalitesiz ipliklerinin pazar meydanında herkese sergilenerek sahtekarlığın deşifre edilmesi cezasından türeyen Türkçe deyim hangisidir?",
+    "secenekler": [
+     "Foyası ortaya çıkmak",
+     "İpliği pazara çıkmak",
+     "Maskesi düşmek",
+     "Pabucu dama atılmak"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_101",
+    "kategori": "Bilim",
+    "soru": "Vücut sıcaklığını sürekli ölçerek terleme veya titreme gibi tepkilerle iç sıcaklığı 37°C civarında sabit tutan beyin bölgesine ne ad verilir?",
+    "secenekler": [
+     "Hipotalamus",
+     "Hipofiz",
+     "Talamus",
+     "Beyincik"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_001",
+    "kategori": "Doğa",
+    "soru": "Ağaç kökleriyle ortak yaşam kuran ve ağaçları yer altında birbirine bağlayabilen mantar ilişkisine ne ad verilir?",
+    "secenekler": [
+     "Liken",
+     "Rizosfer",
+     "Mikoriza",
+     "Stolon"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_081",
+    "kategori": "Astronomi",
+    "soru": "Kozmik ışınlar gerçekte nedir?",
+    "secenekler": [
+     "Yüksek enerjili parçacıklardır",
+     "Soğuk su damlacıklarıdır",
+     "Ses dalgalarıdır",
+     "Radyoaktif olmayan toz kütlesidir"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_033",
+    "kategori": "Coğrafya",
+    "soru": "Batı Avrupa kıyılarının iklimini ılımanlaştıran, Meksika Körfezi'nden gelen sıcak su akıntısı hangisidir?",
+    "secenekler": [
+     "Labrador",
+     "Kuroşio",
+     "Humboldt",
+     "Gulf Stream"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-04": [
+   {
+    "id": "bilim_199",
+    "kategori": "Bilim",
+    "soru": "-273,15 santigrat derece veya 0 Kelvin olarak tanımlanan, atomların kinetik titreşiminin kuramsal olarak tamamen durduğu ulaşılamaz en düşük sıcaklık sınırına ne ad verilir?",
+    "secenekler": [
+     "Oda sıcaklığı",
+     "Kaynama noktası",
+     "Üçlü nokta",
+     "Mutlak sıfır"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_171",
+    "kategori": "Spor",
+    "soru": "Su kayağında sporcunun teknenin arkasında hızla yön değiştirebilmesi ve anlık manevralarda gecikme yaşamaması için çekme halatının yapısı nasıl olmalıdır?",
+    "secenekler": [
+     "esnemez",
+     "pamuklu",
+     "lastik",
+     "yaylı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_151",
+    "kategori": "Tarih",
+    "soru": "23 Temmuz 1919'da toplanarak 'Milli sınırlar içinde vatan bir bütündür, parçalanamaz' ilkesini kabul eden ve manda-himayeyi ilk kez reddeden kongre hangisidir?",
+    "secenekler": [
+     "Sivas Kongresi",
+     "Erzurum Kongresi",
+     "Amasya Görüşmesi",
+     "Pozantı Kongresi"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_030",
+    "kategori": "Astronomi",
+    "soru": "Kuyruklu yıldızların iyon kuyruğu hangi yöne doğru uzanır?",
+    "secenekler": [
+     "Doğrudan Güneş'e doğru uzanır",
+     "Rastgele yönlere savrulur",
+     "Güneş'in zıt yönünü gösterir",
+     "Kuyruklu yıldızın önünde ilerler"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_071",
+    "kategori": "Doğa",
+    "soru": "Kalbi yüzlerce kilogram ağırlığında olan ve yaşamış en büyük hayvan kabul edilen dev canlı hangisidir?",
+    "secenekler": [
+     "Balina Köpekbalığı",
+     "Mavi Balina",
+     "Dev Kalamar",
+     "Megalodon"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-05": [
+   {
+    "id": "cografya_186",
+    "kategori": "Coğrafya",
+    "soru": "Charles Darwin'e evrim teorisini geliştirmesinde ilham kaynağı olan, Ekvador'a bağlı takımadalar hangisidir?",
+    "secenekler": [
+     "Galapagos Adaları",
+     "Hawaii",
+     "Kanarya Adaları",
+     "Maldivler"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_132",
+    "kategori": "Dil",
+    "soru": "Oduncunun odun yerine taşı vurup aletin ağzını köreltmesinden türeyen ve farkında olmadan sert bir engele çarpıp zor duruma düşmeyi anlatan deyim hangisidir?",
+    "secenekler": [
+     "Çam devirmek",
+     "Pot kırmak",
+     "İpliği pazara çıkmak",
+     "Baltayı taşa vurmak"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_103",
+    "kategori": "Bilim",
+    "soru": "Hıçkırık, aşağıdakilerden hangisinin istemsiz ve ani kasılmasıyla başlar?",
+    "secenekler": [
+     "Yemek borusunun",
+     "Midenin",
+     "Diyaframın",
+     "Kalbin"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_190",
+    "kategori": "Spor",
+    "soru": "Ağır bir antrenmanın ertesinde hafif yürüyüş veya yüzme yaparak kan akışını artıran ve toparlanmayı hızlandıran toparlanma yöntemine ne ad verilir?",
+    "secenekler": [
+     "ağır antrenman",
+     "aktif dinlenme",
+     "tam pasif",
+     "uykusuzluk"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_014",
+    "kategori": "Doğa",
+    "soru": "Karanlık okyanus derinliklerinde başındaki uzantıda biyolüminesan bakteriler barındırarak parlayan ışığıyla avlanan balık hangisidir?",
+    "secenekler": [
+     "Balta Balığı",
+     "Müren Balığı",
+     "Fener Balığı",
+     "Kılıç Balığı"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-06": [
+   {
+    "id": "tarih_177",
+    "kategori": "Tarih",
+    "soru": "24 Kasım 1934'te TBMM tarafından kabul edilen 2587 sayılı özel kanunla Gazi Mustafa Kemal Paşa'ya verilen eşsiz soyadı hangisidir?",
+    "secenekler": [
+     "Karabekir",
+     "Atatürk",
+     "İnönü",
+     "Gazi"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_006",
+    "kategori": "Bilim",
+    "soru": "Bir kuvvetin bir cismi belirli bir eksen veya nokta etrafında döndürme etkisine ne ad verilir?",
+    "secenekler": [
+     "Basınç",
+     "Özkütle",
+     "İvme",
+     "Tork"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_147",
+    "kategori": "Coğrafya",
+    "soru": "Güneydoğu Anadolu Projesi kapsamında Fırat Nehri üzerine kurulan en büyük baraj hangisidir?",
+    "secenekler": [
+     "Karakaya Barajı",
+     "Keban Barajı",
+     "Birecik Barajı",
+     "Atatürk Barajı"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_199",
+    "kategori": "Dil",
+    "soru": "Dildeki sözcüklerin, deyimlerin ve cümlelerin taşıdığı kavramsal anlamları ve bu anlamların tarih içindeki değişimlerini inceleyen anlambilim dalı hangisidir?",
+    "secenekler": [
+     "Semantik",
+     "Morfoloji",
+     "Sentaks",
+     "Fonetik"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_068",
+    "kategori": "Astronomi",
+    "soru": "Tip Ia süpernovaları astronomlar tarafından ne amaçla kullanılır?",
+    "secenekler": [
+     "Işığın yönünü tersine çevirir",
+     "Gezegenlerin çekirdeğini dondurur",
+     "Kozmik cetvel görevi görür",
+     "Samanyolu'nu ikiye böler"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-07": [
+   {
+    "id": "spor_169",
+    "kategori": "Spor",
+    "soru": "Bowling oyununda kulvarın sonundaki 10 lobutun tamamını ilk atışta tek seferde devirmeye ne ad verilir?",
+    "secenekler": [
+     "Foul",
+     "Spare",
+     "Strike",
+     "Split"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "tarih_070",
+    "kategori": "Tarih",
+    "soru": "28 Eylül 1538 Preveze Deniz Zaferi ile Andrea Doria komutasındaki büyük Haçlı donanmasını yok ederek Akdeniz'i Türk gölü yapan Kaptan-ı Derya kimdir?",
+    "secenekler": [
+     "Kılıç Ali Paşa",
+     "Piri Reis",
+     "Barbaros Hayreddin",
+     "Turgut Reis"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_064",
+    "kategori": "Coğrafya",
+    "soru": "Tropikal denizlerde oluşan yıkıcı dönen fırtınalara ne ad verilir?",
+    "secenekler": [
+     "Meltem",
+     "Kasırga",
+     "Fön",
+     "Lodos"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_035",
+    "kategori": "Astronomi",
+    "soru": "Güneş Sistemi'nin yaşı hangi yöntemle belirlenmiştir?",
+    "secenekler": [
+     "Radyoaktif izotop yaş tayini",
+     "Güneş'in yüzey rengi",
+     "Teleskop gözlem verileri",
+     "Gezegenlerin toplam sayısı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_118",
+    "kategori": "Doğa",
+    "soru": "Toprak solucanlarının organik atıkları ve dökülmüş yaprakları sindirerek toprağa kazandırdığı verimli, besin dolu koyu renkli maddeye ne ad verilir?",
+    "secenekler": [
+     "Kireç",
+     "Cüruf",
+     "Plastik",
+     "Humus"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-08": [
+   {
+    "id": "doga_077",
+    "kategori": "Doğa",
+    "soru": "Yarasaların zifiri karanlıkta yaydıkları yüksek frekanslı ultrasonik seslerin cisimlerden geri dönen yankısını analiz ederek yön bulmasına ne ad verilir?",
+    "secenekler": [
+     "Aposematizm",
+     "Ekolokasyon",
+     "Mimetizm",
+     "Fotosentez"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_185",
+    "kategori": "Tarih",
+    "soru": "6 Ağustos 1945'te ABD tarafından 'Little Boy' adlı ilk nükleer atom bombasının atıldığı Japon şehri hangisidir?",
+    "secenekler": [
+     "Osaka",
+     "Kyoto",
+     "Hiroşima",
+     "Tokyo"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "dil_165",
+    "kategori": "Dil",
+    "soru": "İstenmeyen ve toplu olarak gönderilen reklam e-postalarına verilen ve kökeni Monty Python grubunun konserve et skeçine dayanan terim hangisidir?",
+    "secenekler": [
+     "Cookie",
+     "Malware",
+     "Phishing",
+     "Spam"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_104",
+    "kategori": "Bilim",
+    "soru": "Cilt yüzeyine salgılanan ter damlacıklarının sıvıdan gaza geçerken vücuttan çektiği ve serinlik sağlayan termal enerjiye ne ad verilir?",
+    "secenekler": [
+     "Buharlaşma ısısı",
+     "Erime ısısı",
+     "Yoğuşma ısısı",
+     "Süblimleşme ısısı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_032",
+    "kategori": "Coğrafya",
+    "soru": "Akdeniz'i Atlas Okyanusu'na bağlayan ve Avrupa ile Afrika kıtalarını birbirinden ayıran stratejik deniz geçidi hangisidir?",
+    "secenekler": [
+     "İstanbul",
+     "Cebelitarık",
+     "Babülmendep",
+     "Çanakkale"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-09": [
+   {
+    "id": "tarih_160",
+    "kategori": "Tarih",
+    "soru": "1 Nisan 1921'de kazanılan ve Mustafa Kemal'in 'Siz orada yalnız düşmanı değil, milletin makus talihini de yendiniz' telgrafını çektiği muharebe hangisidir?",
+    "secenekler": [
+     "Büyük Taarruz",
+     "Sakarya Zaferi",
+     "II. İnönü Zaferi",
+     "I. İnönü Zaferi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_003",
+    "kategori": "Bilim",
+    "soru": "Bir yüzeye dik olarak etki eden kuvvetin, o yüzeyin alanına bölünmesiyle hesaplanan büyüklük nedir?",
+    "secenekler": [
+     "İş",
+     "Kuvvet",
+     "Güç",
+     "Basınç"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_197",
+    "kategori": "Spor",
+    "soru": "Uzun süren dayanıklılık antrenmanlarında mineral ve sıvı kaybını dengeli şekilde karşılayarak krampları önleyen sporcu içecekleri ne tür içeriğe sahiptir?",
+    "secenekler": [
+     "şekerli",
+     "elektrolitli",
+     "gazlı",
+     "yağlı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_061",
+    "kategori": "Coğrafya",
+    "soru": "30° yüksek basınç enlemlerinden Ekvator'a doğru yıl boyu esen sürekli rüzgarlar hangisidir?",
+    "secenekler": [
+     "Kutup",
+     "Alize",
+     "Muson",
+     "Batı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_067",
+    "kategori": "Astronomi",
+    "soru": "Sefeid değişken yıldızlarının astronomideki önemi nedir?",
+    "secenekler": [
+     "Standart mum görevi görür",
+     "Işık hızını yavaşlatır",
+     "Kara deliklerin yerini gizler",
+     "Gezegenlerin yaşını belirler"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-01-10": [
+   {
+    "id": "dil_011",
+    "kategori": "Dil",
+    "soru": "Aztek dilindeki 'ahuacatl' sözcüğünden İspanyolca aracılığıyla dünya dillerine geçen tropik meyve hangisidir?",
+    "secenekler": [
+     "Avokado",
+     "Mango",
+     "Kivi",
+     "Ananas"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_150",
+    "kategori": "Tarih",
+    "soru": "22 Haziran 1919'da 'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır' ilkesini ilan eden Kurtuluş Savaşı'nın ihtilal beyannamesi hangisidir?",
+    "secenekler": [
+     "Kanun-ı Esasi",
+     "Misak-ı Milli",
+     "Havza Genelgesi",
+     "Amasya Genelgesi"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_110",
+    "kategori": "Bilim",
+    "soru": "Kromozom üzerinde yer alan ve belirli bir özelliği kodlayan DNA bölümüne ne ad verilir?",
+    "secenekler": [
+     "Gen",
+     "Histon",
+     "Sentromer",
+     "Nükleotit"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_126",
+    "kategori": "Spor",
+    "soru": "Eski çağlardaki dairesel seyirci halkasından dolayı 'ring' (halka) adını koruyan profesyonel boks dövüş platformunun gerçek geometrik şekli nedir?",
+    "secenekler": [
+     "altıgen",
+     "kare",
+     "üçgen",
+     "daire"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_167",
+    "kategori": "Doğa",
+    "soru": "Beyni, kalbi, sinir sistemi veya herhangi bir organı olmayıp okyanus suyunu gözeneklerinden süzerek beslenen en ilkel çok hücreli hayvan grubu hangisidir?",
+    "secenekler": [
+     "Mercan Polipi",
+     "Mürekkep Balığı",
+     "Deniz Süngeri",
+     "Denizanası"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-11": [
+   {
+    "id": "doga_153",
+    "kategori": "Doğa",
+    "soru": "Kuş tüylerinin rüzgarda veya uçuş sırasında dağılmasını engelleyip fermuar gibi birbirine kenetlenmesini sağlayan mikroskobik kancalara ne ad verilir?",
+    "secenekler": [
+     "Barbül ve çengeller",
+     "Kemik ilikleri",
+     "Keratin kılıflar",
+     "Kütikula zarları"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_016",
+    "kategori": "Astronomi",
+    "soru": "Plüton ile uydusu Charon'un sürekli aynı yüzlerini birbirine dönük tutmasını sağlayan durum nedir?",
+    "secenekler": [
+     "Sürekli yoğun gaz püskürmesi",
+     "Kütleçekimsel kilitlenme",
+     "Manyetik itme gücü",
+     "Güneş rüzgarı etkisi"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_056",
+    "kategori": "Bilim",
+    "soru": "Evrendeki bilinen tüm temel parçacıkları (kuarklar, leptonlar) ve üç temel kuvveti açıklayan modern fizik çerçevesine ne ad verilir?",
+    "secenekler": [
+     "Büyük Patlama Modeli",
+     "Sicim Teorisi",
+     "Standart Model",
+     "Görecelilik Teorisi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_156",
+    "kategori": "Coğrafya",
+    "soru": "Deniz kıyısında izohips çizgilerinin birbirine çakışacak kadar yaklaştığı yerlerde hangi yer şekli oluşur?",
+    "secenekler": [
+     "Koy",
+     "Haliç",
+     "Falez",
+     "Delta"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "dil_054",
+    "kategori": "Dil",
+    "soru": "MÖ 1200'lerde Doğu Akdenizli tüccarlar tarafından geliştirilen, 22 sessiz harften oluşan ve Yunan ile Latin alfabelerinin atası kabul edilen ilk fonetik yazı sistemi hangisidir?",
+    "secenekler": [
+     "Aram alfabesi",
+     "Nabat alfabesi",
+     "Ugarit alfabesi",
+     "Fenike alfabesi"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-12": [
+   {
+    "id": "tarih_042",
+    "kategori": "Tarih",
+    "soru": "Nevşehir'de kurduğu dergahıyla 'İncinsen de incitme' anlayışını yayan ve Yeniçeri Ocağı'nın manevi piri kabul edilen düşünür kimdir?",
+    "secenekler": [
+     "Somuncu Baba",
+     "Mevlana Celaleddin Rumi",
+     "Hacı Bektaş-ı Veli",
+     "Tapduk Emre"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_055",
+    "kategori": "Doğa",
+    "soru": "Özel omuz eklemleri sayesinde havada asılı kalabilen ve geriye doğru uçabilen tek kuş grubu hangisidir?",
+    "secenekler": [
+     "Sinek Kuşu",
+     "Yalıçapkını",
+     "Kırlangıç",
+     "Kerkenez"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_195",
+    "kategori": "Spor",
+    "soru": "Kas dokusunu kemiğe bağlayarak kasın ürettiği mekanik çekiş kuvvetini iskelete ileten esnek ve güçlü bağ dokusu hangisidir?",
+    "secenekler": [
+     "Sinir",
+     "Kıkırdak",
+     "Tendon",
+     "Ligament"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_064",
+    "kategori": "Astronomi",
+    "soru": "Mavi dev yıldızların ömürlerinin kısa olmasının temel sebebi nedir?",
+    "secenekler": [
+     "Yavaşça sönerek kararır",
+     "Trilyonlarca yıl yaşar",
+     "Işık yerine ses dalgaları saçar",
+     "Yakıtlarını hızlıca tüketir"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_111",
+    "kategori": "Bilim",
+    "soru": "DNA diziliminde kendiliğinden veya radyasyon/kimyasallar etkisiyle oluşan ve genetik çeşitliliğin temel kaynağı olan rastgele değişimlere ne ad verilir?",
+    "secenekler": [
+     "Transkripsiyon",
+     "Mutasyon",
+     "Translasyon",
+     "Replikasyon"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-13": [
+   {
+    "id": "tarih_060",
+    "kategori": "Tarih",
+    "soru": "Anlatılara göre 29 Mayıs 1453 sabahı Bizans surlarına ilk Osmanlı sancağını dikerek şehadete ulaşan kahraman yeniçeri askeri kimdir?",
+    "secenekler": [
+     "Kara Murat",
+     "Ulubatlı Hasan",
+     "Seyit Onbaşı",
+     "Genç Osman"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_156",
+    "kategori": "Dil",
+    "soru": "İnternet yazışmalarında 'Laughing Out Loud' (kahkahalarla gülmek) ifadesinin kısaltması olarak doğan ve Oxford sözlüklerine giren popüler akronim hangisidir?",
+    "secenekler": [
+     "LOL",
+     "OMG",
+     "BRB",
+     "AFK"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_055",
+    "kategori": "Coğrafya",
+    "soru": "Dünya üzerindeki biyoçeşitliliğin yarısından fazlasını barındıran ve yıl boyu yüksek sıcaklık ile bol yağış alan iklim tipi hangisidir?",
+    "secenekler": [
+     "Muson iklimi",
+     "Sert karasal iklim",
+     "Tundra iklimi",
+     "Ekvatoral iklim"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "doga_111",
+    "kategori": "Doğa",
+    "soru": "Tropikal Pasifik Okyanusu'ndaki yüzey sularının anormal şekilde ısınarak dünya genelinde kuraklık ve sellere yol açtığı iklim salınımına ne ad verilir?",
+    "secenekler": [
+     "Tsunami",
+     "Sirokko",
+     "El Niño",
+     "Kutup Vorteksi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_153",
+    "kategori": "Spor",
+    "soru": "Artistik buz pateni ve buz hokeyi bıçaklarının altında buzu keserek iki keskin kenarla manevra yapmayı sağlayan alt profil yapısı nasıldır?",
+    "secenekler": [
+     "tırtıklı diş",
+     "içbükey oluk",
+     "düz taban",
+     "delikli yüzey"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-14": [
+   {
+    "id": "dil_164",
+    "kategori": "Dil",
+    "soru": "Hawaii dilinde 'hızlı' anlamına gelen bir sözcük ikilemesinden türeyen ve kullanıcıların ortaklaşa içerik oluşturup düzenleyebildiği web tabanlı ansiklopedik yazılıma ne ad verilir?",
+    "secenekler": [
+     "Forum",
+     "Portal",
+     "Wiki",
+     "Blog"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_187",
+    "kategori": "Bilim",
+    "soru": "Klasik bilgisayarların 0 veya 1 olan ikili bitleri yerine kuantum süperpozisyonu sayesinde aynı anda hem 0 hem 1 durumunda bulunabilen kuantum bilgi birimi nedir?",
+    "secenekler": [
+     "Transistör anahtarı",
+     "Bayt",
+     "Klasik bit",
+     "Kubit"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_176",
+    "kategori": "Astronomi",
+    "soru": "Gökcisimleri neden küresel bir şekil alır?",
+    "secenekler": [
+     "Meteorların yüzeyi aşındırmasıyla",
+     "Hidrostatik dengeye ulaşmalarıyla",
+     "Yüzeydeki kayaların erimesiyle",
+     "Kendi etrafında hızlı dönmeleriyle"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_182",
+    "kategori": "Tarih",
+    "soru": "7 Aralık 1941'de Japon donanmasının Hawaii'deki Amerikan Pasifik Filosu üssüne düzenlediği ve ABD'nin savaşa girmesine neden olan baskın hangisidir?",
+    "secenekler": [
+     "Okinawa",
+     "Pearl Harbor",
+     "Guadalcanal",
+     "Midway"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_148",
+    "kategori": "Coğrafya",
+    "soru": "Karabük ve Ereğli'de demir-çelik fabrikalarının kurulmasında etkili olan temel enerji kaynağı nedir?",
+    "secenekler": [
+     "Taşkömürü",
+     "Doğalgaz",
+     "Petrol",
+     "Linyit"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-01-15": [
+   {
+    "id": "cografya_106",
+    "kategori": "Coğrafya",
+    "soru": "İtalya'nın Roma şehri içinde bulunan dünyanın en küçük yüzölçümlü bağımsız ülkesi hangisidir?",
+    "secenekler": [
+     "Malta",
+     "Monako",
+     "Vatikan",
+     "San Marino"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_188",
+    "kategori": "Spor",
+    "soru": "Antrenman öncesinde kasları spora hazırlamak ve eklem hareket açıklığını artırmak için yapılan hareketli germe türü hangisidir?",
+    "secenekler": [
+     "pasif",
+     "dinamik",
+     "statik",
+     "ağırlıklı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_149",
+    "kategori": "Doğa",
+    "soru": "Köpekbalıklarının derisinde bulunan, suda ve havada sürtünmeyi ve türbülansı azaltarak uçak ve mayo kaplamalarına ilham olan mikroskobik pullara ne ad verilir?",
+    "secenekler": [
+     "Dentikül",
+     "Tüy Kökleri",
+     "Kütikula",
+     "Keratin Kılıf"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_133",
+    "kategori": "Astronomi",
+    "soru": "Starburst galaksilerinin en belirgin özelliği nedir?",
+    "secenekler": [
+     "Yoğun toz bulutu biriktirme",
+     "Hızlı şekilde gezegen yok etme",
+     "Radyo dalgası yutma",
+     "Yüksek oranda yıldız üretimi"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_196",
+    "kategori": "Tarih",
+    "soru": "1961'den 1989'a kadar bir Avrupa başkentini ikiye bölen, 9 Kasım 1989'da yıkılarak Soğuk Savaş'ın bitişini ve Almanya'nın birleşmesini simgeleyen duvar hangisidir?",
+    "secenekler": [
+     "Ağlama Duvarı",
+     "Hadrian Duvarı",
+     "Berlin Duvarı",
+     "Çin Seddi"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-16": [
+   {
+    "id": "doga_188",
+    "kategori": "Doğa",
+    "soru": "Martıların deniz suyu içtiklerinde kandaki ölümcül düzeydeki tuzu süzerek burun deliklerinden damla damla dışarı akıtan organı hangisidir?",
+    "secenekler": [
+     "Tuz bezi",
+     "Karaciğer",
+     "Pankreas",
+     "Mide"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_088",
+    "kategori": "Dil",
+    "soru": "Ayrı bir dil olmayıp Türkçe'nin Arapça ve Farsça söz varlığı ile zenginleşmiş ve Arap harfleriyle yazılmış imparatorluk dönemi yazı diline ne ad verilir?",
+    "secenekler": [
+     "Osmanlıca",
+     "Kıpçakça",
+     "Çağatayca",
+     "Harezmce"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_110",
+    "kategori": "Coğrafya",
+    "soru": "Okyanuslara veya denizlere kıyısı olmayan ülkelere verilen genel isim nedir?",
+    "secenekler": [
+     "Yarımada Devleti",
+     "Kıyı Devleti",
+     "Ada Devleti",
+     "Kara Devleti"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_044",
+    "kategori": "Spor",
+    "soru": "Tenis oyununda skor 40-40 eşitliğe ulaştığında bu beraberlik durumu uluslararası tenis terminolojisinde hangi kelimeyle ifade edilir?",
+    "secenekler": [
+     "Fault",
+     "Ace",
+     "Deuce",
+     "Love"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_036",
+    "kategori": "Bilim",
+    "soru": "Lazer ışığının sıradan ampuller gibi dağılmayıp kilometrelerce odaklı gitmesini sağlayan, aynı dalga boyu ve aynı faza sahip olma özelliği nedir?",
+    "secenekler": [
+     "Polarize olmayan ışık",
+     "Uyumlu ışık",
+     "Dağınık ışık",
+     "Beyaz ışık"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-17": [
+   {
+    "id": "cografya_091",
+    "kategori": "Coğrafya",
+    "soru": "Sulama, gübreleme, kaliteli tohum ve makine kullanarak dar alandan yüksek verim elde edilen tarım yöntemi hangisidir?",
+    "secenekler": [
+     "Ekstansif",
+     "Geleneksel",
+     "Entansif",
+     "Nadas"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_192",
+    "kategori": "Spor",
+    "soru": "Kasların kasıldıktan sonra sağlıklı biçimde gevşemesini sağlayan ve eksikliği sancılı kas kramplarına yol açan temel mineral hangisidir?",
+    "secenekler": [
+     "Demir",
+     "İyot",
+     "Çinko",
+     "Magnezyum"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_130",
+    "kategori": "Tarih",
+    "soru": "Çanakkale Kara Savaşları'nda Anafartalar, Conkbayırı ve Arıburnu'nda düşman çıkarmalarını durdurarak 'Anafartalar Kahramanı' unvanını kazanan 19. Tümen komutanı kimdir?",
+    "secenekler": [
+     "Mustafa Kemal",
+     "Enver Paşa",
+     "Cevat Paşa",
+     "Liman von Sanders"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_151",
+    "kategori": "Astronomi",
+    "soru": "James Webb Uzay Teleskobu'nun aynaları kızılötesi ışığı yansıtmak için nasıl kaplanmıştır?",
+    "secenekler": [
+     "Plastik boyayla boyanmıştır",
+     "İnce altın katmanıyla kaplanmıştır",
+     "Kalın bakır levhayla kaplanmıştır",
+     "Su buzuyla sıvanmıştır"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_142",
+    "kategori": "Bilim",
+    "soru": "Fay hatlarında sürtünmeyle kilitlenen tektonik levhalarda biriken elastik deformasyon enerjisinin aniden boşalarak sismik dalgalar üretmesi olayına ne ad verilir?",
+    "secenekler": [
+     "Deprem",
+     "Volkanik patlama",
+     "Tsunami",
+     "Heyelan"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-01-18": [
+   {
+    "id": "dil_197",
+    "kategori": "Dil",
+    "soru": "Dillerin yapısını, kökenini, tarihsel evrimini ve yazılı edebi eserlerini bir milletin kültürüyle birlikte bütüncül olarak araştıran dil ve edebiyat bilimi hangisidir?",
+    "secenekler": [
+     "Filoloji",
+     "Felsefe",
+     "Mantık",
+     "Sosyoloji"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_088",
+    "kategori": "Tarih",
+    "soru": "1687'de 'Principia' eserini yayınlayarak evrensel kütle çekim yasasını ve hareket yasalarını formüle eden İngiliz fizikçi kimdir?",
+    "secenekler": [
+     "Albert Einstein",
+     "René Descartes",
+     "Isaac Newton",
+     "Francis Bacon"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_169",
+    "kategori": "Doğa",
+    "soru": "Japon bal arılarının kovanlarını basan dev eşek arısını 47 °C sıcaklığa çıkarak etkisiz hale getirdiği savunma taktiği nedir?",
+    "secenekler": [
+     "Kovanı terk etme",
+     "Kıskaçla boğma",
+     "Isı topu oluşturma",
+     "Suya batırma"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_072",
+    "kategori": "Astronomi",
+    "soru": "Güneşimiz spektral sınıflandırmaya göre hangi gruptadır?",
+    "secenekler": [
+     "O sınıfı mavi bir devdir",
+     "G sınıfı sarı bir cücedir",
+     "M sınıfı kırmızı bir devdir",
+     "B sınıfı beyaz bir cücedir"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_152",
+    "kategori": "Spor",
+    "soru": "Buz hokeyinde kullanılan vulkanize kauçuk diskin (puck) buz üzerinde zıplamasını engellemek ve düz kaymasını sağlamak için maç öncesi ne yapılır?",
+    "secenekler": [
+     "ısıtılır",
+     "ıslatılır",
+     "yağlanır",
+     "dondurulur"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-19": [
+   {
+    "id": "dil_180",
+    "kategori": "Dil",
+    "soru": "İki dili de çocukluktan itibaren veya ileri düzeyde akıcı olarak konuşabilen ve beyninde bilişsel esneklik ile problem çözme yetisi artan kişilere ne ad verilir?",
+    "secenekler": [
+     "Çok dilli",
+     "Çevirmen",
+     "Tek dilli",
+     "İki dilli"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_050",
+    "kategori": "Bilim",
+    "soru": "Radyoaktif bir maddedeki atomların yarısının bozunarak başka bir elemente dönüşmesi için geçen süreye ne ad verilir?",
+    "secenekler": [
+     "Yarı ömür",
+     "Dalga boyu",
+     "Frekans",
+     "Işık yılı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_115",
+    "kategori": "Astronomi",
+    "soru": "Whirlpool Galaksisi'ndeki (M51) yoğun yıldız oluşumunun sebebi nedir?",
+    "secenekler": [
+     "Komşu galaksiyle etkileşerek",
+     "Kara delik oluşturarak",
+     "Işık hızını aşarak",
+     "Yıldızlararası tozu dağıtarak"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_083",
+    "kategori": "Coğrafya",
+    "soru": "Almanya'da bulunan ve Kuzey Denizi ile Baltık Denizi'ni birleştiren su yolu hangisidir?",
+    "secenekler": [
+     "Panama Kanalı",
+     "Süveyş Kanalı",
+     "Kiel Kanalı",
+     "Korint Kanalı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_140",
+    "kategori": "Doğa",
+    "soru": "Kayaların ve ağaç kabuklarının üzerinde yaşayan likenler, hangi iki canlı grubunun kusursuz bir ortak yaşam (simbiyoz) birliğidir?",
+    "secenekler": [
+     "Ağaç ve Böcek",
+     "Mantar ve Alg",
+     "Yosun ve Solucan",
+     "Virüs ve Bakteri"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-20": [
+   {
+    "id": "astronomi_074",
+    "kategori": "Astronomi",
+    "soru": "Betelgeuse yıldızı evrimsel olarak hangi aşamadadır?",
+    "secenekler": [
+     "Küçük bir asteroittir",
+     "Sarı cüce yıldızdır",
+     "Mavi nötron yıldızıdır",
+     "Kırmızı süperdevdir"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_129",
+    "kategori": "Spor",
+    "soru": "Dövüş sporlarında ve boksta sporcuların eşit şartlarda mücadele etmesini sağlamak amacıyla uygulanan vücut ağırlığı kategorilerine ne ad verilir?",
+    "secenekler": [
+     "boy",
+     "ayakkabı",
+     "siklet",
+     "yaş"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_001",
+    "kategori": "Coğrafya",
+    "soru": "Himalayalar'da bulunan ve deniz seviyesinden dünyanın en yüksek noktası olan zirve hangisidir?",
+    "secenekler": [
+     "Everest",
+     "Kilimanjaro",
+     "K2",
+     "Mont Blanc"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_100",
+    "kategori": "Tarih",
+    "soru": "17 Aralık 1903'te motorlu, kontrol edilebilir ve havadan ağır bir uçakla ilk başarılı insanlı uçuşu gerçekleştiren havacı kardeşler kimlerdir?",
+    "secenekler": [
+     "Lumiere Kardeşler",
+     "Wright Kardeşler",
+     "Montgolfier Kardeşler",
+     "Boeing"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_184",
+    "kategori": "Bilim",
+    "soru": "Doğaya atılan plastik atıkların güneş ışığı ve dalgalarla parçalanması sonucu oluşan ve deniz canlılarının besin zincirine karışan 5 milimetreden küçük plastik parçacıklarına ne ad verilir?",
+    "secenekler": [
+     "Mikroplastikler",
+     "Buz kristalleri",
+     "Kum taneleri",
+     "Deniz kabukları"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-01-21": [
+   {
+    "id": "doga_193",
+    "kategori": "Doğa",
+    "soru": "Ateş böceklerinin gece karanlığında sadece kendi türüne ait bireyleri bulmasını sağlayan iletişim yöntemi nedir?",
+    "secenekler": [
+     "Ayak sesleri",
+     "Ritmik ışık kodları",
+     "Radyoaktif sinyaller",
+     "Renk değiştiren kanatlar"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_075",
+    "kategori": "Coğrafya",
+    "soru": "Düşük yağış miktarı nedeniyle dünyanın en büyük soğuk çölü kabul edilen yer neresidir?",
+    "secenekler": [
+     "Atakama",
+     "Sahra",
+     "Antarktika",
+     "Gobi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_001",
+    "kategori": "Bilim",
+    "soru": "İki yüzeyin birbirine teması sırasında mikroskobik pürüzlerin takılmasıyla harekete karşı oluşan dirence ne ad verilir?",
+    "secenekler": [
+     "Sürtünme",
+     "Merkezcil kuvvet",
+     "Manyetik çekim",
+     "Kaldırma kuvveti"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_127",
+    "kategori": "Spor",
+    "soru": "Boks eldivenlerinin içindeki yoğun köpük dolgu, yumruğun temas alanını genişleterek eldeki minik kemiklere binen hangi fiziksel etkiyi azaltır?",
+    "secenekler": [
+     "terlemeyi",
+     "rüzgar hızını",
+     "darbe basıncını",
+     "vücut ısısını"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "dil_093",
+    "kategori": "Dil",
+    "soru": "Aynı dilin, aynı ülke içinde bölgeden bölgeye ses ve söyleyiş farkları gösteren konuşma biçimine ne ad verilir?",
+    "secenekler": [
+     "Argo",
+     "Lehçe",
+     "Jargon",
+     "Ağız"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-22": [
+   {
+    "id": "cografya_077",
+    "kategori": "Coğrafya",
+    "soru": "Atlas ve Pasifik Okyanuslarını havuz sistemiyle birbirine bağlayan kanal hangisidir?",
+    "secenekler": [
+     "Panama Kanalı",
+     "Süveyş Kanalı",
+     "Kiel Kanalı",
+     "Korint Kanalı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_005",
+    "kategori": "Astronomi",
+    "soru": "Güneş'e Merkür'den daha uzak olmasına rağmen Venüs'ün Güneş Sistemi'ndeki en sıcak gezegen olmasının temel sebebi nedir?",
+    "secenekler": [
+     "Kendi etrafında hızlı dönmesidir",
+     "Güneş'e daha yakın olmasıdır",
+     "Çekirdeğindeki aktif radyasyondur",
+     "Yoğun karbondioksit atmosferidir"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_050",
+    "kategori": "Dil",
+    "soru": "İtalyanca'da yürekten gelen güzel veya dokunaklı bir olay karşısında gözleri yaşaracak kadar derin bir şefkat ve duygulanma yaşamayı tanımlayan fiil hangisidir?",
+    "secenekler": [
+     "Amore",
+     "Commuovere",
+     "Dolce",
+     "Bello"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_085",
+    "kategori": "Bilim",
+    "soru": "Tek bir atom kalınlığında altıgen petek örgüsü şeklinde dizilmiş, çelikten yüzlerce kat dayanıklı iki boyutlu karbon malzemeye ne ad verilir?",
+    "secenekler": [
+     "Grafen",
+     "Karbonmonoksit",
+     "Grafit tozu",
+     "Elmas"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_110",
+    "kategori": "Tarih",
+    "soru": "1853 Kırım Savaşı sırasında Üsküdar Selimiye Kışlası'nda yaralı askerleri tedavi ederek modern hemşireliğin kurucusu olan ve 'Lambalı Kadın' olarak tanınan kişi kimdir?",
+    "secenekler": [
+     "Edith Cavell",
+     "Elizabeth Blackwell",
+     "Florence Nightingale",
+     "Clara Barton"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-23": [
+   {
+    "id": "doga_146",
+    "kategori": "Doğa",
+    "soru": "İsviçreli mühendis George de Mestral'in köpeğinin tüylerine yapışan tohumları mikroskop altında inceleyerek icat ettiği cırt cırt bantlara ilham olan bitki hangisidir?",
+    "secenekler": [
+     "Meşe Palamudu",
+     "Gül Dikeni",
+     "Karahindiba",
+     "Dulavratotu"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_192",
+    "kategori": "Tarih",
+    "soru": "12 Nisan 1961'de Vostok-1 kapsülüyle uzaya çıkarak Dünya'nın yörüngesini turlayan ve uzaya giden ilk insan olan Sovyet kozmonot kimdir?",
+    "secenekler": [
+     "John Glenn",
+     "Neil Armstrong",
+     "Yuri Gagarin",
+     "Buzz Aldrin"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_009",
+    "kategori": "Bilim",
+    "soru": "Destek noktasından uzağa uygulanan küçük bir kuvveti kısa kolda çok daha büyük bir kuvvete dönüştüren basit makine hangisidir?",
+    "secenekler": [
+     "Kaldıraç",
+     "Makara",
+     "Eğik düzlem",
+     "Çıkrık"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_058",
+    "kategori": "Astronomi",
+    "soru": "Chandrasekhar limiti neyi ifade eder?",
+    "secenekler": [
+     "En düşük sıcaklık seviyesidir",
+     "Dönüş hızının sınırıdır",
+     "Maksimum kütle sınırıdır",
+     "En büyük çap uzunluğudur"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_156",
+    "kategori": "Spor",
+    "soru": "Snowboard kayarken sporcunun hızını ve dönüş yönünü kontrol edebilmesi için tahtanın kara temas ettirdiği ana kontrol kısımları nereleridir?",
+    "secenekler": [
+     "ortasını",
+     "kenarlarını",
+     "uçlarını",
+     "vidalarını"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-24": [
+   {
+    "id": "dil_138",
+    "kategori": "Dil",
+    "soru": "İtalyanca 'ragione' (akıl, kural) sözcüğünden dilimize geçen ve mahalle ya da sokak jargonundaki anlaşmazlıkları kendi kurallarına göre karara bağlama eylemine ne ad verilir?",
+    "secenekler": [
+     "Caka satmak",
+     "Külhanbeyi",
+     "Matiz olmak",
+     "Racon kesmek"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_040",
+    "kategori": "Bilim",
+    "soru": "Termodinamiğin ikinci yasasına göre yalıtılmış bir sistemde zamanla daima artma eğiliminde olan düzensizlik ölçüsüne ne ad verilir?",
+    "secenekler": [
+     "Manyetizma",
+     "Viskozite",
+     "Entropi",
+     "Entalpi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_183",
+    "kategori": "Coğrafya",
+    "soru": "Peru'daki And Dağları'nda yer alan ve yedi renkli mineral şeritleriyle ünlü dağ hangisidir?",
+    "secenekler": [
+     "Chimborazo",
+     "Vinicunca",
+     "Huascarán",
+     "Aconcagua"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_098",
+    "kategori": "Doğa",
+    "soru": "Mercan resiflerinde büyük yırtıcı balıkların ağzına ve solungaçlarına korkusuzca girerek parazitleri ve ölü dokuları temizleyen canlı hangisidir?",
+    "secenekler": [
+     "Temizlikçi Karides",
+     "Yengeç",
+     "Mantis Karidesi",
+     "Istakoz"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_084",
+    "kategori": "Tarih",
+    "soru": "Mona Lisa tablosu, Son Akşam Yemeği ve Vitruvius Adamı gibi başyapıtların yaratıcısı olan İtalyan Rönesans dehası kimdir?",
+    "secenekler": [
+     "Raphael",
+     "Leonardo da Vinci",
+     "Donatello",
+     "Michelangelo"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-25": [
+   {
+    "id": "bilim_133",
+    "kategori": "Bilim",
+    "soru": "Satürn'ün görkemli halkalarını oluşturan parçacıkların büyük çoğunluğu neden oluşur?",
+    "secenekler": [
+     "Demir tozu",
+     "Donmuş metan",
+     "Amonyak buzu",
+     "Su buzu"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_167",
+    "kategori": "Astronomi",
+    "soru": "Yer eşzamanlı yörüngedeki bir uydunun Dünya'dan bakıldığında konumu nasıldır?",
+    "secenekler": [
+     "Gökyüzünde sabit duruyor görünür",
+     "Her saat başı kutuplara kayar",
+     "Gece görünür hale gelir",
+     "Işık hızında dönerek kaybolur"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_159",
+    "kategori": "Coğrafya",
+    "soru": "Deniz ve göllerde aynı derinliğe sahip noktaları birleştiren çizgilere ne ad verilir?",
+    "secenekler": [
+     "İzobar",
+     "İzobat",
+     "İzohips",
+     "İzoterm"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_142",
+    "kategori": "Tarih",
+    "soru": "15 Mayıs 1919'da İzmir Kordonboyu'na çıkan Yunan işgal askerlerine ilk kurşunu sıkarak şehit düşen ve Hukuk-ı Beşer gazetesi başyazarı olan gazeteci kimdir?",
+    "secenekler": [
+     "Hasan Tahsin",
+     "Şahin Bey",
+     "Sütçü İmam",
+     "Yörük Ali Efe"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_077",
+    "kategori": "Spor",
+    "soru": "100m ve 200m gibi kısa mesafe atletizm sprint yarışlarında koşucuların ilk adımlarda geriye patlayıcı itiş uygulamasını sağlayan ekipman hangisidir?",
+    "secenekler": [
+     "engeller",
+     "kum havuzu",
+     "çıkış takozu",
+     "kronometre"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-26": [
+   {
+    "id": "dil_068",
+    "kategori": "Dil",
+    "soru": "Zerdüştlük dininin kutsal metinlerinin yazıldığı ve Eski Farsça ile birlikte İran coğrafyasının en eski yazılı dilini oluşturan kadim Doğu İran dili hangisidir?",
+    "secenekler": [
+     "Partça",
+     "Avesta dili",
+     "Sogdca",
+     "Pehlevice"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_076",
+    "kategori": "Coğrafya",
+    "soru": "Akdeniz'i Kızıldeniz'e bağlayarak deniz ticaretini kısaltan Mısır'daki kanal hangisidir?",
+    "secenekler": [
+     "Korint Kanalı",
+     "Panama Kanalı",
+     "Kiel Kanalı",
+     "Süveyş Kanalı"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "doga_195",
+    "kategori": "Doğa",
+    "soru": "Somon balıklarının okyanustan doğdukları akarsu koluna tam olarak geri dönmesini sağlayan en belirleyici yetenek nedir?",
+    "secenekler": [
+     "Koku hafızası",
+     "Ay takvimi",
+     "Rüzgar takibi",
+     "Güneş açısı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_084",
+    "kategori": "Spor",
+    "soru": "Disk atma sporcusunun fırlatma öncesinde kendi ekseni etrafında dönerek kol ucundaki çizgisel hızı artırmasını sağlayan fiziksel büyüklük hangisidir?",
+    "secenekler": [
+     "potansiyel enerji",
+     "açısal momentum",
+     "statik sürtünme",
+     "manyetizma"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_119",
+    "kategori": "Tarih",
+    "soru": "13 Nisan 1909'da meşrutiyete karşı patlak veren 31 Mart İsyanı'nı bastırmak üzere Selanik'ten İstanbul'a gelen ve Mustafa Kemal'in Kurmay Başkanı olduğu askeri birlik hangisidir?",
+    "secenekler": [
+     "Yıldırım Orduları",
+     "Kuva-yı Milliye",
+     "Hareket Ordusu",
+     "Şark Ordusu"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-27": [
+   {
+    "id": "doga_182",
+    "kategori": "Doğa",
+    "soru": "Bal arılarının kovandaki diğer arılara zengin çiçek tarlalarının Güneş'e olan açısını ve mesafesini kusursuz tarif etmek için yaptığı harekete ne ad verilir?",
+    "secenekler": [
+     "Koku Bırakma",
+     "Sallanma Dansı",
+     "Kanat Çırpma Islığı",
+     "Halka Dansı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_120",
+    "kategori": "Bilim",
+    "soru": "Kromozomların uçlarında bulunan, her hücre bölünmesinde biraz kısalan ve hücresel yaşlanmayla ilişkili olan koruyucu DNA başlıklarına ne ad verilir?",
+    "secenekler": [
+     "Telomer",
+     "Kromatin",
+     "Sentromer",
+     "Ribozom"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_185",
+    "kategori": "Coğrafya",
+    "soru": "Madagaskar'da bulunan ve keskin karstik kayalıklarıyla bilinen UNESCO alanı hangisidir?",
+    "secenekler": [
+     "Tsingy de Bemaraha",
+     "Sahra'nın Gözü",
+     "Galapagos",
+     "Ölüm Vadisi"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_040",
+    "kategori": "Dil",
+    "soru": "Rus yazar Vladimir Nabokov'un hiçbir dilde tam karşılığı olmadığını belirttiği, sebebi belirsiz derin ruhsal sıkıntı ve iç daralmasını anlatan Rusça sözcük hangisidir?",
+    "secenekler": [
+     "Nostalji",
+     "Angst",
+     "Spleen",
+     "Toska"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_103",
+    "kategori": "Astronomi",
+    "soru": "Andromeda ve Samanyolu çarpışması sırasında yıldızların kafa kafaya çarpışma ihtimali nedir?",
+    "secenekler": [
+     "Belirsiz ve ölçülemezdir",
+     "Orta seviyede kalmaktadır",
+     "Yok denecek kadar azdır",
+     "Oldukça yüksek düzeydedir"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-01-28": [
+   {
+    "id": "spor_181",
+    "kategori": "Spor",
+    "soru": "Ağır bir antrenmandan 24-48 saat sonra kaslardaki mikro doku onarımı nedeniyle hissedilen gecikmiş kas ağrısına tıp ve sporda ne ad verilir?",
+    "secenekler": [
+     "Laktat",
+     "Kramp",
+     "DOMS",
+     "Spazm"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_154",
+    "kategori": "Bilim",
+    "soru": "Ateşböcekleri ve derin deniz canlılarında parlayan kimyasal maddeyi oksijen ve ATP ile tepkimeye sokarak soğuk ışık (biyolüminesans) üreten enzim nedir?",
+    "secenekler": [
+     "Amilaz enzimi",
+     "Lüsiferaz enzimi",
+     "Pepsin enzimi",
+     "Katalaz enzimi"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_074",
+    "kategori": "Tarih",
+    "soru": "1571 İnebahtı'da donanması yakıldığında Venedik elçisine 'Biz sizden Kıbrıs'ı alarak kolunuzu kestik, siz sakalımızı tıraş ettiniz' diyen kudretli sadrazam kimdir?",
+    "secenekler": [
+     "Sokullu Mehmet Paşa",
+     "Köprülü Mehmet",
+     "Pargalı İbrahim",
+     "Kuyucu Murat"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_003",
+    "kategori": "Doğa",
+    "soru": "Bitkilerin yeşil rengini veren ve güneş ışığını emerek fotosentez ile oksijen üretilmesini sağlayan pigment hangisidir?",
+    "secenekler": [
+     "Karotenoid",
+     "Melanin",
+     "Hemoglobin",
+     "Klorofil"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_163",
+    "kategori": "Astronomi",
+    "soru": "Kepler'in üçüncü yasasında dolanım periyodunun karesi ne ile doğru orantılıdır?",
+    "secenekler": [
+     "Yıldızın rengiyle",
+     "Yörünge yarıçapının küpüyle",
+     "Güneş lekesi sayısıyla",
+     "Gezegenin su miktarıyla"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-29": [
+   {
+    "id": "dil_008",
+    "kategori": "Dil",
+    "soru": "Amerika kıtası yerlileri olan Azteklerin Nahuatl dilindeki 'tomatl' sözcüğünden İspanyolca ve İtalyanca aracılığıyla dilimize geçen kırmızı meyve/sebze hangisidir?",
+    "secenekler": [
+     "Biber",
+     "Patates",
+     "Domates",
+     "Patlıcan"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_160",
+    "kategori": "Coğrafya",
+    "soru": "Atmosfer basıncının aynı olduğu noktaları birleştiren çizgilere ne ad verilir?",
+    "secenekler": [
+     "İzobat",
+     "İzohips",
+     "İzoterm",
+     "İzobar"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "doga_132",
+    "kategori": "Doğa",
+    "soru": "Hücre yapısına sahip olmayan ama tek hücreli canlıları hedef alarak yok eden virüslere ne ad verilir?",
+    "secenekler": [
+     "Bakteriyofajlar",
+     "Koronavirüsler",
+     "Paramiksovirüsler",
+     "Prionlar"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_189",
+    "kategori": "Spor",
+    "soru": "Ağırlık antrenmanı sonrasında kas onarımını ve büyümesini desteklemek için tüketilmesi gereken temel makro besin öğesi nedir?",
+    "secenekler": [
+     "alkol",
+     "yağ",
+     "tuz",
+     "protein"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_006",
+    "kategori": "Tarih",
+    "soru": "Gordion kentine gelerek rivayete göre çözülemeyen ünlü kördüğümü kılıcıyla kesip Asya fethine devam eden Makedon komutan kimdir?",
+    "secenekler": [
+     "Cengiz Han",
+     "Büyük İskender",
+     "Hannibal",
+     "Jül Sezar"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-01-30": [
+   {
+    "id": "bilim_030",
+    "kategori": "Bilim",
+    "soru": "Ses dalgalarının titreşerek birbirine çarpıp ilerleyebilmesi için uzay boşluğunda bulunmayan hangi temel unsura ihtiyacı vardır?",
+    "secenekler": [
+     "Işık dalgası",
+     "Kütleçekim alanı",
+     "Maddesel ortam",
+     "Manyetik alan"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_017",
+    "kategori": "Astronomi",
+    "soru": "Güneş Sistemi'ndeki trilyonlarca buzlu cismi barındıran Kuiper Kuşağı nerede yer alır?",
+    "secenekler": [
+     "Mars ile Jüpiter arasında",
+     "Neptün yörüngesinin ötesinde",
+     "Güneş ile Merkür arasında",
+     "Samanyolu'nun tam merkezinde"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_155",
+    "kategori": "Tarih",
+    "soru": "23 Nisan 1920'de Ankara'da dualarla açılarak 'Egemenlik kayıtsız şartsız milletindir' ilkesini hayata geçiren kurucu parlamento hangisidir?",
+    "secenekler": [
+     "TBMM",
+     "Mebusan Meclisi",
+     "Danıştay",
+     "Kurucular Meclisi"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_090",
+    "kategori": "Dil",
+    "soru": "Türkçe'de bir kelimenin ilk hecesindeki ünlünün kalın (a, ı, o, u) veya ince (e, i, ö, ü) olmasına göre sonraki hecelerin de aynı özellikle devam etmesi kuralına ne ad verilir?",
+    "secenekler": [
+     "Ünsüz Yumuşaması",
+     "Ses Düşmesi",
+     "Ünlü Daralması",
+     "Büyük Ünlü Uyumu"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_162",
+    "kategori": "Coğrafya",
+    "soru": "Dünya yörüngesindeki uydularla yeryüzündeki bir noktanın konumunu belirleyen sistem hangisidir?",
+    "secenekler": [
+     "Radar",
+     "Sonar",
+     "CBS",
+     "GPS"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-01-31": [
+   {
+    "id": "tarih_159",
+    "kategori": "Tarih",
+    "soru": "12 Mart 1921'de TBMM tarafından kabul edilen Türk İstiklal Marşı'nın sözlerini para ödülünü reddederek Tacettin Dergahı'nda yazan vatan şairi kimdir?",
+    "secenekler": [
+     "Ziya Gökalp",
+     "Namık Kemal",
+     "Tevfik Fikret",
+     "Mehmet Akif Ersoy"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_170",
+    "kategori": "Astronomi",
+    "soru": "Chandra Uzay Teleskobu uzayda ne tür gözlem yapar?",
+    "secenekler": [
+     "Kızılötesi ısı izlerini yakalar",
+     "Radyo dalgalarını haritalar",
+     "X-ışınlarını gözlemler",
+     "Görünür ışığı ayrıntılı çeker"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_099",
+    "kategori": "Spor",
+    "soru": "Gülle ve disk atıcıların beton daire içinden atış yapmasına karşılık cirit atma sporcularının hızlanmak için kullandığı özel alan hangisidir?",
+    "secenekler": [
+     "koşu yolu",
+     "kum havuzu",
+     "minder alanı",
+     "beton daire"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_184",
+    "kategori": "Doğa",
+    "soru": "Deniz kestanelerinin kayaların üzerindeki sert algleri ve taşları kazıyıp kemirmesini sağlayan 5 dişli karmaşık kalkerli ağız yapısına ne ad verilir?",
+    "secenekler": [
+     "Sokrat Kaşığı",
+     "Arşimet Çarkı",
+     "Aristoteles Feneri",
+     "Platon Kalkanı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_133",
+    "kategori": "Coğrafya",
+    "soru": "Sivas'tan doğup tamamen Türkiye sınırları içerisinde akan en uzun akarsuyumuz hangisidir?",
+    "secenekler": [
+     "Fırat",
+     "Kızılırmak",
+     "Yeşilırmak",
+     "Dicle"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-01": [
+   {
+    "id": "spor_066",
+    "kategori": "Spor",
+    "soru": "Voleybolda atılan servisin rakip takım tarafından karşılanamayarak doğrudan yere düşmesi sonucu kazanılan direkt sayıya ne ad verilir?",
+    "secenekler": [
+     "Block",
+     "Spike",
+     "Ace",
+     "Dig"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_036",
+    "kategori": "Doğa",
+    "soru": "Vücudundaki iki ayrı odacıktaki hidrojen peroksit ve hidrokinonu karıştırarak 100 derece sıcaklıkta kaynar kimyasal fışkırtan böcek hangisidir?",
+    "secenekler": [
+     "Yaprak Böceği",
+     "Ağustos Böceği",
+     "Bombardıman Böceği",
+     "Uğur Böceği"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_025",
+    "kategori": "Coğrafya",
+    "soru": "Koy veya körfezlerin kıyı kordonu ile kapatılması sonucu oluşan sığ göllere ne ad verilir?",
+    "secenekler": [
+     "Lagün",
+     "Fiyort",
+     "Lös",
+     "Moren"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_052",
+    "kategori": "Bilim",
+    "soru": "Normal madde parçacıklarıyla aynı kütleye fakat zıt elektrik yüküne sahip olan ve maddeyle karşılaştığında yok olan madde türü nedir?",
+    "secenekler": [
+     "Bozon",
+     "Antimadde",
+     "Karanlık enerji",
+     "Nötrino"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_107",
+    "kategori": "Dil",
+    "soru": "İspanya'ya bağlı Kanarya Adaları'ndan La Gomera'da derin vadiler boyunca 5 kilometreye kadar ıslık tonlamalarıyla haberleşmeyi sağlayan UNESCO tescilli ıslık dili hangisidir?",
+    "secenekler": [
+     "Afrika davul dili",
+     "Giresun ıslığı",
+     "Kuş dili",
+     "Silbo Gomero"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-02-02": [
+   {
+    "id": "cografya_112",
+    "kategori": "Coğrafya",
+    "soru": "Dünya üzerinde Ekvator çizgisinin geçtiği ülkeler arasında hangisi yer almaktadır?",
+    "secenekler": [
+     "Hindistan",
+     "Kenya",
+     "Arjantin",
+     "Mısır"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_097",
+    "kategori": "Spor",
+    "soru": "Uzun mesafe ve maraton yarışlarında yarışın temposunu yüksek tutmak ve rüzgar siperi oluşturmak için belirli bir kilometreye kadar koşan öncü atlete ne ad verilir?",
+    "secenekler": [
+     "tavşan atlet",
+     "engel atlet",
+     "kaptan atlet",
+     "yedek atlet"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_014",
+    "kategori": "Astronomi",
+    "soru": "Mars ile Jüpiter arasındaki Asteroit Kuşağı'nın en büyük üyesi olan Ceres ne tür bir gökcismidir?",
+    "secenekler": [
+     "Yörüngesiz bir kuyruklu yıldızdır",
+     "Cüce gezegendir",
+     "Sönmüş bir yıldız çekirdeğidir",
+     "Metalik bir gaz devidir"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_167",
+    "kategori": "Tarih",
+    "soru": "11 Ekim 1922'de imzalanarak Doğu Trakya, İstanbul ve Boğazlar'ın tek kurşun atılmadan diplomatik yolla kurtarılmasını sağlayan ateşkes antlaşması hangisidir?",
+    "secenekler": [
+     "Mondros Mütarekesi",
+     "Bükreş Antlaşması",
+     "Mudanya Mütarekesi",
+     "Sevr Antlaşması"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_168",
+    "kategori": "Bilim",
+    "soru": "Kanser hücrelerinin hasarlı DNA'larına rağmen programlanmış hücre ölümünden kaçarak sınırsız ve kontrolsüz şekilde bölünmesini sağlayan hücresel bozukluk nedir?",
+    "secenekler": [
+     "Fotosentez artışı",
+     "Kemikleşme",
+     "Hücre dondurma",
+     "Apoptoz kaybı"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-02-03": [
+   {
+    "id": "doga_137",
+    "kategori": "Doğa",
+    "soru": "Hücre duvarlarını saf silisten (cam) dantel benzeri geometrik desenlerle inşa eden ve okyanuslarda yaşayan mikroskobik alg grubu hangisidir?",
+    "secenekler": [
+     "Karasinek",
+     "Paramesyum",
+     "Yeşil Amip",
+     "Diyatomlar"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_054",
+    "kategori": "Tarih",
+    "soru": "1396 Niğbolu Zaferi ile büyük Haçlı ordusunu yok eden ve Abbasi Halifesi tarafından 'Sultan-ı İklim-i Rum' unvanı verilen padişah kimdir?",
+    "secenekler": [
+     "I. Murad",
+     "Yıldırım Bayezid",
+     "Kanuni Sultan Süleyman",
+     "Fatih Sultan Mehmet"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_037",
+    "kategori": "Bilim",
+    "soru": "Yaklaşan bir ambulansın siren sesinin daha tiz, uzaklaşırken ise daha pes duyulmasına yol açan dalga frekansı değişimine ne ad verilir?",
+    "secenekler": [
+     "Hall etkisi",
+     "Doppler etkisi",
+     "Raman saçılması",
+     "Fotoelektrik etki"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_072",
+    "kategori": "Spor",
+    "soru": "Yetişkinler kategorisinde oynanan profesyonel bir hentbol maçında her bir devre kaçar dakikadan oluşur?",
+    "secenekler": [
+     "30",
+     "25",
+     "45",
+     "20"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_196",
+    "kategori": "Dil",
+    "soru": "Taş, mermer, sütun ve metal anıtlar üzerindeki kitabeleri, yazıtları ve stelleri inceleyerek antik tarihi aydınlatan yazıt bilimi hangisidir?",
+    "secenekler": [
+     "Paleografi",
+     "Filoloji",
+     "Epigrafi",
+     "Etimoloji"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-04": [
+   {
+    "id": "bilim_031",
+    "kategori": "Bilim",
+    "soru": "Ses dalgalarının sert bir yüzeye çarparak geri yansıması ve kulağa gecikmeli ulaşması sonucu duyulan sese ne ad verilir?",
+    "secenekler": [
+     "Kırılma",
+     "Rezonans",
+     "Yankı",
+     "Girişim"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_167",
+    "kategori": "Coğrafya",
+    "soru": "Ülkelerin sınırlarını gösteren, yükselti bilgisi içermeyen harita türü hangisidir?",
+    "secenekler": [
+     "Tematik",
+     "Fiziki",
+     "İzohips",
+     "Siyasi"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_048",
+    "kategori": "Dil",
+    "soru": "İsveççe'de ilkbaharda ilk kuş seslerini (özellikle guguk kuşu) dinlemek ve doğayla baş başa kalmak için sabahın erken saatlerinde uyanma geleneğine ne ad verilir?",
+    "secenekler": [
+     "Gökotta",
+     "Hygge",
+     "Fika",
+     "Lagom"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_160",
+    "kategori": "Doğa",
+    "soru": "Ağır metallerin ve mikroplastiklerin besin zincirinde alt basamaklardan üst avcılara doğru çıktıkça konsantrasyonunun katlanarak artması olayına ne ad verilir?",
+    "secenekler": [
+     "Biyomagnifikasyon",
+     "Biyolüminesans",
+     "Erozyon",
+     "Denitrifikasyon"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_180",
+    "kategori": "Astronomi",
+    "soru": "Kutupsal yörüngedeki uyduların temel avantajı nedir?",
+    "secenekler": [
+     "Güneş'in içine düşer",
+     "Tüm yüzeyi haritalar",
+     "Sadece ekvator çizgisini izler",
+     "Atmosferden dışarı kaçar"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-05": [
+   {
+    "id": "bilim_020",
+    "kategori": "Bilim",
+    "soru": "Bir tel bobinden akım geçirildiğinde manyetik alan oluşturan ve akım kesildiğinde manyetizmasını kaybeden düzeneğe ne ad verilir?",
+    "secenekler": [
+     "Elektromıknatıs",
+     "Doğal mıknatıs",
+     "Direnç",
+     "Transformatör"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_015",
+    "kategori": "Doğa",
+    "soru": "Okyanus yüzeyinde sırtüstü uyurken akıntıyla birbirlerinden ayrılmamak için patileriyle el ele tutuşan deniz memelisi hangisidir?",
+    "secenekler": [
+     "Fok",
+     "Yunus",
+     "Deniz Samuru",
+     "Deniz Aslanı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "tarih_111",
+    "kategori": "Tarih",
+    "soru": "Osmanlı Devleti Kırım Savaşı'nın masraflarını karşılamak amacıyla İngiltere'den tarihindeki ilk dış borcu hangi yılda almıştır?",
+    "secenekler": [
+     "1876",
+     "1839",
+     "1856",
+     "1854"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_033",
+    "kategori": "Astronomi",
+    "soru": "Dünya atmosferine girip yanmadan yere ulaşan gök taşına ne ad verilir?",
+    "secenekler": [
+     "Asteroit adı verilir",
+     "Meteorit adı verilir",
+     "Gezegenimsi adı verilir",
+     "Kuyruklu yıldız adı verilir"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_086",
+    "kategori": "Spor",
+    "soru": "Uzun atlamada atletin sıçrarken ayağının basma tahtasının bitiş çizgisini geçmesi durumunda atlayış nasıl değerlendirilir?",
+    "secenekler": [
+     "tekrarlanır",
+     "yarım puan düşer",
+     "geçerli sayılır",
+     "faul sayılır"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-02-06": [
+   {
+    "id": "dil_041",
+    "kategori": "Dil",
+    "soru": "19. yüzyıl Paris'inde ve Charles Baudelaire'in eserlerinde kenti amaçsızca dolaşarak gözlemleyen entelektüel kent gezginini tanımlayan Fransızca kavram hangisidir?",
+    "secenekler": [
+     "Dandy",
+     "Bohem",
+     "Gezgin",
+     "Flâneur"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_001",
+    "kategori": "Tarih",
+    "soru": "Şanlıurfa'da yer alan ve insanların tarımdan önce inanç amacıyla toplandığını düşündüren 12 bin yıllık tapınak kompleksi hangisidir?",
+    "secenekler": [
+     "Efes",
+     "Göbeklitepe",
+     "Çatalhöyük",
+     "Hattuşaş"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_071",
+    "kategori": "Spor",
+    "soru": "Voleybolda alçaktan gelen sert topları karşılamak amacıyla uygulanan manşet pas sırasında kolların dirsek pozisyonu nasıl olmalıdır?",
+    "secenekler": [
+     "serbest",
+     "bükülü",
+     "çapraz",
+     "gergin"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_041",
+    "kategori": "Coğrafya",
+    "soru": "ABD ve Kanada sınırında bulunan, yüzölçümü bakımından dünyanın en büyük tatlı su gölü hangisidir?",
+    "secenekler": [
+     "Süperior Gölü",
+     "Victoria Gölü",
+     "Baykal Gölü",
+     "Michigan Gölü"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_045",
+    "kategori": "Doğa",
+    "soru": "Gövde ve bacak yapısıyla kuru bir ağaç dalını birebir taklit eden, rüzgarda dal gibi sallanarak avcılardan saklanan böcek türü hangisidir?",
+    "secenekler": [
+     "Ağustos Böceği",
+     "Hamam Böceği",
+     "Çırpı Böceği",
+     "Uğur Böceği"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-07": [
+   {
+    "id": "astronomi_008",
+    "kategori": "Astronomi",
+    "soru": "Jüpiter'in uydusu Europa'nın pürüzsüz buz kabuğunun altında yaşam arayışını tetikleyen ne bulunmaktadır?",
+    "secenekler": [
+     "Dev bir lav gölü",
+     "Devasa bir sıvı okyanus",
+     "Yoğun helyum gazı deposu",
+     "Katılaşmış karbondioksit tabakası"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_153",
+    "kategori": "Tarih",
+    "soru": "28 Ocak 1920'de Son Osmanlı Mebusan Meclisi tarafından kabul edilen ve vatanın vazgeçilmez bağımsızlık sınırlarını belirleyen tarihi ant metni hangisidir?",
+    "secenekler": [
+     "Teşkilat-ı Esasiye",
+     "Kanun-ı Esasi",
+     "Sevr Antlaşması",
+     "Misak-ı Milli"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_169",
+    "kategori": "Coğrafya",
+    "soru": "Harita fotokopi ile büyütülüp küçültüldüğünde hassasiyetini koruyan ölçek türü hangisidir?",
+    "secenekler": [
+     "Sayısal",
+     "Çizgi",
+     "Kesir",
+     "Sözel"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_030",
+    "kategori": "Dil",
+    "soru": "Norveç kültüründe Henrik Ibsen tarafından popülerleştirilen ve açık havada doğayla baş başa yaşama felsefesini simgeleyen kavram hangisidir?",
+    "secenekler": [
+     "Friluftsliv",
+     "Hygge",
+     "Lagom",
+     "Koselig"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_007",
+    "kategori": "Bilim",
+    "soru": "Havasız ortamda aynı anda bırakılan bir tüy ile bovling topunun aynı anda düşmesine karşın Dünya'da farklı hızlarda düşmesinin sebebi nedir?",
+    "secenekler": [
+     "Kütleçekim",
+     "Manyetik alan",
+     "Hava direnci",
+     "Nükleer kuvvet"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-08": [
+   {
+    "id": "cografya_130",
+    "kategori": "Coğrafya",
+    "soru": "Kapadokya bölgesinde tüf tabakalarının aşınmasıyla oluşan turistik kaya oluşumlarına ne ad verilir?",
+    "secenekler": [
+     "Obruklar",
+     "Travertenler",
+     "Kumul tepeleri",
+     "Peri bacaları"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_011",
+    "kategori": "Tarih",
+    "soru": "Üzerinde aynı metni üç farklı yazıyla barındırarak Jean-François Champollion'un Mısır hiyerogliflerini çözmesini sağlayan ünlü arkeolojik keşif hangisidir?",
+    "secenekler": [
+     "Orhun Kitabesi",
+     "Rosetta Taşı",
+     "Kadeş Tableti",
+     "Hammurabi Taşı"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_138",
+    "kategori": "Spor",
+    "soru": "Boks maçında bir sporcunun antrenörünün ringin içine beyaz havlu atması kural olarak ne anlama gelir?",
+    "secenekler": [
+     "maçı teslim etmek",
+     "itiraz etmek",
+     "raunt bitirmek",
+     "mola istemek"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "doga_047",
+    "kategori": "Doğa",
+    "soru": "Galapagos Adaları'nda dalarak alglerle beslenen ve vücudundaki fazla tuzu burun deliklerinden hapşırarak fışkırtan sürüngen hangisidir?",
+    "secenekler": [
+     "Dev Kaplumbağa",
+     "Kara İguanası",
+     "Deniz İguanası",
+     "Yeşil İguana"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_079",
+    "kategori": "Astronomi",
+    "soru": "Atbaşı olarak bilinen gök cismi hangi tür yapıya örnektir?",
+    "secenekler": [
+     "Parlak bir süpernovadır",
+     "Uzak bir galaksidir",
+     "Karanlık bulutsu örneğidir",
+     "Dev bir gaz gezegenidir"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-09": [
+   {
+    "id": "doga_187",
+    "kategori": "Doğa",
+    "soru": "Mavi ve Kambur balinaların düşük frekanslı şarkılarının okyanusta binlerce kilometre boyunca enerjisini kaybetmeden yayılmasını sağlayan derin su katmanına ne ad verilir?",
+    "secenekler": [
+     "SOFAR Kanalı",
+     "Mariana Çukuru",
+     "Gulf Stream",
+     "Humboldt Akıntısı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_065",
+    "kategori": "Bilim",
+    "soru": "Demir metalinin nemli ortamda havadaki oksijenle temas ederek elektron kaybetmesi ve demir oksit bileşiğine dönüşmesi olayına ne ad verilir?",
+    "secenekler": [
+     "Paslanma",
+     "Çökelme",
+     "Fermantasyon",
+     "Nötralleşme"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_166",
+    "kategori": "Dil",
+    "soru": "Web sitelerinin kullanıcı tercihlerini, oturum bilgilerini ve tarama geçmişini tarayıcıda saklamak amacıyla oluşturduğu küçük veri dosyalarına verilen isim hangisidir?",
+    "secenekler": [
+     "Cache",
+     "Log",
+     "Bug",
+     "Cookie"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_056",
+    "kategori": "Coğrafya",
+    "soru": "Yazın denizden karaya esen nemli rüzgarlarla aşırı yağış alan, Hindistan ve Güneydoğu Asya'da görülen iklim tipi hangisidir?",
+    "secenekler": [
+     "Okyanusal iklim",
+     "Muson iklimi",
+     "Tundra iklimi",
+     "Akdeniz iklimi"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "spor_147",
+    "kategori": "Spor",
+    "soru": "Karma Dövüş Sanatları (MMA) maçlarının yapıldığı ve sporcuların köşelerde sıkışmasını önleyen sekizgen kafes alanına ne ad verilir?",
+    "secenekler": [
+     "Dohyo",
+     "Ring",
+     "Oktagon",
+     "Tatami"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-10": [
+   {
+    "id": "cografya_142",
+    "kategori": "Coğrafya",
+    "soru": "Türkiye'nin en büyük sirk ve vadi buzullarına ev sahipliği yapan dağımız hangisidir?",
+    "secenekler": [
+     "Cilo Dağı",
+     "Kaçkar Dağı",
+     "Erciyes Dağı",
+     "Ağrı Dağı"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_075",
+    "kategori": "Bilim",
+    "soru": "Sabun moleküllerinin hidrofobik kuyruklarıyla yağı hapsedip hidrofilik başlarıyla suya tutunarak oluşturduğu ve kiri söken küresel yapılara ne ad verilir?",
+    "secenekler": [
+     "İzotoplar",
+     "Miseller",
+     "Polimerler",
+     "Kristaller"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_150",
+    "kategori": "Astronomi",
+    "soru": "Einstein'ın Genel Görelilik kuramına göre kütleçekimi aslında nedir?",
+    "secenekler": [
+     "Gezegenlerin manyetik itmesidir",
+     "Atmosferin ürettiği gaz rüzgarıdır",
+     "Uzay-zaman dokusunu bükmesidir",
+     "Işık hızını yavaşlatan dirençtir"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "tarih_090",
+    "kategori": "Tarih",
+    "soru": "1789 Fransız İhtilali sonrasında yayımlanan ve 'İnsanlar özgür ve eşit doğar' ilkesini dünyaya duyuran temel metin hangisidir?",
+    "secenekler": [
+     "Versay Barış Antlaşması",
+     "Habeas Corpus Kanunu",
+     "İngiliz Haklar Bildirgesi",
+     "İnsan Hakları Bildirisi"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_143",
+    "kategori": "Spor",
+    "soru": "Güreşte bir güreşçinin rakibinin her iki omzunu aynı anda ve net şekilde mindere yapıştırarak maçı süre bitmeden kazanmasına ne ad verilir?",
+    "secenekler": [
+     "Tuş",
+     "Pasif",
+     "Siklet",
+     "İhtar"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-02-11": [
+   {
+    "id": "doga_190",
+    "kategori": "Doğa",
+    "soru": "Yeryüzünde atmosferin, okyanusların ve yer kabuğunun canlı organizmalarla etkileşim içinde olduğu devasa küresel yaşam katmanına ne ad verilir?",
+    "secenekler": [
+     "Litosfer",
+     "Stratosfer",
+     "Biyosfer",
+     "Mezosfer"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "tarih_156",
+    "kategori": "Tarih",
+    "soru": "10 Ağustos 1920'de imzalanan ancak TBMM tarafından reddedilerek ölü doğan ve Türk vatanını parçalamayı hedefleyen antlaşma taslağı hangisidir?",
+    "secenekler": [
+     "Lozan Antlaşması",
+     "Sevr Antlaşması",
+     "Uşi Antlaşması",
+     "Mondros Antlaşması"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_083",
+    "kategori": "Dil",
+    "soru": "12 Temmuz 1932'de Atatürk'ün talimatıyla 'Türk Dili Tetkik Cemiyeti' adıyla kurularak Türkçe'nin özleşmesi ve bilim dili haline gelmesi için çalışan kurum hangisidir?",
+    "secenekler": [
+     "TTK",
+     "TÜBİTAK",
+     "Millet Mektepleri",
+     "Türk Dil Kurumu"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_166",
+    "kategori": "Spor",
+    "soru": "Golf sporunda bir deliğin standart vuruş sayısı olan Par değerinden 1 vuruş daha azda deliği tamamlamaya ne ad verilir?",
+    "secenekler": [
+     "Birdie",
+     "Bogey",
+     "Eagle",
+     "Albatross"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "astronomi_102",
+    "kategori": "Astronomi",
+    "soru": "Samanyolu Galaksisi hangi yapısal sınıfa girmektedir?",
+    "secenekler": [
+     "Tek kollu halka galaksidir",
+     "Çubuklu Sarmal galaksidir",
+     "Gazsız eliptik galaksidir",
+     "Düzensiz cüce galaksidir"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-12": [
+   {
+    "id": "doga_171",
+    "kategori": "Doğa",
+    "soru": "Nil timsahlarının suyun altına daldıklarında gözlerini sudan korurken net görmelerini sağlayan saydam yatay üçüncü göz kapağına ne ad verilir?",
+    "secenekler": [
+     "Kornea tabakası",
+     "Gözbebeği kasları",
+     "Niktitant zar",
+     "Tapetum ayna zarı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "dil_004",
+    "kategori": "Dil",
+    "soru": "Farsça 'kūşk' sözcüğünden Türkçe'ye geçip ardından Batı dillerine büfe ve dijital işlem makinelerini tanımlayan 'kiosk' olarak aktarılan mimari terim hangisidir?",
+    "secenekler": [
+     "Konak",
+     "Yalı",
+     "Saray",
+     "Köşk"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_093",
+    "kategori": "Coğrafya",
+    "soru": "Kurak bölgelerde toprağın nem ve mineral kazanması için bir yıl ekilmeyip boş bırakılması uygulamasına ne ad verilir?",
+    "secenekler": [
+     "Sulama",
+     "Nadas",
+     "Hasat",
+     "Gübreleme"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_187",
+    "kategori": "Astronomi",
+    "soru": "Güneş Sistemi'ndeki en hızlı rüzgarlar hangi gezegende ölçülmüştür?",
+    "secenekler": [
+     "Mars'ın Olympus dağında",
+     "Ay'ın krater zemininde",
+     "Neptün atmosferinde",
+     "Dünya'nın kutup bölgesinde"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_181",
+    "kategori": "Bilim",
+    "soru": "Yeryüzünden yansıyan kızılötesi ısı ışınlarını soğurarak atmosferin ve gezegenin ortalama sıcaklığını yaşanabilir düzeyde tutan karbondioksit ve metan gibi gazlara ne ad verilir?",
+    "secenekler": [
+     "Sera gazları",
+     "Soy gazlar",
+     "Ozon tabakası",
+     "Ağır metaller"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-02-13": [
+   {
+    "id": "cografya_135",
+    "kategori": "Coğrafya",
+    "soru": "Türkiye'de yıllık yağış miktarının en yüksek olduğu ve çay tarımıyla özdeşleşmiş ilimiz hangisidir?",
+    "secenekler": [
+     "Trabzon",
+     "Artvin",
+     "Ordu",
+     "Rize"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_063",
+    "kategori": "Bilim",
+    "soru": "Metallerin yüzeyine çarpan ışığı kolayca yansıtarak onlara karakteristik parlaklığını kazandıran yapısal özellik nedir?",
+    "secenekler": [
+     "İyonik kristal",
+     "Dipol çekim",
+     "Elektron denizi",
+     "Kovalent ağ"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_089",
+    "kategori": "Astronomi",
+    "soru": "Süpermasif kara delikler evrende genellikle nerede bulunur?",
+    "secenekler": [
+     "Büyük galaksilerin merkezlerinde",
+     "Güneş sisteminin dış yörüngesinde",
+     "Meteor kuşaklarının arasında",
+     "Ay'ın çekirdeğinin içinde"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_070",
+    "kategori": "Spor",
+    "soru": "Plaj voleybolu topunun rüzgarlı açık hava şartlarında daha rahat kontrol edilebilmesi ve yumuşak hissettirmesi için salon topuna kıyasla iç basıncı nasıldır?",
+    "secenekler": [
+     "daha düşüktür",
+     "eşittir",
+     "sıfırdır",
+     "daha yüksektir"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_143",
+    "kategori": "Tarih",
+    "soru": "İşgallere karşı düzenli ordu kurulana kadar vatan savunmasını gönüllü milis güçleriyle üstlenen sivil ve bölgesel direniş teşkilatına ne ad verilir?",
+    "secenekler": [
+     "Kuvayı İnzibatiye",
+     "Kuvayı Milliye",
+     "Yeniçeri Ocağı",
+     "Hareket Ordusu"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-14": [
+   {
+    "id": "spor_135",
+    "kategori": "Spor",
+    "soru": "Boksörlerin alt ve üst çenelerini kenetleyerek çene darbelerinin beyin sapına ve şakak kemiğine iletilmesini önleyen koruyucu aparat hangisidir?",
+    "secenekler": [
+     "ağızlık",
+     "bandaj",
+     "kask",
+     "eldiven"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_019",
+    "kategori": "Coğrafya",
+    "soru": "Granit gibi kütlevi kayaçların ayrışmasıyla üst üste yığılmış bloklar halini alan topografya şekline ne ad verilir?",
+    "secenekler": [
+     "Tor topografyası",
+     "Buzul topografyası",
+     "Karstik topografya",
+     "Volkanik topografya"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_007",
+    "kategori": "Dil",
+    "soru": "16. yüzyılda Bohemya'daki Joachimsthal vadisinde basılan gümüş madeni paralara verilen 'Joachimsthaler' isminin kısalmasıyla doğan küresel para birimi adı hangisidir?",
+    "secenekler": [
+     "Frank",
+     "Dolar",
+     "Euro",
+     "Sterlin"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_059",
+    "kategori": "Bilim",
+    "soru": "Suda çözündüğünde ortama hidrojen iyonu (H+) veren, tadı ekşi olan ve turnusol kağıdını kırmızıya çeviren kimyasal madde türü nedir?",
+    "secenekler": [
+     "Baz",
+     "Tuz",
+     "Soy gaz",
+     "Asit"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "doga_043",
+    "kategori": "Doğa",
+    "soru": "Su yüzeyinden tüyleriyle hava kabarcıkları toplayıp su altında ördüğü ipek kubbenin içine taşıyarak dalgıç çanı oluşturan örümcek hangisidir?",
+    "secenekler": [
+     "Karadul",
+     "Tarantula",
+     "Su Örümceği",
+     "Zıplayan Örümcek"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-15": [
+   {
+    "id": "bilim_109",
+    "kategori": "Bilim",
+    "soru": "Mitokondrinin besin monomerlerini oksijenle yakarak hücrenin doğrudan kullanabileceği hücresel enerji molekülünü üretme işlevine ne ad verilir?",
+    "secenekler": [
+     "DNA kopyalaması",
+     "Hücre zarı yapımı",
+     "ATP üretimi",
+     "Protein sentezi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_083",
+    "kategori": "Astronomi",
+    "soru": "Yıldızlararası maddenin (ISM) büyük bir kısmını hangi bileşenler oluşturur?",
+    "secenekler": [
+     "Hidrojen ve helyum gazından",
+     "Saf oksijen ve su buharından",
+     "Katı buz kütlelerinden",
+     "Ağır demir tozlarından"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "cografya_097",
+    "kategori": "Coğrafya",
+    "soru": "Büyükşehirlerin stresinden ve hava kirliliğinden kaçan insanların yaşadıkları yerleri terk edip memleketlerine dönmelerine ne denir?",
+    "secenekler": [
+     "Beyin göçü",
+     "Mevsimlik göç",
+     "İşçi göçü",
+     "Tersine göç"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_183",
+    "kategori": "Tarih",
+    "soru": "1942-1943 kışında Nazi Almanyası'nın 6. Ordusu'nun Sovyetler tarafından kuşatılarak teslim alındığı ve II. Dünya Savaşı'nın dönüm noktası kabul edilen muharebe şehri hangisidir?",
+    "secenekler": [
+     "Leningrad",
+     "Stalingrad",
+     "Kursk",
+     "Moskova"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "dil_074",
+    "kategori": "Dil",
+    "soru": "Erken Orta Çağ'da İrlanda ve İskoçya'da Keltlerin dikili anıt taşların kenarlarına çentikler atarak yazdığı ve harfleri ağaç isimleriyle anılan yazı sistemi hangisidir?",
+    "secenekler": [
+     "Glagol",
+     "Got alfabesi",
+     "Ogham alfabesi",
+     "Rün alfabesi"
+    ],
+    "dogru": 2
+   }
+  ],
+  "2027-02-16": [
+   {
+    "id": "tarih_079",
+    "kategori": "Tarih",
+    "soru": "Yüzyıl Savaşları'nda Fransız ordusunun başına geçerek İngilizlere karşı Orleans Kuşatması'nı kıran ve Fransız milli kahramanı olan genç kadın kimdir?",
+    "secenekler": [
+     "Marie Antoinette",
+     "Kraliçe Victoria",
+     "Jan Dark",
+     "Madam Curie"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_032",
+    "kategori": "Doğa",
+    "soru": "Tehlike anında avcısının dikkatini dağıtmak veya onu yapışkan sıvısıyla engellemek için iç organlarını dışarı fırlatabilen deniz canlısı hangisidir?",
+    "secenekler": [
+     "Deniz Kestanesi",
+     "Deniz Yıldızı",
+     "Deniz Hıyarı",
+     "Mercan"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_178",
+    "kategori": "Spor",
+    "soru": "Bir sporcunun yoğun egzersiz sırasında vücuduna alıp dokularında kullanabildiği maksimum oksijen miktarını ifade eden dayanıklılık göstergesi hangisidir?",
+    "secenekler": [
+     "VO2 Max",
+     "Laktat",
+     "BMI",
+     "Nabız"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_117",
+    "kategori": "Bilim",
+    "soru": "Ökaryotik hücrelerde genetik materyali (DNA) koruyan, hücrenin bölünmesini ve protein sentezi talimatlarını yöneten organel hangisidir?",
+    "secenekler": [
+     "Lizozom",
+     "Çekirdek",
+     "Golgi cisimciği",
+     "Ribozom"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "astronomi_131",
+    "kategori": "Astronomi",
+    "soru": "Radyo galaksilerinin merkezindeki kara deliklerden fırlatılan jetler ne oluşturur?",
+    "secenekler": [
+     "Su damlacıklarından bulutlar örer",
+     "Ses dalgalarını uzayda yayar",
+     "Güneş tutulmasını sürekli kılar",
+     "Devasa radyo lobları oluşturur"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-02-17": [
+   {
+    "id": "doga_198",
+    "kategori": "Doğa",
+    "soru": "Dev Amazon nilüferi gibi bazı bitkilerin çiçeklerini açtıklarında çevre sıcaklığından 10 °C daha fazla ısı üreterek kokularını havaya yayması olayına ne ad verilir?",
+    "secenekler": [
+     "Kriyobiyoloji",
+     "Fotosentez",
+     "Mitoz",
+     "Termojenez"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_150",
+    "kategori": "Dil",
+    "soru": "Çocuk oyunlarında küçük yaştaki oyuncuların oyuna dahil edilip fakat puan ve yenilgilerinin skora sayılmamasından doğan '... sayılmak' deyimindeki gıda hangisidir?",
+    "secenekler": [
+     "Fasulyeden",
+     "Pirinçten",
+     "Nohuttan",
+     "Zeytinden"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "bilim_148",
+    "kategori": "Bilim",
+    "soru": "Okyanus sularının sıcaklık ve tuzluluk farklarına bağlı yoğunluk değişimleriyle küresel ölçekte hareket ettiği dev akıntı sistemine ne ad verilir?",
+    "secenekler": [
+     "Ekman taşınımı",
+     "Gelgit akıntısı",
+     "Termohalin döngüsü",
+     "Kuzey Atlantik salınımı"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "cografya_117",
+    "kategori": "Coğrafya",
+    "soru": "Hem bir kıta hem de tek bir bağımsız devletten oluşan dünyadaki tek yer neresidir?",
+    "secenekler": [
+     "Antarktika",
+     "Avustralya",
+     "Avrupa",
+     "Afrika"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_073",
+    "kategori": "Tarih",
+    "soru": "Mimar Sinan'ın 80'li yaşlarında Edirne'de inşa ettiği ve 'Ustalık eserim' olarak nitelendirdiği dünya mirası anıtsal cami hangisidir?",
+    "secenekler": [
+     "Selimiye Camii",
+     "Şehzade Camii",
+     "Süleymaniye Camii",
+     "Sultanahmet Camii"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-02-18": [
+   {
+    "id": "astronomi_106",
+    "kategori": "Astronomi",
+    "soru": "Vera Rubin'in galaksilerin dönüş hızlarını inceleyerek varlığına güçlü kanıt bulduğu madde nedir?",
+    "secenekler": [
+     "Sıcak plazma",
+     "Karanlık madde",
+     "Antimadde",
+     "Yıldız tozu"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "tarih_135",
+    "kategori": "Tarih",
+    "soru": "I. Dünya Savaşı'nda 2 yıl 7 ay boyunca açlık ve yokluğa rağmen Medine'yi savunan ve 'Çöl Kaplanı' olarak anılan komutan kimdir?",
+    "secenekler": [
+     "Fahreddin Paşa",
+     "Nuri Paşa",
+     "Cemal Paşa",
+     "Enver Paşa"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "spor_130",
+    "kategori": "Spor",
+    "soru": "Judo sporunda judokaların fırlatıldıklarında mindere doğru şekilde vurarak omurgalarını ve başlarını korumalarını sağlayan güvenli düşüş tekniği hangisidir?",
+    "secenekler": [
+     "Ippon",
+     "Tatami",
+     "Kimono",
+     "Ukemi"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "cografya_113",
+    "kategori": "Coğrafya",
+    "soru": "Güneş ışınlarının yılda bir kez dik geldiği en kuzey enlem olan 23°27' kuzey paraleline ne ad verilir?",
+    "secenekler": [
+     "Kutup Dairesi",
+     "Ekvator",
+     "Yengeç Dönencesi",
+     "Oğlak Dönencesi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_178",
+    "kategori": "Bilim",
+    "soru": "Tüm evreni doldurarak temel parçacıkların içinden geçerken etkileşime girip direnç görmesiyle onlara durgun kütle kazandıran kuantum alanına ne ad verilir?",
+    "secenekler": [
+     "Işık alanı",
+     "Manyetik alan",
+     "Ses alanı",
+     "Higgs alanı"
+    ],
+    "dogru": 3
+   }
+  ],
+  "2027-02-19": [
+   {
+    "id": "cografya_020",
+    "kategori": "Coğrafya",
+    "soru": "Akarsuların taşıdığı alüvyonları kıyıda biriktirmesiyle oluşan üçgen şeklindeki verimli düzlüklere ne denir?",
+    "secenekler": [
+     "Vadi",
+     "Plato",
+     "Peneplen",
+     "Delta"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "spor_092",
+    "kategori": "Spor",
+    "soru": "Olimpik atletik yürüyüş branşında koşudan ayrımı sağlayan ve sporcunun uymak zorunda olduğu en temel kural nedir?",
+    "secenekler": [
+     "yerle temas",
+     "bükülü",
+     "havada serbest",
+     "arkada sabit"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_047",
+    "kategori": "Dil",
+    "soru": "Kore kültüründe bir ortamın havasını, başkalarının duygularını ve konuşulmayan düşüncelerini sezgisel olarak hızlıca anlama ve ona göre davranma yeteneğine ne ad verilir?",
+    "secenekler": [
+     "Jeong",
+     "Aegyo",
+     "Nunchi",
+     "Han"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "doga_051",
+    "kategori": "Doğa",
+    "soru": "Alet yapabilen, tel bükerek yiyeceğe ulaşan ve insan yüzlerini yıllarca hatırlayabilen yüksek zekalı kuş familyası hangisidir?",
+    "secenekler": [
+     "Ördekgiller",
+     "Tavukgiller",
+     "Güvercingiller",
+     "Kargagiller"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "tarih_059",
+    "kategori": "Tarih",
+    "soru": "İstanbul'un fethinde Bizans'ın aşılamaz surlarını dövmek için Macar usta Urban ve Fatih'in ortak mühendisliğiyle dökülen devasa kuşatma toplarına ne ad verilir?",
+    "secenekler": [
+     "Balemez",
+     "Şahi",
+     "Havan",
+     "Darbzen"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-20": [
+   {
+    "id": "cografya_070",
+    "kategori": "Coğrafya",
+    "soru": "Nemli hava kütlelerinin dağ boyunca yükselip yağış bırakmasına ne denir?",
+    "secenekler": [
+     "Konveksiyonel yağışlar",
+     "Albedo",
+     "Cephe yağışları",
+     "Orografik yağışlar"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "bilim_143",
+    "kategori": "Bilim",
+    "soru": "Deniz tabanındaki deprem veya heyelan sonucu yer değiştiren dev su kütlesinin kıyıya yaklaştıkça sığlaşan suda yükselerek oluşturduğu dev dalgalara ne ad verilir?",
+    "secenekler": [
+     "Rüzgar dalgası",
+     "Tsunami",
+     "Gelgit",
+     "Fırtına kabarması"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_079",
+    "kategori": "Doğa",
+    "soru": "Zürafaların su içmek için 2 metrelik boyunlarını aşağı eğdiklerinde beyinlerine aşırı kan basıncı hücum etmesini önleyen damar ağına ne ad verilir?",
+    "secenekler": [
+     "Rete Mirabile",
+     "Kapiller Şant",
+     "Aort Yayı",
+     "Koroner Damar"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "dil_003",
+    "kategori": "Dil",
+    "soru": "İpek Yolu üzerinden karadan yayılan dillerde Çince 'cha' kökünden, deniz ticaretiyle yayılan dillerde ise 'te' kökünden türeyen meşrubat hangisidir?",
+    "secenekler": [
+     "Kahve",
+     "Şerbet",
+     "Çay",
+     "Gazoz"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_054",
+    "kategori": "Astronomi",
+    "soru": "Magnetarların diğer nötron yıldızlarından temel farkı nedir?",
+    "secenekler": [
+     "Atmosferinde bol su barındırır",
+     "Devasa manyetik alana sahiptir",
+     "Buz kütlesinden oluşur",
+     "Güneş'ten daha soğuktur"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-21": [
+   {
+    "id": "doga_061",
+    "kategori": "Doğa",
+    "soru": "İki parmaklı güçlü bacakları ve elastik tendonları sayesinde saatte 70 kilometre hıza ulaşabilen en hızlı koşan kuş türü hangisidir?",
+    "secenekler": [
+     "Emu",
+     "Tukan",
+     "Devekuşu",
+     "Kivi"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_115",
+    "kategori": "Spor",
+    "soru": "Yol bisikleti takımlarında lider sporcuyu rüzgardan koruyan, tempo yapan ve su taşıyarak takım zaferi için çalışan yardımcı bisikletçilere ne ad verilir?",
+    "secenekler": [
+     "Puncheur",
+     "Baroudeur",
+     "Grimpeur",
+     "Domestique"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "astronomi_027",
+    "kategori": "Astronomi",
+    "soru": "Ay yüzeyindeki 'deniz' (Maria) olarak adlandırılan bölgelerin yapısı nasıldır?",
+    "secenekler": [
+     "Soğumuş lav düzlükleridir",
+     "Buz tutmuş göllerdir",
+     "Tuzlu su denizleridir",
+     "Sık ve yoğun ormanlık alanlardır"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_200",
+    "kategori": "Tarih",
+    "soru": "A Milli Futbol Takımımızın Şenol Güneş yönetiminde Güney Kore ve Japonya'da düzenlenen FIFA Dünya Kupası'nda Dünya 3.sü olduğu tarihi yıl hangisidir?",
+    "secenekler": [
+     "1996",
+     "2008",
+     "2002",
+     "1954"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "bilim_118",
+    "kategori": "Bilim",
+    "soru": "mRNA üzerinde belirli bir amino asidi şifreleyen üçlü nükleotit dizilimlerine ne ad verilir?",
+    "secenekler": [
+     "İntron",
+     "Kodon",
+     "Promotör",
+     "Antikodon"
+    ],
+    "dogru": 1
+   }
+  ],
+  "2027-02-22": [
+   {
+    "id": "tarih_029",
+    "kategori": "Tarih",
+    "soru": "Moğolistan'da Bilge Kağan ve Kül Tigin adına dikilen, 'Türk' adının geçtiği ilk Türkçe yazılı belgeler kabul edilen anıtlar hangisidir?",
+    "secenekler": [
+     "Karabalsagun Yazıtı",
+     "Bugut Yazıtı",
+     "Yenisey Yazıtları",
+     "Orhun Kitabeleri"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_140",
+    "kategori": "Dil",
+    "soru": "Hiç kimseye hissettirmeden, arkadan sinsice ve gizlice kurnazca işler çevirmeyi ve menfaat sağlamayı anlatan Türkçe deyim hangisidir?",
+    "secenekler": [
+     "Suya sabuna dokunmamak",
+     "Saman altından su yürütmek",
+     "Havanda su dövmek",
+     "Pireyi deve yapmak"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "doga_053",
+    "kategori": "Doğa",
+    "soru": "Pelikanların alt gagasında bulunan ve litrelerce su alabilen esnek kesenin temel biyolojik görevi nedir?",
+    "secenekler": [
+     "Yumurtaları sıcak tutmak",
+     "Balıkları sudan süzmek",
+     "Ses tonunu yükseltmek",
+     "Uçarken hava depolamak"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "cografya_123",
+    "kategori": "Coğrafya",
+    "soru": "Coğrafi olarak geniş bir alana yayılmasına rağmen tüm ülkede tek bir ulusal saat uygulamasını kullanan ülke hangisidir?",
+    "secenekler": [
+     "Rusya",
+     "Brezilya",
+     "Çin",
+     "Avustralya"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "spor_131",
+    "kategori": "Spor",
+    "soru": "Karate, judo ve taekwondo gibi Uzak Doğu dövüş sanatlarında sporcunun temel öğrenme aşamalarını aşıp ustalığa (Dan) ulaştığını gösteren kemer rengi hangisidir?",
+    "secenekler": [
+     "Siyah Kemer",
+     "Beyaz Kemer",
+     "Kırmızı Kemer",
+     "Sarı Kemer"
+    ],
+    "dogru": 0
+   }
+  ],
+  "2027-02-23": [
+   {
+    "id": "cografya_058",
+    "kategori": "Coğrafya",
+    "soru": "Batı rüzgarları sayesinde her mevsim düzenli yağış alan ve İngiltere kıyılarında görülen iklim tipi hangisidir?",
+    "secenekler": [
+     "Tundra iklimi",
+     "Akdeniz iklimi",
+     "Ekvatoral iklim",
+     "Okyanusal iklim"
+    ],
+    "dogru": 3
+   },
+   {
+    "id": "dil_012",
+    "kategori": "Dil",
+    "soru": "Fenike kökenli 'aleph' ve 'beth' harflerinden esinlenilen Yunan yazı sisteminin ilk iki harfi olan 'alfa' ve 'beta'nın birleşimiyle oluşan yazı sistemi kavramı hangisidir?",
+    "secenekler": [
+     "Tipografi",
+     "Alfabe",
+     "Matris",
+     "Karakter"
+    ],
+    "dogru": 1
+   },
+   {
+    "id": "bilim_049",
+    "kategori": "Bilim",
+    "soru": "Uranyum gibi ağır ve kararsız bir atom çekirdeğinin nötron ile bölünerek daha küçük çekirdeklere ayrılması olayına ne ad verilir?",
+    "secenekler": [
+     "Fisyon",
+     "Buharlaşma",
+     "Füzyon",
+     "İyonlaşma"
+    ],
+    "dogru": 0
+   },
+   {
+    "id": "tarih_141",
+    "kategori": "Tarih",
+    "soru": "13 Kasım 1918'de İstanbul Boğazı'na demirleyen 55 parçalık işgalci donanmasını görünce yaveri Cevat Abbas'a 'Geldikleri gibi giderler' diyen lider kimdir?",
+    "secenekler": [
+     "Rauf Orbay",
+     "Kazım Karabekir",
+     "Mustafa Kemal",
+     "İsmet İnönü"
+    ],
+    "dogru": 2
+   },
+   {
+    "id": "astronomi_100",
+    "kategori": "Astronomi",
+    "soru": "Güçlü kütleçekim alanlarında ışığın dalga boyu nasıl değişir?",
+    "secenekler": [
+     "Farklı bir ses dalgasına dönüşür",
+     "Hızlanarak maviye kayar",
+     "Enerji kaybederek kırmızıya kayar",
+     "Olduğu yerde durarak donar"
+    ],
+    "dogru": 2
+   }
+  ]
+ }
+}
