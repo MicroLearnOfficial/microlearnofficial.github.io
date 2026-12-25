@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.app.microlearn",
+      "sha256_cert_fingerprints": [
+        "0C:CA:09:1B:95:03:EB:85:26:DE:6B:F6:99:99:7B:FE:42:2B:11:E6:38:EA:2D:30:EE:FB:CE:AB:CB:43:3D:4B",
+        "C6:2D:E7:84:D2:D9:12:DB:0D:7E:C8:8E:0A:7A:F9:75:72:24:83:FD:B0:7C:0E:7B:EF:53:13:A7:7B:7B:2C:08",
+        "78:8A:FB:D4:4A:89:A7:E9:00:B5:2B:B1:1B:A3:D3:CC:E0:C9:C9:8D:37:EB:B9:3F:41:36:58:2C:ED:AC:5E:67"
+      ]
+    }
+  }
+]
