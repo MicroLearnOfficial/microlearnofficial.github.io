@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-04LV48G2HG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-04LV48G2HG',{page_location:location.origin+location.pathname});</script>
+<title>MicroLearn Günlük Quiz: Beni geçebilir misin?</title>
+<meta name="description" content="Bugünün 5 sorusunu çöz, arkadaşının puanıyla karşılaştır. İndirmen gerekmiyor, yaklaşık 1 dakika sürer.">
+<meta property="og:title" content="Günlük Quiz: Beni geçebilir misin?"><meta property="og:description" content="5 soru, yaklaşık 1 dakika. İndirmeden oyna.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://microlearnofficial.github.io/quiz/"><meta property="og:image" content="https://microlearnofficial.github.io/quiz/og-quiz.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="tr_TR"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://microlearnofficial.github.io/quiz/"><link rel="icon" href="../favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400&family=Instrument+Serif:ital@1&display=swap">
+<meta name="theme-color" content="#EEF2FE">
+<style>
+:root{--bg:#EEF2FE;--ink:#14123A;--soft:#5F5D88;--indigo:#433CCA;--hair:rgba(20,18,58,.12);--ok:#1E9A62;--bad:#CF3F3F;--f:"Geist",ui-sans-serif,system-ui,sans-serif;--fs:"Instrument Serif","Times New Roman",serif;--fm:"Geist Mono",ui-monospace,monospace;--gut:clamp(20px,5vw,72px);color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+html{background:#EEF2FE}body{margin:0;min-height:100svh;display:flex;flex-direction:column;color:var(--ink);font:17px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;background:linear-gradient(125deg,#EEF2FE 0%,#ECE6FC 35%,#E4ECFD 65%,#F1EEFE 100%) fixed}
+a{color:inherit}h1,p{margin:0}em{font-family:var(--fs);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--indigo)}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:4px;border-radius:8px}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:16px var(--gut) 14px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:500;letter-spacing:-.02em}.brand img{width:26px;height:26px}
+.label{font:12px/1.4 var(--fm);letter-spacing:.06em;color:var(--soft)}
+main{flex:1;width:100%;max-width:520px;margin:auto;padding:16px 20px 40px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+h1{font-size:clamp(40px,11vw,60px);font-weight:300;letter-spacing:-.045em;line-height:1.04;text-wrap:balance;overflow-wrap:anywhere}
+.sub{color:var(--soft);max-width:34ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--ink);color:#fff;font:500 16px/1.2 var(--f);letter-spacing:-.01em;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--indigo)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(20,18,58,.2)}.btn.ghost:hover{background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px}.row .btn{flex:1 1 210px}
+.card{background:rgba(255,255,255,.88);border-radius:24px;padding:24px;box-shadow:0 1px 0 rgba(20,18,58,.06),0 30px 60px -36px rgba(20,18,58,.35)}
+.q{min-height:460px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dots{display:flex;gap:7px}.dots i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(20,18,58,.18);display:grid;place-items:center;font:600 13px/1 system-ui;color:#fff}
+.dots i.now{box-shadow:inset 0 0 0 2px var(--indigo)}.dots i.ok{background:var(--ok);box-shadow:none}.dots i.no{background:var(--bad);box-shadow:none}
+.card h2{margin:0;font-weight:400;font-size:clamp(22px,5.6vw,27px);line-height:1.25;letter-spacing:-.02em}
+.opts{margin-top:auto;border-top:1px solid rgba(20,18,58,.1)}
+.opts button{all:unset;box-sizing:border-box;width:100%;min-height:56px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 2px;border-bottom:1px solid rgba(20,18,58,.1);font-size:17px;line-height:1.35;transition:padding .25s,color .25s}
+.opts button::after{content:"→";color:#77759B}.opts button:hover{padding-left:8px;color:var(--indigo)}.opts button:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.v{font:italic 54px/1 var(--fs)}.v.ok{color:var(--ok)}.v.no{color:var(--bad)}.ans{color:var(--soft)}.ans b{color:var(--ink);font-weight:500}
+.q .btn{margin-top:auto}code{font:.9em/1.3 var(--fm);background:rgba(67,60,202,.08);border-radius:6px;padding:1px 5px}
+.vs{display:grid;gap:18px}.vs>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 14px}.vs>div+div{border-top:1px solid rgba(20,18,58,.1);padding-top:18px}
+.vs b{font-size:32px;font-weight:300;letter-spacing:-.04em;line-height:1}.vs .dots{grid-column:1/-1}.vs span{font-weight:500}
+details{font-size:16px}summary{min-height:44px;display:flex;align-items:center;color:var(--soft);cursor:pointer}ol{margin:0;padding-inline-start:22px}li{margin-bottom:10px;color:var(--soft)}li b{font-weight:500;color:var(--ink)}
+footer{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:20px var(--gut) 24px;border-top:1px solid var(--hair);font-size:14px;color:var(--soft)}footer nav{display:flex;gap:20px}footer a{text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.card,main>h1,main>.sub{animation:rise .5s cubic-bezier(.2,.7,.2,1)}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style></head><body>
+<header class="bar"><a class="brand" href="../"><img src="../favicon.png" alt="">MicroLearn</a><span class="label" id="gun"></span></header>
+<main id="m" aria-live="polite"><p class="sub">Sorular yükleniyor…</p></main>
+<footer><span>© 2026 MicroLearn</span><nav aria-label="Bağlantılar"><a href="../">Ana sayfa</a><a href="../privacy.html">Gizlilik</a></nav></footer>
+<noscript><p>Quiz için JavaScript gerekiyor.</p></noscript>
+<script>{
+const m=document.getElementById("m"),sum=a=>a.reduce((x,y)=>x+y,0),ev=(n,p)=>{try{gtag("event",n,p||{})}catch{}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const tx=s=>esc(s).replace(/`([^`]+)`/g,"<code>$1</code>");
+const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
+const P=new URLSearchParams(location.search);
+const today=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Istanbul"});
+let day=today();const d=P.get("d");if(/^\d{4}-\d\d-\d\d$/.test(d||"")&&d<=day)day=d;
+const linkOk=!d||d===day;
+const s=P.get("s"),RIVAL=linkOk&&/^[01]{5}$/.test(s||"")?[...s].map(Number):null;
+const NAME=(P.get("n")||"").replace(/[^\p{L}\p{N} ._-]/gu,"").trim().slice(0,20)||"Arkadaşın";
+const pretty=new Date(day+"T12:00:00Z").toLocaleDateString("tr-TR",{day:"numeric",month:"long",timeZone:"UTC"});
+const c=(P.get("c")||"").trim(),CODE=/^[\p{L}\p{N}_.-]{3,20}$/u.test(c)?c:"";
+const REF=encodeURIComponent((CODE?"ref_code="+CODE+"&":"")+"utm_source=quiz&utm_medium=web&utm_campaign=meydan_okuma"),WEB="https://play.google.com/store/apps/details?id=com.app.microlearn&referrer="+REF;
+const PLAY=/android/i.test(navigator.userAgent)?`intent://details?id=com.app.microlearn&referrer=${REF}#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=${encodeURIComponent(WEB)};end`:WEB;
+const KEY="ml-quiz-"+day;let Q=[],r=[],n=0,pick=-1,done=false;
+const load=()=>{try{const a=JSON.parse(localStorage.getItem(KEY));return Array.isArray(a)&&a.length==5&&a.every(x=>x===0||x===1)?a:null}catch{return null}};
+const dots=(a,now=-1)=>`<div class="dots" role="img" aria-label="${a.map(x=>x?"doğru":"yanlış").join(", ")||"henüz cevap yok"}">${[0,1,2,3,4].map(i=>i<a.length?`<i class="${a[i]?"ok":"no"} ${i==a.length-1&&now>=0?"pop":""}">${a[i]?"✓":"✕"}</i>`:`<i class="${i==now?"now":""}"></i>`).join("")}</div>`;
+function intro(){
+ m.innerHTML=`<h1>${RIVAL?`${esc(NAME)} ${sum(RIVAL)}/5 yaptı. <em>Geçebilir misin?</em>`:"Bugünkü 5 soruda <em>kaç yaparsın?</em>"}</h1><p class="sub">${RIVAL?"Aynı 5 soru":"Her gün 5 yeni soru"}, yaklaşık bir dakika. İndirmen gerekmiyor.</p><div class="row"><button class="btn" id="go">Başla</button></div>`;
+ on("go",()=>{ev("quiz_basla",{davet:!!RIVAL});ask()})}
+function ask(){const q=Q[n],a=q.dogru;
+ m.innerHTML=`<div class="card q"><div class="top"><span class="label">${esc(q.kategori)}</span>${dots(r,done?-1:n)}</div>${done?`<p class="v ${pick==a?"ok":"no"}">${pick==a?"Doğru.":"Olmadı."}</p><p class="ans">${tx(q.soru)}</p><p class="ans"><b>${tx(q.secenekler[a])}</b></p><button class="btn" id="nx">${n==4?"Sonucu gör":"Sonraki soru"}</button>`:`<h2>${tx(q.soru)}</h2><div class="opts">${q.secenekler.map((x,i)=>`<button data-i="${i}">${tx(x)}</button>`).join("")}</div>`}</div>`;
+ if(done){on("nx",()=>{n++;pick=-1;done=false;if(n>4){try{localStorage.setItem(KEY,JSON.stringify(r))}catch{}ev("quiz_bitir",{puan:sum(r),davet:!!RIVAL});finish()}else ask()});document.getElementById("nx").focus({preventScroll:true})}
+ else m.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{pick=+b.dataset.i;r.push(+(pick==a));done=true;ask()})}
+function finish(){const x=sum(r),k=RIVAL?sum(RIVAL):0,N=esc(NAME);
+ const rows=[["Sen",r]];if(RIVAL)rows.push([NAME,RIVAL]);
+ const title=RIVAL?(x>k?`Bu tur <em>senin.</em>`:x==k?`Berabere <em>kaldınız.</em>`:`${N} bu sefer <em>önde.</em>`):["Yarın <em>toparlarsın.</em>","Isınma <em>turuydu.</em>","Fena <em>değil.</em>","İyi <em>iş.</em>","Az <em>kaldı.</em>","Hepsini <em>bildin.</em>"][x];
+ m.innerHTML=`<h1>${title}</h1><div class="card vs">${rows.map(([a,b])=>`<div><span>${esc(a)}</span><b>${sum(b)}/5</b>${dots(b)}</div>`).join("")}</div><p class="sub">Her gün 5 yeni soru ve haftalık lig uygulamada.</p><div class="row"><a class="btn" id="dl" href="${esc(PLAY)}">Ücretsiz indir</a><button class="btn ghost" id="sh">Sonucumu gönder</button></div><details><summary>Doğru cevaplar</summary><ol>${Q.map(q=>`<li>${tx(q.soru)} <b>${tx(q.secenekler[q.dogru])}</b></li>`).join("")}</ol></details>`;
+ document.getElementById("dl").addEventListener("click",()=>ev("quiz_indir",{davet:!!RIVAL}));
+ on("sh",async e=>{const b=e.currentTarget,text=`MicroLearn Günlük Quiz, ${pretty}\n${r.map(v=>v?"🟩":"🟥").join("")} ${x}/5\nBeni geçebilir misin? 👇\nhttps://microlearnofficial.github.io/quiz/?d=${day}&s=${r.join("")}`;
+  ev("quiz_paylas");
+  if(navigator.share)try{await navigator.share({text});return}catch(z){if(z.name=="AbortError")return}
+  try{await navigator.clipboard.writeText(text);b.textContent="Kopyalandı, arkadaşına yapıştır"}catch{location.href="https://wa.me/?text="+encodeURIComponent(text)}})}
+const valid=q=>q&&q.soru&&Array.isArray(q.secenekler)&&q.secenekler.length>1&&q.secenekler[q.dogru]!==undefined;
+function fail(t,retry){m.innerHTML=`<h1 style="font-size:36px">${t}</h1><div class="row">${retry?`<button class="btn" id="re">Tekrar dene</button>`:`<a class="btn" href="${esc(PLAY)}">Uygulamada oyna</a>`}</div>`;on("re",boot)}
+async function boot(){let j;try{const x=await fetch("gunluk-quiz.json",{cache:"no-cache"});if(!x.ok)throw 0;j=await x.json()}catch{return fail("Sorular yüklenemedi. İnternetini kontrol edip tekrar dene.",true)}
+ Q=(j.gunler||{})[day]||[];if(Q.length!=5||!Q.every(valid))return fail("Bugünün quizi MicroLearn uygulamasında",false);
+ const old=load();ev("quiz_ac",{davet:!!RIVAL});if(old){r=old;finish()}else intro()}
+document.getElementById("gun").textContent="Günlük Quiz, "+pretty;
+boot();
+}</script></body></html>
